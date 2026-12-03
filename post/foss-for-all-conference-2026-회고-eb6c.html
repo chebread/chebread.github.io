@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0a0a0a">
+
+    <link rel="preconnect" href="https://cdn.chebread.org">
+    <link rel="preload" href="https://cdn.chebread.org/blog/2026-fossforall-2.webp" as="image" fetchpriority="high">
+
+    <meta name="giscus:backlink" content="https://chebread.org/post/foss-for-all-conference-2026-회고-eb6c">
+
+    <title>FOSS for All Conference 2026 회고 | 차한음 블로그</title>
+    <meta name="description" content="센터필드에서 열린 &#39;FOSS For All Conference 2026&#39;에 참가했다. 이번 컨퍼런스에서 얻은 수확을 망각하지 않기 위해 정리해 보고자 한다. Rocky Linux ...">
+    <meta name="author" content="차한음">
+    <link rel="canonical" href="https://chebread.org/post/foss-for-all-conference-2026-%ed%9a%8c%ea%b3%a0-eb6c">
+    <link rel="alternate" type="application/rss+xml" title="차한음 블로그" href="https://chebread.org/rss.xml" />
+    <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
+
+    <meta property="og:title" content="FOSS for All Conference 2026 회고 | 차한음 블로그">
+    <meta property="og:description" content="센터필드에서 열린 &#39;FOSS For All Conference 2026&#39;에 참가했다. 이번 컨퍼런스에서 얻은 수확을 망각하지 않기 위해 정리해 보고자 한다. Rocky Linux ...">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://chebread.org/post/foss-for-all-conference-2026-회고-eb6c">
+    <meta property="og:site_name" content="차한음 블로그">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:article:published_time" content="2026-11-29">
+    <meta property="og:article:author" content="차한음">
+    <meta property="og:image" content="https://cdn.chebread.org/blog/2026-fossforall-2.webp">
+    <meta property="og:image:alt" content="FOSS for All Conference 2026 회고">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FOSS for All Conference 2026 회고 | 차한음 블로그">
+    <meta name="twitter:description" content="센터필드에서 열린 &#39;FOSS For All Conference 2026&#39;에 참가했다. 이번 컨퍼런스에서 얻은 수확을 망각하지 않기 위해 정리해 보고자 한다. Rocky Linux ...">
+    <meta name="twitter:image" content="https://cdn.chebread.org/blog/2026-fossforall-2.webp">
+    <meta name="twitter:image:alt" content="FOSS for All Conference 2026 회고">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "FOSS for All Conference 2026 회고 | 차한음 블로그",
+        "author": {
+            "@type": "Person",
+            "name": "차한음"
+        },
+        "publisher": {
+            "@type": "Organization",
+            "name": "차한음"
+        },
+        "datePublished": "2026-11-29",
+        "description": "센터필드에서 열린 \u0027FOSS For All Conference 2026\u0027에 참가했다. 이번 컨퍼런스에서 얻은 수확을 망각하지 않기 위해 정리해 보고자 한다. Rocky Linux ..."
+    }
+    </script>
+
+    <link rel="stylesheet" href="/styles/reset.css" />
+    <link rel="stylesheet" href="/styles/layout.css" />
+    <link rel="stylesheet" href="/styles/color-palette.css">
+    <link rel="stylesheet" href="/styles/post.css">
+
+    <link rel="stylesheet" href="/styles/chroma-light.css" media="(prefers-color-scheme: light)">
+    <link rel="stylesheet" href="/styles/chroma-dark.css" media="(prefers-color-scheme: dark)">
+
+    <link rel="stylesheet" href="/styles/github-markdown-light.css" media="(prefers-color-scheme: light)">
+    <link rel="stylesheet" href="/styles/github-markdown-dark.css" media="(prefers-color-scheme: dark)">
+
+    <link rel="icon" href="/favicons/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicons/favicon-32x32.png">
+    <link rel="apple-touch-icon" href="/favicons/apple-touch-icon.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.17.0/dist/katex.min.css" integrity="sha384-vlBdW0r3AcZO/HboRPznQNowvexd3fY8qHOWkBi5q7KGgqJ+F48+DceybYmrVbmB" crossorigin="anonymous">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.17.0/dist/katex.min.js" integrity="sha384-AtrdNsnxl/75rvBneBVH7DtOvCxSVahR2zWqle1coBKd8DEmLoviqNeJSx64gNAs" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.17.0/dist/contrib/auto-render.min.js" integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous"
+        onload="renderMathInElement(document.body, {
+            delimiters: [
+                {left: '$$', right: '$$', display: true},
+                {left: '\\[', right: '\\]', display: true},
+                {left: '$', right: '$', display: false},
+                {left: '\\(', right: '\\)', display: false}
+            ],
+            throwOnError: false
+        });">
+    </script>
+</head>
+<body>
+    <div class="root">
+        <div class="post">
+            <nav class="post-nav post-nav-hero">
+                <div class="nav-inner">
+                    <a href="/" class="">
+                        <span>홈</span>
+                    </a>
+                    <a href="/about" class="">
+                        <span>어바웃</span>
+                    </a>
+                    <a href="/posts" class="active">
+                        <span>포스트</span>
+                    </a>
+                </div>
+            </nav>
+            <header class="post-header post-header--hero" style="--hero-edge-left-gradient: linear-gradient(to bottom, rgb(101, 112, 120) 0%, rgb(106, 123, 135) 35%, rgb(82, 72, 71) 70%, rgb(32, 31, 28) 100%); --hero-edge-right-gradient: linear-gradient(to bottom, rgb(141, 183, 214) 0%, rgb(155, 166, 168) 35%, rgb(108, 134, 152) 70%, rgb(107, 135, 163) 100%);">
+                <div class="post-hero" style="--post-hero-image: url('https://cdn.chebread.org/blog/2026-fossforall-2.webp');">
+                    <h1 class="post-title">FOSS for All Conference 2026 회고</h1>
+                </div>
+            </header>
+
+            <main class="post-content">
+                <div class="post-header post-meta">
+                    <p class="post-date"><time datetime="2026-11-29">2026년 11월 29일</time></p>
+                    <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/%ec%97%90%ec%84%b8%ec%9d%b4">[에세이]</a></p>
+                </div>
+                <div class="post-body">
+                    <article class="markdown-body"><p>센터필드에서 열린 'FOSS For All Conference 2026'에 참가했다.
+이번 컨퍼런스에서 얻은 수확을 망각하지 않기 위해 정리해 보고자 한다.</p>
+<h2>Rocky Linux 부스</h2>
+<img src="https://cdn.chebread.org/blog/2026-fossforall-1.webp">
+<br />
+<p>나는 행사장에 8시경에 도착했다.
+행사 시간이 10시이었으니 꽤 이른 시간에 도착한 것이다.
+이른 시간에 도착한 나는 배회하다 9시쯤 후원사 부스에 방문했다.
+후원사 부스에서는 Rocky Linux 부스가 있었는데, 나는 시스템 프로그래밍에 흥미를 가지는 한 프로그래머로서 Linux라는 명칭을 보고 시스템 프로그래밍 관련이겠구나 생각해 해당 부스에 방문했다.
+부스에는 Howard Van Der Wal라는 이름을 가진 외국인 프로그래머가 한 분 계셨고 명함을 주고받으며 많은 이야기를 영어를 통해 나누었다.
+영어가 서툴러 소통이 잘되지 않을까 걱정도 했지만, 원활한 소통이 이뤄졌고 시스템 프로그래밍 관련 이야기를 약 1시간가량 나눴다.
+기억의 남는 질문은 다음과 같다.</p>
+<p>Q. Linux는 많은 배포판이 존재하는데, 왜 당신은 Rocky Linux를 선택했나요?<br>
+A. Rocky Linux는 무료이자 오픈소스이며, 매우 훌륭한 커뮤니티를 갖추고 있습니다. 프로그래밍에 능숙하시다면, Rocky Linux 엔지니어링 팀에서 함께 기여할 새로운 분들을 언제나 환영합니다. Rocky Linux는 매우 안정적이며 큐버네티스부터 컨테이너에 이르기까지 어떤 워크로든 실행할 수 있습니다. 또한 엔비디아 및 AMD 드라이버를 훌륭하게 지원하며, 새로운 보안 저장소를 통해 뛰어난 보안성을 제공합니다. 다양한 보안 프로필을 적용할 수 있을 뿐만 아니라, 메이저 버전마다 10년간의 지원을 보장합니다.</p>
+<p>Q. 나는 기여할 Linux 배포판을 고민 중인데, 당신이 추천하는 Linux 배포판은 무엇인가요?<br>
+A. Debian, Arch Linux, NixOS, openSUSE를 추천합니다. 특히 Arch Linux는 리눅스 스택의 하위 계층을 학습하기에 매우 좋습니다. Arch Wiki는 정말 훌륭해요! Fedora 또한 대단한데, Rocky Linux의 업스트림 역할을 하며, 이곳에서 개발된 많은 기능이 결국 Rocky Linux에 포함됩니다.</p>
+<p>Q. 대부분 Linux 배포판들은 GUI로 KDE, GNOME를 주로 사용하는 듯 합니다. 궁금한 점은 왜 꼭 이 두 가지 프로그램만을 사용합니까?<br>
+A. GNOME과 KDE는 현재 리눅스 커뮤니티 내에서 가장 큰 개발 팀과 자금력을 갖춘 두 가지 데스크톱 환경입니다. 바로 그 덕분에 HDR이나 가변 주사율과 같은 기능들을 지원하죠. 하지만 저는 Linux Mint 팀이 만든 Cinnamon 데스크톱을 매우 좋아합니다. 그뿐만 아니라 Qtile, Hyprland와 같은 훌륭한 윈도우 매니저들도 정말 인상적입니다.</p>
+<p>Q. Rocky Linux에 기여하려면 어떻게 할 수 있을까요?<br>
+A. 정말 반가운 소식이네요! Rocky Linux 커뮤니티에서도 한국에서 더 많은 행사를 진행하고자 합니다. Rocky Linux Mattermost에 참여해주시면, RESF 부회장이자 한국 내 행사 기획을 주도하고 계신 Brian Clemens 님과 연결해 드릴 수 있습니다. 제 동료인 Tommy도 도움을 드릴 수 있을 거에요. Tommy는 서울에 거주하는 한국인입니다.</p>
+<h2>전길남 박사님 기조연설</h2>
+<img src="https://cdn.chebread.org/blog/2026-fossforall-3.webp">
+<br />
+<p>10시가 되어 행사가 시작되어 주최 측 오프닝 후에 전길남 박사님의 기조연설이 시작됐다.
+전길남 박사님께서는 컴퓨터에 관련된 다양한 이야기를 해주셨다.
+내가 박사님의 이야기를 정리한 것은 다음과 같다.</p>
+<ul>
+<li>
+<p>한국이 메모리를 잘 만드는 이유는 수능 같은 객관식 풀이 때문이다.
+마이크로프로세스는 랜덤 로직이 핵심인데, 이것은 한국이 잘 못 만든다.
+아마 수능 같은 객관식 풀이에 천착된 시험 방식 때문일 것이다.</p>
+</li>
+<li>
+<p>아래아한글 보안 소프트웨어가 한국 최초의 제대로 된 소프트웨어라고 생각한다.</p>
+</li>
+<li>
+<p>원래 os는 어셈블리로 ibm에서 개발했다.
+어셈블리로 만든 이유는 성능 때문이다.
+그 당시 가장 큰 회사였던 at&amp;t의 bell 연구소에서 한 명은 c언어라는 programming language 개발, 한 명은 os를 그 programming language를 사용해서 개발했다.
+처음으로 high level programming language로 unix라는 운영체제를 만들었다.
+이때 unix라는 말에 uni가 1명이 만들었다는 그 뜻이다.
+unix는 엄밀하지는 않지만 오픈소스였다.
+대략적으로 오픈소스의 역사는 unix부터 시작된 것이다.
+여기서 unix가 엄밀하게 오픈소스가 아닌 이유는 unix는 OS를 처음 시동시키는 마이크로 커널, 바이오스, ...는 오픈소스로 하지 않았기 때문에 그렇다.</p>
+</li>
+<li>
+<p>우리나라의 컴퓨터는 unix로 했다. 대부분 사람들은 unix를 안전성의 이유로 반대했다.</p>
+</li>
+<li>
+<p>마이크로소프트는 프로그래밍 언어인 Basic만 본인들이 개발했지, 워드프로세서, 도스 운영체제 등등 다른 것은 다 샀다.</p>
+</li>
+<li>
+<p>리처드 스톨만을 1달 정도 전길남 박사님이 초청했다.
+리처드 스톨만은 super programmer이다.
+리처드 스톨만이 unix에서 싫어한 것은 kernel과 at&amp;t의 지원을 싫어했다.
+그래서 그가 mit에 있는 것을 참고해서 kernel(마이크로소프트웨어, ... 바이오스)을 개발했다.
+리처드 스톨만은 free software를 매우 중시했다.
+왜냐하면 그는 소프트웨어를 책처럼 생각했다.
+책을 도서관에 배치함으로써 누구나 읽을 수 있듯이, 소프트웨어도 누구나 사용할 수 있어야 한다고 생각했다.
+software를 누군가 차지한다는 것을 매우 싫어했다.
+이러한 free software 사상으로 부자가 되지 못했다.
+그의 존경할 점은 이러한 free software 커뮤니티를 만들었다는 점이다.</p>
+</li>
+<li>
+<p>OpenAI의 open은 open source라는 의미였다.
+근데, 샘 알트먼이 이것을 closed source로 바꾸었다.
+중국은 오픈소스가 기본이다.
+중국이 llm의 7-80%를 점유하고 있다.
+오픈소스를 사용해서 점유하는 것은 굉장히 재미있는 현상이다.</p>
+</li>
+<li>
+<p>과학은 원래 open source이다.
+그래서 허사비스는 알파고부터 모든 것을 다 오픈소스밖에 안 한다.</p>
+</li>
+<li>
+<p>전길남 박사님은 책을 만드는 것 등등 모든 것을 다 creative commons(저작자가 자신의 저작물을 다른 사람들이 자유롭게 이용할 수 있도록 미리 허락하는 표준화된 저작권 라이선스 체계)로 한다.</p>
+</li>
+<li>
+<p>하드웨어의 오픈소스는 매우 초창기이다.</p>
+</li>
+<li>
+<p>요즘 들어 오픈소스 하는 것이 얼마나 도움이 되는가라는 질문이 부상하고 있다.</p>
+</li>
+<li>
+<p>인터넷 역사를 아무도 기록을 안 하니까 책을 못쓰는 사람인데도 전길남 박사님이 asia internet history라는 책을 집필했다.
+이 책에 한중일 컴퓨터를 어떻게 개발했는지, 책에 정리함.
+책의 Appendix를 참고하라.
+Appendix는 creative commons로서 인터넷에서 무료로 볼 수 있다.</p>
+</li>
+<li>
+<p>이제 AI 시대에는 컴퓨터 공학자가 없어서, 진정 review를 할 수 있는 사람마저 존재하지 않을 것이다.</p>
+</li>
+<li>
+<p>리처드 스톨만, gnu projects, free sw foundations, 1980~를 참고해 봐라.</p>
+</li>
+</ul>
+<p>말씀이 끝나고 질문 시간이 있었지만 질문 기회를 얻지 못해 질문을 드리지 못했다.
+그래서 기조연설이 끝나고 개인적으로 전길남 박사님을 직접 찾아뵈어 질문을 드리게 되었다.
+전길남 박사님의 답변을 듣고 나의 질문이 우문현답(愚問賢答)의 표본이었다고 생각했다.
+AI 시대에서의 시스템 프로그래밍을 정의하라는 것은 너무나도 고견이다.
+내가 그 당시 질문한 것과 답변에 대한 전문은 다음과 같다.</p>
+<p>Q. 안녕하세요. 시스템 프로그래밍에 관심 있는 고등학교 3학년 학생입니다.
+리처드 스톨만을 직접 만나보신 입장에서 왜 free sw를 그렇게 중요하게 생각했는가 알고 싶습니다.<br>
+A. 그 사람은 software를 인류 복리를 위한 어떤 것으로 보았다.
+그는 내 생각에는 software를 책이라고 본 거 같다.
+가난한 자, 부자인 자 모두 책을 읽을 수 있듯이, sw도 그래야 한다고 보았다.
+시스템 프로그래밍에 관심이 있다고 말했는데, AI context에서의 시스템 프로그래밍을 정의해야 한다고 생각한다.
+기존의 시스템 프로그래밍에 대한 정의는 이제 효용적이지 않을 것이다.
+5년 뒤에는 AI 시대 시스템 프로그래밍의 정의가 명백해질 것이지만, 지금은 아예 없다.
+그러므로 지금 정의해야 한다.
+이런 것 관련해서는 허사비스의 유년기부터의 생각을 공부하면 도움이 될 것이다.</p>
+<h2>Sasha Denisov 기조연설</h2>
+<img src="https://cdn.chebread.org/blog/2026-fossforall-4.webp">
+<br />
+<p>11시가 되어 Brainform.ai의 CTO를 맡고 있는 Sasha Denisov의 기조연설이 시작됐다.
+Sasha는 Open Model이 진정한 의미로서 Open Source가 맞는지를 발표했다.
+내가 Sasha의 발표를 정리한 것은 다음과 같다.</p>
+<ul>
+<li>
+<p>리처드 스톨만의 Open Source의 정의에 따르면 run, study, share, modify 이렇게 4가지를 만족하면 오픈소스이다.</p>
+</li>
+<li>
+<p>Open Source는 study가 되지만, Open Model은 그냥 Weight 일뿐이므로 study가 안된다.</p>
+</li>
+<li>
+<p>Closed Model에 Built-in AI도 포함된다.</p>
+</li>
+<li>
+<p>Open Model의 정의가 뭐고 당최 뜻이 무엇인가? 오픈 모델은 training code + data -&gt; weights -&gt; running만 될 뿐, training code + data는 공개되지 않는다. 오직 Weights만 공개된다. 이게 과연 Open Source가 맞냐?</p>
+</li>
+<li>
+<p>나는 Open Source AI만이 진정한 Open Source라고 생각한다. Open Source AI는 weights, code, data info에 대해서 use, study, modify, share 할 수 있는 것을 말한다. 현존하는 Open Model 중 OLMO만이 오직 Open Source AI라고 생각한다.</p>
+</li>
+</ul>
+<p>나는 이 발표를 들으면서 이러한 생각을 했다.</p>
+<ul>
+<li>
+<p>Open Source에서 License가 가지는 의의는 무엇인가?</p>
+</li>
+<li>
+<p>LLM으로 user가 자신의 앱을 계속해서 변경하는, 기능이나, 디자인 등을 변경 내지 창조할 수 있는 Custom-driven app을 만들면 어떤가?
+이게 진정한 응용 프로그램이 탄생한 그 목적함에 근거하는 거 아닌가?
+원래가 응용 프로그램은 어떤 user의 목적에 맞게 등장한 거고, 그 목적함을 개발자가 대신 만들어준 것이다.
+근데 AI가 그 목적함을 더 잘해주지 않을까?
+그렇다면 이러한 응용 프로그램을 위한 어떤 시스템 소프트웨어가 존재해야 한다.
+이것이 AI 시대의 진정한 시스템 소프트웨어인가?
+이러한 유저가 변경 가능한 유저 소프트웨어에 대한 어떤 실행 환경 제공이 진정 내가 행해야 할 것인가?</p>
+</li>
+<li>
+<p>지금 개발자가 그나마 컴퓨터공학스럽게 하려면, Weight 관련은 ai 전문가의 영역이고, 그 외의 어떤 것을 고민해야 하는가. RAG나, 뭐 db vector나... 이러한 학습 외의 것은 컴공을 위한 분야인가? 도대체 AI 시대의 컴공에게만 주어진 영역이란 무엇인가?</p>
+</li>
+<li>
+<p>Sasha 발표를 보니, 발표가 끝나고 slide에 대한 QR Code가 있다. 이렇게 자신의 slide를 공개한다. 나도 이렇게 slide를 cdn.chebread.org로 slides를 저장해서 qr.chebread.org로 공유하면 되겠다.</p>
+</li>
+</ul>
+<h2>Hangyul Jeong 발표</h2>
+<p>13시 45분에는 Hangyul Jeong 님의 발표를 청강했다.
+Hangyul Jeong 님은 공개되지 않은 환경을 오픈소스로 공개하는 것의 의미를 주제로 발표를 했다.
+시스템 프로그래밍에 대한 지식이 약소하여 나의 생각이 틀렸을 수도 있으나, 해당 발표를 들으며 해킹에 대해서 이러한 생각을 해봤다.</p>
+<ul>
+<li>해킹도 결국 답을 찾는 거 아닌가? 컴퓨터공학처럼 어떤 창조의 영역이 아니라, 과학처럼 어떤 발견의 영역 아닌가? 그리고 그 발견은 결국 시스템 프로그램에 대한 어떤 취약점에 대한 발견 아닌가?</li>
+</ul>
+<h2>Shoyu Vanilla 발표</h2>
+<p>15시 20분에는 Shoyu Vanilla 님의 발표를 청강했다.
+Shoyu Vanilla 님은 Rust 컴파일러에 관련된 이야기를 했다.
+내가 이해한 것은 Rust 컴파일 과정 하나뿐이었고, rust source code -&gt; ast -&gt; hir -&gt; thir -&gt; mir -&gt; llvm ir -&gt; machine code의 과정으로 컴파일 된다고 했다.
+나는 ir은 알고 있었지만, hir, thir, mir, llvm ir 등등은 처음 들어보는 것이었다.
+그리고 Google summer of code, Outreachy 인턴십 같은 것을 활용하라고 알려줬다.
+이 발표를 들으며 다음과 같은 생각을 했다.</p>
+<ul>
+<li>
+<p>ir의 표준이 혹시 llvm 인가?
+왜 죄다 ir을 논하면 llvm ir을 채택하는가?
+llvm이 엄청난 프로그램인가?
+llvm에 대해서 찾아봐야 한다.</p>
+</li>
+<li>
+<p>rust 컴파일러는 trusting trust attact을 어떻게 대응하고 있는가?</p>
+</li>
+<li>
+<p>왜 이렇게 rustc는 복잡한가?
+나는 단순한 컴파일러를 원한다.
+나는 golang을 좋아한다.
+Golang을 c와 대응 가능한 언어로 만들고 싶다.
+가능할 것인가?
+golang에 대한 컴파일러는 무엇인가?
+나는 golang에 대한 컴파일러를 공부 내지 개발 가능한가?
+나는 golang 자체에 대해서 기여를 하고 싶다는 것이다.
+아니, c언어에 대한 가벼운 컴파일러도 좋다.
+뭐, 컴퓨터 시스템 공부 때 컴파일러에 대해서는 그냥 내가 컴파일러를 만드는 방법이 가장 best이지 않을까?</p>
+</li>
+<li>
+<p>나는 도대체 어떤 오픈소스에 기여할 것인가?
+rust에 기여한다고 가정한다면, 뭐를 기여할 것인가?
+LLM에게 오픈소스에 기여하고 싶은데 찾아줘... 라기 보다는 나는 본질적인 문제에 대해서 PR을 해야할 것이다.
+무슨 기능 추가 등등이 아니라.
+Rust 컴파일러가 뱉는 경고에 대해서 Prettier하게 만드는 것 그런게 아니라.
+처음부터 쉬운 PR을 하면 안된다.
+처음부터 어려운 PR을 해야 한다.
+왜? 쉬운 것은 혈투의 장이다.
+사람들이 자신의 GitHub에 PR을 했다는 그 기록에 도취되기 때문이다.
+즉, 가치가 없다는 것이다.
+결론적으로 내가 도출한 오픈소스 컨트리뷰션이란, 양이 아니라 질이 중요한 것이다.
+이것은 향후 내가 오픈소스 컨트리뷰션에서의 준거로 삼아야 한다.</p>
+</li>
+<li>
+<p>Shoyu Vanilla 님이 Rust 컴파일 그룹에 소속되어 있는 것 처럼, 나도 어느 오픈소스 그룹에 소속되고 싶다.
+Golang Member로 될 수 있는가?</p>
+</li>
+</ul>
+<h2>Open-up 부스</h2>
+<p>발표 사이의 쉬는 시간에 Open-up 부스에 방문하여 Open-up 컨트리뷰션 아카데미 멘토가 되려면 어떻게 해야 하는지 여쭤보니, 10명 정도의 컨트리뷰터를 가진 오픈소스 프로젝트를 보유해야 한다고 하셨다.
+이러한 이야기를 듣고 난 후 대학교 1학년 때 시스템 프로그래밍 오픈소스를 만들자는 결심이 들었다.</p>
+</article>
+                </div>
+                <section class="post-comments">
+                    <script src="https://giscus.app/client.js"
+                            data-repo="chebread/chebread.github.io"
+                            data-repo-id="R_kgDOP0JptQ"
+                            data-category="Announcements"
+                            data-category-id="DIC_kwDOP0Jptc4CwG8I"
+                            data-mapping="title"
+                            data-strict="0"
+                            data-reactions-enabled="1"
+                            data-emit-metadata="0"
+                            data-input-position="top"
+                            data-theme="preferred_color_scheme"
+                            data-lang="ko"
+                            crossorigin="anonymous"
+                            async>
+                    </script>
+                </section>
+            </main>
+
+            <footer class="post-footer">
+                <section>
+                    <p>&copy; 2026 차한음</p>
+                </section>
+                <section>
+                    <a href="https://github.com/chebread">
+                        <span>깃허브</span>
+                    </a>
+                    <a href="https://link.chebread.org/email">
+                        <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/sponsor">
+                        <span>후원</span>
+                    </a>
+                    <a href="/rss.xml">
+                        <span>RSS</span>
+                    </a>
+                </section>
+            </footer>
+        </div>
+    </div>
+
+    <script src="/js/main.js"></script>
+</body>
+</html>

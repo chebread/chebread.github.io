@@ -5,8 +5,17 @@
     <link>https://chebread.org</link>
     <description>개발자 차한음 블로그</description>
     <language>ko-KR</language>
-    <lastBuildDate>Thu, 26 Nov 2026 12:58:47 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 13:43:32 +0000</lastBuildDate>
     <generator>Go Custom SSG</generator>
+    <item>
+      <title>FOSS for All Conference 2026 회고</title>
+      <link>https://chebread.org/post/foss-for-all-conference-2026-회고-eb6c</link>
+      <description>센터필드에서 열린 &#39;FOSS For All Conference 2026&#39;에 참가했다. 이번 컨퍼런스에서 얻은 수확을 망각하지 않기 위해 정리해 보고자 한다. Rocky Linux ...</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0900</pubDate>
+      <guid>https://chebread.org/post/foss-for-all-conference-2026-회고-eb6c</guid>
+      <category>전체</category>
+      <category>에세이</category>
+    </item>
     <item>
       <title>카테고리 소개</title>
       <link>https://chebread.org/post/카테고리-소개-7770</link>
@@ -158,11 +167,11 @@
       <category>Introducing Python</category>
     </item>
     <item>
-      <title>13. 파일, 디렉터리</title>
-      <link>https://chebread.org/post/13-81ee</link>
-      <description>파일과 디렉터리 파일(file)은 일련의 바이트이며 일부 파일 시스템(file system)에 저장되어 있는 파일 이름(filename)으로 접근한다. 디렉터리(directory)...</description>
+      <title>11. 데이터 길들이기</title>
+      <link>https://chebread.org/post/11-2ebc</link>
+      <description>데이터를 충분히 고문하면, 자연은 언제나 바른 말을 할 것이다. - 로널드 코스 지금까지 파이썬 언어 자체(데이터 타입, 코드 구조, 구문 등)만 다뤘다. 2부부터는 실제 문제 적...</description>
       <pubDate>Fri, 20 Jun 2025 00:00:00 +0900</pubDate>
-      <guid>https://chebread.org/post/13-81ee</guid>
+      <guid>https://chebread.org/post/11-2ebc</guid>
       <category>전체</category>
       <category>Introducing Python</category>
     </item>
@@ -176,11 +185,11 @@
       <category>Introducing Python</category>
     </item>
     <item>
-      <title>11. 데이터 길들이기</title>
-      <link>https://chebread.org/post/11-2ebc</link>
-      <description>데이터를 충분히 고문하면, 자연은 언제나 바른 말을 할 것이다. - 로널드 코스 지금까지 파이썬 언어 자체(데이터 타입, 코드 구조, 구문 등)만 다뤘다. 2부부터는 실제 문제 적...</description>
+      <title>13. 파일, 디렉터리</title>
+      <link>https://chebread.org/post/13-81ee</link>
+      <description>파일과 디렉터리 파일(file)은 일련의 바이트이며 일부 파일 시스템(file system)에 저장되어 있는 파일 이름(filename)으로 접근한다. 디렉터리(directory)...</description>
       <pubDate>Fri, 20 Jun 2025 00:00:00 +0900</pubDate>
-      <guid>https://chebread.org/post/11-2ebc</guid>
+      <guid>https://chebread.org/post/13-81ee</guid>
       <category>전체</category>
       <category>Introducing Python</category>
     </item>
@@ -248,20 +257,20 @@
       <category>Introducing Python</category>
     </item>
     <item>
-      <title>카테고리 소개</title>
-      <link>https://chebread.org/post/카테고리-소개-428b</link>
-      <description>Introducing Python 카테고리는 『Lubanovic, B. (2019). Introducing Python (2nd ed.). O&#39;Reilly Media.』를 정리한 ...</description>
-      <pubDate>Mon, 05 May 2025 00:00:00 +0900</pubDate>
-      <guid>https://chebread.org/post/카테고리-소개-428b</guid>
-      <category>Introducing Python</category>
-    </item>
-    <item>
       <title>03. 조건문</title>
       <link>https://chebread.org/post/03-bfd4</link>
       <description>코드 구조화 이제는 파이썬 코드를 어떻게 구조화하는지에 대해서 다룬다. 귀도 반 로섬은 파이썬을 설계할 때 코드 구분을 위해서 괄호를 입력하지 않더라도 들여쓰기로 프로그램의 구조를...</description>
       <pubDate>Mon, 05 May 2025 00:00:00 +0900</pubDate>
       <guid>https://chebread.org/post/03-bfd4</guid>
       <category>전체</category>
+      <category>Introducing Python</category>
+    </item>
+    <item>
+      <title>카테고리 소개</title>
+      <link>https://chebread.org/post/카테고리-소개-428b</link>
+      <description>Introducing Python 카테고리는 『Lubanovic, B. (2019). Introducing Python (2nd ed.). O&#39;Reilly Media.』를 정리한 ...</description>
+      <pubDate>Mon, 05 May 2025 00:00:00 +0900</pubDate>
+      <guid>https://chebread.org/post/카테고리-소개-428b</guid>
       <category>Introducing Python</category>
     </item>
     <item>
