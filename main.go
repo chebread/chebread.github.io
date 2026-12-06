@@ -1093,10 +1093,10 @@ func main() {
 		XmlnsAtom: "http://www.w3.org/2005/Atom",
 		Channel: RSSChannel{
 			Title:         "차한음 블로그",
-			Link:          baseURL,
+			Link:          baseURL + "/",
 			Description:   "개발자 차한음 블로그",
 			Language:      "ko-KR",
-			LastBuildDate: time.Now().Format(time.RFC1123Z),
+			LastBuildDate: time.Now().In(lib.KST).Format(time.RFC1123Z),
 			Generator:     "Go Custom SSG",
 			AtomLink: AtomLink{
 				Href: fmt.Sprintf("%s/rss.xml", baseURL),
