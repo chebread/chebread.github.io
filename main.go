@@ -928,7 +928,11 @@ func main() {
 
 	var today = time.Now().Format("2006-01-02")
 
-	var staticPages = []string{"", "about.html"} // index.html은 경로가 "" 임.
+	aboutPage := "about.html"
+	if appEnv == "production" {
+		aboutPage = "about"
+	}
+	var staticPages = []string{"", aboutPage} // index.html은 경로가 "" 임.
 	for _, page := range staticPages {
 		urlEntry := SitemapURL{
 			Loc:        fmt.Sprintf("%s/%s", baseURL, page),
@@ -946,11 +950,13 @@ func main() {
 			continue
 		}
 
+		encodedSlug := url.PathEscape(slug)
+
 		var postURL string
 		if appEnv == "production" {
-			postURL = fmt.Sprintf("%s/post/%s", baseURL, slug)
+			postURL = fmt.Sprintf("%s/post/%s", baseURL, encodedSlug)
 		} else {
-			postURL = fmt.Sprintf("%s/post/%s.html", baseURL, slug)
+			postURL = fmt.Sprintf("%s/post/%s.html", baseURL, encodedSlug)
 		}
 
 		var urlEntry = SitemapURL{
