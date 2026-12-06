@@ -1009,6 +1009,12 @@ func main() {
 		Value       string `xml:",chardata"`
 	}
 
+	type RSSImage struct {
+		URL   string `xml:"url"`
+		Title string `xml:"title"`
+		Link  string `xml:"link"`
+	}
+
 	type RSSItem struct {
 		Title       string   `xml:"title"`
 		Link        string   `xml:"link"`
@@ -1024,8 +1030,11 @@ func main() {
 		Link          string    `xml:"link"`
 		Description   string    `xml:"description"`
 		Language      string    `xml:"language"`
+		Copyright     string    `xml:"copyright"`
 		LastBuildDate string    `xml:"lastBuildDate"`
+		Docs          string    `xml:"docs"`
 		Generator     string    `xml:"generator"`
+		Image         RSSImage  `xml:"image"`
 		AtomLink      AtomLink  `xml:"atom:link"`
 		Items         []RSSItem `xml:"item"`
 	}
@@ -1098,8 +1107,15 @@ func main() {
 			Link:          baseURL + "/",
 			Description:   "개발자 차한음 블로그",
 			Language:      "ko-KR",
+			Copyright:     "Copyright 2026 차한음",
 			LastBuildDate: time.Now().In(lib.KST).Format(time.RFC1123Z),
+			Docs:          "https://www.rssboard.org/rss-specification",
 			Generator:     "Go Custom SSG",
+			Image: RSSImage{
+				URL:   "https://cdn.chebread.org/blog/profile.png",
+				Title: "차한음 블로그",
+				Link:  baseURL + "/",
+			},
 			AtomLink: AtomLink{
 				Href: fmt.Sprintf("%s/rss.xml", baseURL),
 				Rel:  "self",
