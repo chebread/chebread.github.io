@@ -45,6 +45,24 @@ func (c *CustomSlice) UnmarshalYAML(unmarshal func(interface{}) error) error {
 	return nil
 }
 
+func comparePostDatesDesc(postI, postJ map[string]any) (less bool, decided bool) {
+	tI, okI := postI["parsedDate"].(time.Time)
+	tJ, okJ := postJ["parsedDate"].(time.Time)
+	if okI && okJ {
+		if !tI.Equal(tJ) {
+			return tI.After(tJ), true
+		}
+		return false, false
+	}
+
+	dateI, _ := postI["date"].(string)
+	dateJ, _ := postJ["date"].(string)
+	if dateI != dateJ {
+		return dateI > dateJ, true
+	}
+	return false, false
+}
+
 func compareCategoryPosts(postI, postJ map[string]any, category string, isTitleSorted bool) bool {
 	fixedI, _ := postI["fixed"].(bool)
 	fixedJ, _ := postJ["fixed"].(bool)
@@ -52,10 +70,8 @@ func compareCategoryPosts(postI, postJ map[string]any, category string, isTitleS
 	// "전체" 카테고리에서는 fixed를 무시하고 날짜순으로만 정렬 (제목 정렬 카테고리인 경우 제목순)
 	if category == "전체" {
 		if !isTitleSorted {
-			dateI, _ := postI["date"].(string)
-			dateJ, _ := postJ["date"].(string)
-			if dateI != dateJ {
-				return dateI > dateJ
+			if less, decided := comparePostDatesDesc(postI, postJ); decided {
+				return less
 			}
 		}
 		titleI, _ := postI["title"].(string)
@@ -74,10 +90,8 @@ func compareCategoryPosts(postI, postJ map[string]any, category string, isTitleS
 	}
 
 	if !isTitleSorted {
-		dateI, _ := postI["date"].(string)
-		dateJ, _ := postJ["date"].(string)
-		if dateI != dateJ {
-			return dateI > dateJ
+		if less, decided := comparePostDatesDesc(postI, postJ); decided {
+			return less
 		}
 	}
 
@@ -222,12 +236,19 @@ func main() {
 
 		// 프론트매터 published가 true이면서, unpublished 폴더에 있지 않은 파일만 PostsData에 추가한다
 		if fm.Published && !isUnpublishedDir {
-			// Date 누락 검사 및 경고 출력
+			// Date 누락 검사 및 사전 파싱 검증
+			fm.Date = strings.TrimSpace(fm.Date)
 			if fm.Date == "" {
 				fmt.Printf("warning: %s - 프론트 매터의 Date 필드 누락\n", path)
 				// FormatDateKorean 함수에서 에러가 나지 않도록 임시 기본값 할당
 				fm.Date = "1970-01-01"
 			}
+			parsedDate, err := lib.ParsePostDate(fm.Date)
+			if err != nil {
+				fmt.Printf("warning: %s - 날짜 파싱 실패 (%v), 포스트를 건너뜁니다\n", path, err)
+				continue
+			}
+			formattedDate := parsedDate.Format("2006년 01월 02일")
 
 			// Category 누락 검사 및 '미분류' 지정
 			if len(fm.Category) == 0 {
@@ -274,6 +295,8 @@ func main() {
 			var data = map[string]any{
 				"title":          title,
 				"date":           fm.Date,
+				"parsedDate":     parsedDate,
+				"formattedDate":  formattedDate,
 				"description":    description,
 				"category":       []string(fm.Category),
 				"fixed":          fm.Fixed,
@@ -387,11 +410,7 @@ func main() {
 		} else {
 			permalink = filepath.ToSlash(filepath.Join("post", fmt.Sprintf("%s.html", slug)))
 		}
-		formattedDate, err := lib.FormatDateKorean(date) // yyyy년 mm월 dd일
-		if err != nil {
-			fmt.Printf("warning: %s - 날짜 변환 실패\n", sourceFilePath)
-			continue // return 대신 continue를 사용하여 이 포스트만 건너뛰고 나머지 블로그는 정상 빌드되도록 수정
-		}
+		formattedDate, _ := data["formattedDate"].(string) // yyyy년 mm월 dd일
 
 		var categoriesData []CategoryInfo
 		for _, c := range category {
@@ -562,11 +581,7 @@ func main() {
 				permalink = filepath.ToSlash(filepath.Join("post", fmt.Sprintf("%s.html", encodedSlug)))
 			}
 
-			formattedDate, err := lib.FormatDateKorean(date) // yyyy년 mm월 dd일
-			if err != nil {
-				fmt.Printf("warning: %s - 날짜 변환 실패: %v\n", title, err)
-				continue
-			}
+			formattedDate, _ := data["formattedDate"].(string) // yyyy년 mm월 dd일
 
 			safeTitle := stdhtml.EscapeString(title)
 			safeDesc := stdhtml.EscapeString(description)
@@ -681,7 +696,7 @@ func main() {
 				permalink = filepath.ToSlash(filepath.Join("/", "post", fmt.Sprintf("%s.html", encodedSlug)))
 			}
 
-			formattedDate, _ := lib.FormatDateKorean(date)
+			formattedDate, _ := data["formattedDate"].(string)
 
 			safeTitle := stdhtml.EscapeString(title)
 			safeDesc := stdhtml.EscapeString(description)
@@ -925,7 +940,7 @@ func main() {
 
 	for _, data := range postsData {
 		var slug, okSlug = data["slug"].(string)
-		var date, okDate = data["date"].(string)
+		var parsedDate, okDate = data["parsedDate"].(time.Time)
 
 		if !okSlug || !okDate {
 			continue
@@ -940,8 +955,8 @@ func main() {
 
 		var urlEntry = SitemapURL{
 			Loc:        postURL,
-			LastMod:    date,     // 포스트의 실제 최종 수정일
-			ChangeFreq: "weekly", // 포스트는 비교적 자주 변경될 수 있으므로 weekly로 설정함
+			LastMod:    parsedDate.Format("2006-01-02"), // 포스트의 실제 최종 수정일
+			ChangeFreq: "weekly",                         // 포스트는 비교적 자주 변경될 수 있으므로 weekly로 설정함
 		}
 		urlset.URLs = append(urlset.URLs, urlEntry)
 	}
@@ -996,14 +1011,17 @@ func main() {
 	rssPosts := make([]map[string]any, len(postsData))
 	copy(rssPosts, postsData)
 	sort.Slice(rssPosts, func(i, j int) bool {
-		dateI, _ := rssPosts[i]["date"].(string)
-		dateJ, _ := rssPosts[j]["date"].(string)
-		return dateI > dateJ
+		if less, decided := comparePostDatesDesc(rssPosts[i], rssPosts[j]); decided {
+			return less
+		}
+		titleI, _ := rssPosts[i]["title"].(string)
+		titleJ, _ := rssPosts[j]["title"].(string)
+		return lib.CompareStrings(titleI, titleJ)
 	})
 
 	for _, data := range rssPosts {
 		var slug, okSlug = data["slug"].(string)
-		var date, okDate = data["date"].(string)
+		var parsedDate, okDate = data["parsedDate"].(time.Time)
 		var title, _ = data["title"].(string)
 		var description, _ = data["description"].(string)
 		var category, _ = data["category"].([]string)
@@ -1019,14 +1037,7 @@ func main() {
 			postURL = fmt.Sprintf("%s/post/%s.html", baseURL, slug)
 		}
 
-		kst := time.FixedZone("KST", 9*60*60)
-		t, err := time.ParseInLocation("2006-01-02", date, kst)
-		var pubDate string
-		if err == nil {
-			pubDate = t.Format(time.RFC1123Z)
-		} else {
-			pubDate = date
-		}
+		pubDate := parsedDate.In(lib.KST).Format(time.RFC1123Z)
 
 		rssItems = append(rssItems, RSSItem{
 			Title:       title,
