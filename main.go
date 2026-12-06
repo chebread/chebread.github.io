@@ -979,10 +979,14 @@ func main() {
 	fmt.Printf("success: %s - 파일 생성\n", sitemapPath)
 
 	// RSS Feed 생성
+	type RSSCData struct {
+		Value string `xml:",cdata"`
+	}
+
 	type RSSItem struct {
 		Title       string   `xml:"title"`
 		Link        string   `xml:"link"`
-		Description string   `xml:"description"`
+		Description RSSCData `xml:"description"`
 		PubDate     string   `xml:"pubDate"`
 		GUID        string   `xml:"guid"`
 		Categories  []string `xml:"category"`
@@ -1039,10 +1043,15 @@ func main() {
 
 		pubDate := parsedDate.In(lib.KST).Format(time.RFC1123Z)
 
+		var rssDescription string
+		if description != "" {
+			rssDescription = "<p>" + stdhtml.EscapeString(description) + "</p>"
+		}
+
 		rssItems = append(rssItems, RSSItem{
 			Title:       title,
 			Link:        postURL,
-			Description: description,
+			Description: RSSCData{Value: rssDescription},
 			PubDate:     pubDate,
 			GUID:        postURL,
 			Categories:  category,
