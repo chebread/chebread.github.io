@@ -998,12 +998,23 @@ func main() {
 		Value string `xml:",cdata"`
 	}
 
+	type AtomLink struct {
+		Href string `xml:"href,attr"`
+		Rel  string `xml:"rel,attr"`
+		Type string `xml:"type,attr"`
+	}
+
+	type RSSGUID struct {
+		IsPermaLink bool   `xml:"isPermaLink,attr"`
+		Value       string `xml:",chardata"`
+	}
+
 	type RSSItem struct {
 		Title       string   `xml:"title"`
 		Link        string   `xml:"link"`
 		Description RSSCData `xml:"description"`
 		PubDate     string   `xml:"pubDate"`
-		GUID        string   `xml:"guid"`
+		GUID        RSSGUID  `xml:"guid"`
 		Categories  []string `xml:"category"`
 	}
 
@@ -1014,13 +1025,15 @@ func main() {
 		Language      string    `xml:"language"`
 		LastBuildDate string    `xml:"lastBuildDate"`
 		Generator     string    `xml:"generator"`
+		AtomLink      AtomLink  `xml:"atom:link"`
 		Items         []RSSItem `xml:"item"`
 	}
 
 	type RSSFeed struct {
-		XMLName xml.Name   `xml:"rss"`
-		Version string     `xml:"version,attr"`
-		Channel RSSChannel `xml:"channel"`
+		XMLName   xml.Name   `xml:"rss"`
+		Version   string     `xml:"version,attr"`
+		XmlnsAtom string     `xml:"xmlns:atom,attr"`
+		Channel   RSSChannel `xml:"channel"`
 	}
 
 	fmt.Println()
@@ -1070,13 +1083,14 @@ func main() {
 			Link:        postURL,
 			Description: RSSCData{Value: rssDescription},
 			PubDate:     pubDate,
-			GUID:        postURL,
+			GUID:        RSSGUID{IsPermaLink: true, Value: postURL},
 			Categories:  category,
 		})
 	}
 
 	var rssFeed = &RSSFeed{
-		Version: "2.0",
+		Version:   "2.0",
+		XmlnsAtom: "http://www.w3.org/2005/Atom",
 		Channel: RSSChannel{
 			Title:         "차한음 블로그",
 			Link:          baseURL,
@@ -1084,7 +1098,12 @@ func main() {
 			Language:      "ko-KR",
 			LastBuildDate: time.Now().Format(time.RFC1123Z),
 			Generator:     "Go Custom SSG",
-			Items:         rssItems,
+			AtomLink: AtomLink{
+				Href: fmt.Sprintf("%s/rss.xml", baseURL),
+				Rel:  "self",
+				Type: "application/rss+xml",
+			},
+			Items: rssItems,
 		},
 	}
 
