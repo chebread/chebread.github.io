@@ -45,20 +45,6 @@ function getTargetElementByHash(hash: string): HTMLElement | null {
   return document.getElementById(decodedId) || document.getElementById(rawId);
 }
 
-function scrollElementToViewportPosition(target: HTMLElement): void {
-  const nav = document.querySelector<HTMLElement>('.post-nav, .home-nav, .about-nav');
-  const navHeight = nav ? nav.getBoundingClientRect().height : 0;
-
-  const rect = target.getBoundingClientRect();
-  const currentScrollY = typeof window.scrollY === 'number' ? window.scrollY : window.pageYOffset;
-  const targetViewportY = Math.max(navHeight + 16, window.innerHeight * 0.45);
-  const targetCenter = rect.top + currentScrollY + rect.height / 2;
-  const maxScrollY = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-  const targetTop = Math.min(maxScrollY, Math.max(0, targetCenter - targetViewportY));
-
-  window.scrollTo(0, targetTop);
-}
-
 function initializeAnchorScroll(): void {
   const anchorLinks = document.querySelectorAll<HTMLAnchorElement>('.markdown-body a[href^="#"]');
 
@@ -85,7 +71,7 @@ function initializeAnchorScroll(): void {
       if (window.location.hash !== href) {
         history.replaceState(null, '', href);
       }
-      scrollElementToViewportPosition(target);
+      target.scrollIntoView();
     });
   });
 }

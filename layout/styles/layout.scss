@@ -115,6 +115,32 @@ body {
     ul ol ul {
         list-style-type: square;
     }
+
+    h1, h2, h3, h4, h5, h6 {
+        > .anchor {
+            display: inline-flex;
+            align-items: center;
+            float: none;
+            height: 1.25em;
+            margin-left: 0.35rem;
+            padding-right: 0;
+            vertical-align: top;
+
+            .octicon-link {
+                display: inline-flex;
+                align-items: center;
+            }
+        }
+    }
+
+    [id^="fn:"],
+    [id^="fnref:"] {
+        scroll-margin-top: max(0px, calc(45vh - 5rem));
+    }
+
+    [id^="fnref:"] {
+        display: inline-block;
+    }
 }
 
 /* fix: Failed to resolve iPad Safari mobile mode touch element shrinking issue */

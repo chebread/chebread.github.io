@@ -167,6 +167,7 @@ func main() {
 				),
 			),
 			lib.MarkExtension,
+			lib.HeadingAnchorExtension,
 			passthrough.New(
 				passthrough.Config{
 					InlineDelimiters: []passthrough.Delimiters{
