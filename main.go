@@ -901,10 +901,9 @@ func main() {
 
 	// sitemap.xml 처리
 	type SitemapURL struct {
-		XMLName    xml.Name `xml:"url"`
-		Loc        string   `xml:"loc"`
-		LastMod    string   `xml:"lastmod"`
-		ChangeFreq string   `xml:"changefreq"`
+		XMLName xml.Name `xml:"url"`
+		Loc     string   `xml:"loc"`
+		LastMod string   `xml:"lastmod,omitempty"`
 	}
 
 	type URLSet struct {
@@ -926,20 +925,31 @@ func main() {
 		XSILocation: "http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd",
 	}
 
-	var today = time.Now().Format("2006-01-02")
-
 	aboutPage := "about.html"
+	postsPage := "posts.html"
 	if appEnv == "production" {
 		aboutPage = "about"
+		postsPage = "posts"
 	}
-	var staticPages = []string{"", aboutPage} // index.html은 경로가 "" 임.
+	var staticPages = []string{"", aboutPage, postsPage} // index.html은 경로가 "" 임.
 	for _, page := range staticPages {
 		urlEntry := SitemapURL{
-			Loc:        fmt.Sprintf("%s/%s", baseURL, page),
-			LastMod:    today,
-			ChangeFreq: "monthly",
+			Loc: fmt.Sprintf("%s/%s", baseURL, page),
 		}
 		urlset.URLs = append(urlset.URLs, urlEntry)
+	}
+
+	for _, category := range categories {
+		encodedCategorySlug := url.PathEscape(lib.SlugifyPath(category))
+		var categoryURL string
+		if appEnv == "production" {
+			categoryURL = fmt.Sprintf("%s/posts/%s", baseURL, encodedCategorySlug)
+		} else {
+			categoryURL = fmt.Sprintf("%s/posts/%s.html", baseURL, encodedCategorySlug)
+		}
+		urlset.URLs = append(urlset.URLs, SitemapURL{
+			Loc: categoryURL,
+		})
 	}
 
 	for _, data := range postsData {
@@ -960,9 +970,8 @@ func main() {
 		}
 
 		var urlEntry = SitemapURL{
-			Loc:        postURL,
-			LastMod:    parsedDate.Format("2006-01-02"), // 포스트의 실제 최종 수정일
-			ChangeFreq: "weekly",                         // 포스트는 비교적 자주 변경될 수 있으므로 weekly로 설정함
+			Loc:     postURL,
+			LastMod: parsedDate.Format("2006-01-02"), // 포스트의 실제 최종 수정일
 		}
 		urlset.URLs = append(urlset.URLs, urlEntry)
 	}
