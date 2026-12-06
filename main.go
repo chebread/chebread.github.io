@@ -1013,6 +1013,7 @@ func main() {
 		Title       string   `xml:"title"`
 		Link        string   `xml:"link"`
 		Description RSSCData `xml:"description"`
+		Author      string   `xml:"author"`
 		PubDate     string   `xml:"pubDate"`
 		GUID        RSSGUID  `xml:"guid"`
 		Categories  []string `xml:"category"`
@@ -1082,6 +1083,7 @@ func main() {
 			Title:       title,
 			Link:        postURL,
 			Description: RSSCData{Value: rssDescription},
+			Author:      "che@chebread.org (차한음)",
 			PubDate:     pubDate,
 			GUID:        RSSGUID{IsPermaLink: true, Value: postURL},
 			Categories:  category,
