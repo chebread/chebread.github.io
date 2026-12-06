@@ -1034,11 +1034,13 @@ func main() {
 			continue
 		}
 
+		encodedSlug := url.PathEscape(slug)
+
 		var postURL string
 		if appEnv == "production" {
-			postURL = fmt.Sprintf("%s/post/%s", baseURL, slug)
+			postURL = fmt.Sprintf("%s/post/%s", baseURL, encodedSlug)
 		} else {
-			postURL = fmt.Sprintf("%s/post/%s.html", baseURL, slug)
+			postURL = fmt.Sprintf("%s/post/%s.html", baseURL, encodedSlug)
 		}
 
 		pubDate := parsedDate.In(lib.KST).Format(time.RFC1123Z)
