@@ -922,7 +922,7 @@ func main() {
 
 	var urlset = &URLSet{
 		Xmlns:       "http://www.sitemaps.org/schemas/sitemap/0.9",
-		XmlnsXSI:    "http://www.w3.1/XMLSchema-instance",
+		XmlnsXSI:    "http://www.w3.org/2001/XMLSchema-instance",
 		XSILocation: "http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd",
 	}
 
