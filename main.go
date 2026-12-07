@@ -724,13 +724,15 @@ func main() {
 			}
 		}
 
-		backButtonHTML :=
-			`<li>
+		postsURL := "/posts.html"
+		if appEnv == "production" {
+			postsURL = "/posts"
+		}
+		backButtonHTML := fmt.Sprintf(`<li>
 				<article class="back-link">
-					<a href="#" id="back">돌아가기...</a>
+					<a href="%s" id="back">돌아가기...</a>
 				</article>
-			</li>`
-			// onclick="history.back(); return false;"
+			</li>`, postsURL)
 		postListHtml.WriteString(backButtonHTML)
 
 		postListHtml.WriteString("</ul>")

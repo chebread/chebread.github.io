@@ -20,13 +20,41 @@ function initializeStickyNav() {
   updateScrolled();
 }
 
-function initializeBackLink() {
-  const backLinks = document.querySelectorAll('#back');
+function normalizePath(pathname: string): string {
+  return pathname.replace(/\.html$/, '').replace(/\/+$/, '') || '/';
+}
+
+function initializeBackLink(): void {
+  const backLinks = document.querySelectorAll<HTMLAnchorElement>('#back');
 
   backLinks.forEach(link => {
     link.addEventListener('click', (event) => {
-      event.preventDefault();
-      history.back();
+      if (
+        event.defaultPrevented ||
+        event.button !== 0 ||
+        event.metaKey ||
+        event.ctrlKey ||
+        event.shiftKey ||
+        event.altKey
+      ) {
+        return;
+      }
+
+      if (!document.referrer || window.history.length <= 1) return;
+
+      try {
+        const referrerUrl = new URL(document.referrer);
+        const targetUrl = new URL(link.href, window.location.origin);
+        if (
+          referrerUrl.origin === window.location.origin &&
+          normalizePath(referrerUrl.pathname) === normalizePath(targetUrl.pathname)
+        ) {
+          event.preventDefault();
+          history.back();
+        }
+      } catch {
+        // Fallback to native <a href> navigation when referrer parsing fails.
+      }
     });
   });
 }
