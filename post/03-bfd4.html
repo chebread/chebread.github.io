@@ -105,7 +105,7 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>코드 구조화</h2>
+                    <article class="markdown-body"><h2 id="코드-구조화">코드 구조화<a class="anchor" href="#코드-구조화" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>이제는 파이썬 코드를 어떻게 구조화하는지에 대해서 다룬다.</p>
 <p>귀도 반 로섬은 파이썬을 설계할 때 코드 구분을 위해서 괄호를 입력하지 않더라도 들여쓰기로 프로그램의 구조를 정의한 것이 충분하다고 생각했다.</p>
 <blockquote>
@@ -116,7 +116,7 @@
 <p>단, 들여쓰기를 쓸때는 스페이스와 탭을 혼용하면 안된다.</p>
 <p>파이썬은 들여쓰기를 코드 블록을 구분하는 중요한 기준으로 사용한다.</p>
 <p>탭과 스페이스를 혼용하면 파이썬 인터프리터가 들여쓰기를 정확하게 해석하지 못하여 <code>IndentationError</code>가 발생할 수 있다.</p>
-<h2>주석</h2>
+<h2 id="주석">주석<a class="anchor" href="#주석" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>프로그램에서 주석은 컴파일러와 인터프리터에 의해 무시되므로 실행되지 않는 부분이다.</strong></p>
 <p>코드를 설명하거나 나중에 어떤 문제를 고치기 위해 표시하는 등 다양한 목적으로 주석을 사용할 수 있다.</p>
 <p><code>#</code> 문자를 사용하여 주석을 표시한다. <code>#</code> 문자가 시작된 곳부터 그 라인의 마지막까지가 주석이다.</p>
@@ -124,7 +124,7 @@
 <p>파이썬에서는 여러 라인을 처리하는 주석이 없다.</p>
 <p><code>#</code> 문자가 문자열 안에 있다면 주석이 아닌 평범한 문자가 된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;quotes make the # harmless.&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>라인 유지</h2>
+</span></span></code></pre><h2 id="라인-유지">라인 유지<a class="anchor" href="#라인-유지" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>코드 라인에서 권장하는 최대 문자수는 80자다.</p>
 <p>80자를 코드가 넘어선다면, 백슬래시(<code>\</code>) 문자를 입력한 후에 다음 줄에 계속 입력해서 한 줄 처럼 실행되도록 설정이 가능하다.</p>
 <p>라인 유지 기능은 줄 끝에 <code>\</code>를 입력하면 파이썬은 다음줄을 여전히 같은 줄로 인식하는 기능이다.</p>
@@ -143,7 +143,7 @@
 </span></span><span class="line"><span class="cl"><span class="mi">4</span>
 </span></span><span class="line"><span class="cl"><span class="p">)</span>
 </span></span></code></pre><p>즉, 파이썬에서는 코드 한 줄을 여러 줄로 작성하는 방법은, 괄호(<code>()</code>)를 사용하거나 백슬래시(<code>\</code>)를 사용한다.</p>
-<h2>조건문</h2>
+<h2 id="조건문">조건문<a class="anchor" href="#조건문" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>if와 else는 조건이 <code>True, False</code>인지 확인하는 선언문(조건문)이다.</p>
 <p>if 조건 테스트에서는 괄호가 필요 없다.</p>
 <p>즉, 조건 테스트에 <code>if (disaster == True)</code> 와 같이 입력하면 안된다.</p>
@@ -165,9 +165,9 @@
 </span></span><span class="line"><span class="cl">		<span class="o">...</span>
 </span></span></code></pre><p>에서 <code>if furry:</code> 를 만족하므로 <code>else:</code> 는 무시된다. 그리고 <code>if large:</code> 를 만족하므로 <code>else:</code> 는 무시된다.</p>
 <p>조건 테스트가 두 개 이상이라면 if, elif, else 문을 사용한다.</p>
-<h2>if문 축약</h2>
+<h2 id="if문-축약">if문 축약<a class="anchor" href="#if문-축약" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>if x == True</code>는 <code>if x</code>로 축약이 가능하다.</p>
-<h2>비교 연산자</h2>
+<h2 id="비교-연산자">비교 연산자<a class="anchor" href="#비교-연산자" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <table>
 <thead>
 <tr>
@@ -207,14 +207,14 @@
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">x</span> <span class="o">&gt;</span> <span class="mi">3</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="kc">True</span>
-</span></span></code></pre><h2>논리(불리언) 연산자</h2>
+</span></span></code></pre><h2 id="논리불리언-연산자">논리(불리언) 연산자<a class="anchor" href="#논리불리언-연산자" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>논리(불리언) 연산자는 동시에 여러 개의 식을 비교할 때 최종 불리언 값을 판단하기 위해 사용한다.</p>
 <p>불리언 연산자는 비교 연산자보다 우선순위가 낮다.</p>
 <p>즉, 비교 연산을 먼저 실행한 후 불리언 연산을 실행한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">x</span> <span class="o">=</span> <span class="mi">7</span>
 </span></span><span class="line"><span class="cl"><span class="mi">5</span> <span class="o">&lt;</span> <span class="n">x</span> <span class="ow">and</span> <span class="n">x</span> <span class="o">&lt;</span> <span class="mi">10</span>
 </span></span></code></pre><p>5 &lt; x를 먼저 계산하고, 그 다음 x &lt; 10을 계산한 후 5 &lt; x and x &lt; 10을 평가한다.</p>
-<h2>연쇄 비교</h2>
+<h2 id="연쇄-비교">연쇄 비교<a class="anchor" href="#연쇄-비교" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬에서는 하나의 변수를 다음과 같이 여러번 비교하는 것을 허용한다. 이를 연쇄 비교라 한다.</p>
 <p>연쇄 비교에서는 연쇄적으로 비교 연산을 수행하고 이를 and로 묶어서 최종 불리언 값을 판단한다.</p>
 <p>즉,</p>
@@ -225,7 +225,7 @@
 </span></span></code></pre><p>이렇게 연쇄 비교되고,</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kc">True</span> <span class="ow">and</span> <span class="kc">True</span> <span class="ow">and</span> <span class="kc">True</span> <span class="o">=&gt;</span> <span class="kc">True</span>
 </span></span></code></pre><p>이렇게 최종적으로 <code>and</code>를 사용해서 비교가 되게 된다.</p>
-<h2>맴버십 연산자(<code>in</code>)</h2>
+<h2 id="맴버십-연산자in">맴버십 연산자(<code>in</code>)<a class="anchor" href="#맴버십-연산자in" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>맴버십 연산자(<code>in</code>)는 한 변수에 여러 값을 비교할 때 사용한다.</p>
 <p>맴버십 연산자는 특정 값이나 요소가 어떤 그룹 또는 집합에 속하는지 확인하는 데에 사용된다.</p>
 <p><code>not in</code>은 <code>in</code>의 반대이다.</p>
@@ -245,7 +245,7 @@
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">vowel_dict</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="s1">&#39;apple&#39;</span><span class="p">,</span> <span class="s1">&#39;e&#39;</span><span class="p">:</span><span class="s1">&#39;elephant&#39;</span><span class="p">,</span> <span class="s1">&#39;i&#39;</span><span class="p">:</span> <span class="o">...</span><span class="p">,</span> <span class="s1">&#39;o&#39;</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="s1">&#39;u&#39;</span><span class="p">:</span> <span class="o">...</span><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="n">letter</span> <span class="ow">in</span> <span class="n">vowel_dict</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="kc">True</span>
-</span></span></code></pre><h2>바다코끼리 연산자</h2>
+</span></span></code></pre><h2 id="바다코끼리-연산자">바다코끼리 연산자<a class="anchor" href="#바다코끼리-연산자" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>바다코끼리 연산자(<code>:=</code>)는 할당과 반환을 동시에 수행하는 연산자이다.</p>
 <p>할당 연산자는 할당만 수행하며, 바다코끼리 연산자는 할당과 반환을 동시에 수행한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">tweet_limit</span> <span class="o">=</span> <span class="mi">280</span>
@@ -256,14 +256,14 @@
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="s2">&#34;Went over by&#34;</span><span class="p">,</span> <span class="nb">abs</span><span class="p">(</span><span class="n">diff</span><span class="p">))</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">A</span> <span class="n">fitting</span> <span class="n">tweet</span>
-</span></span></code></pre><h2>표현식(expression)과 문(statement)</h2>
+</span></span></code></pre><h2 id="표현식expression과-문statement">표현식(expression)과 문(statement)<a class="anchor" href="#표현식expression과-문statement" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>표현식은 계산해서 결과를 반환하는 것이다.
 표현식은 값을 계산해서 반환하는 코드 조각이다.
 <strong>표현식은 반환값이 존재한다.</strong></p>
 <p>문은 무언가를 시키는 것이다.
 문은 어떤 동작을 수행하는 명령어이다.
 <strong>문은 반환값이 없다.</strong></p>
-<h2>print()</h2>
+<h2 id="print">print()<a class="anchor" href="#print" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong><code>print()</code> 는 화면에 객체를 출력하는 파이썬의 내장 함수(built-in function)다.</strong></p>
 <p><strong>print()로 화면에 출력하면 &quot;사람을 위한 출력 결과&quot;로 출력이 되게 된다.</strong></p>
 <p>사람을 위한 출력 결과로 출력된다는 것은, 이스케이프 시퀀스를 적용한 문자열을 출력하거나, 문자열 양 옆에 따옴표(<code>&quot;&quot;</code>)를 제거한 후 출력한다는 것을 의미한다.</p>
@@ -274,7 +274,7 @@
 </span></span></code></pre><p>print()는 마지막 인수의 출력 값 마지막에 줄바꿈 문자(개행 문자)를 붙인다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="s2">&#34;Duck.&#34;</span><span class="p">,</span> <span class="s2">&#34;duck.&#34;</span><span class="p">,</span> <span class="s2">&#34;duck!&#34;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="o">=&gt;</span> <span class="n">Duck</span><span class="o">.</span> <span class="n">duck</span><span class="o">.</span> <span class="n">duck</span><span class="err">!</span>\<span class="n">n</span>
-</span></span></code></pre><h2>input()</h2>
+</span></span></code></pre><h2 id="input">input()<a class="anchor" href="#input" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>input() 함수는 문자열 타입을 반환한다.</p>
 <p><code>input()</code> 함수는 사용자가 입력하는 모든 것을 문자열로 변환하여 반환한다.</p>
 <p>즉, input() 함수는 일반적인 문자열과 같다고 생각하고 코드를 작성하면 된다.</p>
@@ -315,6 +315,9 @@
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

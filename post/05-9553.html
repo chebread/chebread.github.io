@@ -105,24 +105,24 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>반복문</h2>
+                    <article class="markdown-body"><h2 id="반복문">반복문<a class="anchor" href="#반복문" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>코드를 한 번 이상 실행하려고 할 때 반복문(loop)가 필요하다.
 파이썬은 두 개의 반복문 while과 for이 있다.</p>
-<h2>while문</h2>
+<h2 id="while문">while문<a class="anchor" href="#while문" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>while 조건: ...</code> 형태로 쓰며, 조건이 참이면 while문을 실행하고, 조건이 거짓이면 while문이 종료된다.
 while 문이 종료되면 그 다음 줄이 실행된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">count</span> <span class="o">=</span> <span class="mi">1</span>
 </span></span><span class="line"><span class="cl"><span class="k">while</span> <span class="n">count</span> <span class="o">&lt;=</span> <span class="mi">5</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="n">count</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">	<span class="n">count</span> <span class="o">+=</span> <span class="mi">1</span> <span class="c1"># count++ 같이 증감 연산자는 파이썬에서 없다.</span>
-</span></span></code></pre><h2>while문 break</h2>
+</span></span></code></pre><h2 id="while문-break">while문 break<a class="anchor" href="#while문-break" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>while문에서 break를 사용하면 while문을 중단하여 탈출할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">	<span class="n">stuff</span> <span class="o">=</span> <span class="nb">input</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl">	<span class="k">if</span> <span class="n">stuff</span> <span class="o">==</span> <span class="s1">&#39;q&#39;</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">		<span class="k">break</span>
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="n">stuff</span><span class="o">.</span><span class="n">capitalize</span><span class="p">())</span>
-</span></span></code></pre><h2>while문 continue</h2>
+</span></span></code></pre><h2 id="while문-continue">while문 continue<a class="anchor" href="#while문-continue" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>다음 반복으로 즉시 건너뛸 때 continue를 사용한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">while</span> <span class="kc">True</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">	<span class="n">value</span> <span class="o">=</span> <span class="nb">input</span><span class="p">()</span>
@@ -133,7 +133,7 @@ while 문이 종료되면 그 다음 줄이 실행된다.</p>
 </span></span><span class="line"><span class="cl">		<span class="c1"># 짝수</span>
 </span></span><span class="line"><span class="cl">		<span class="k">continue</span>
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="n">number</span><span class="p">,</span> <span class="s2">&#34;squared is&#34;</span><span class="p">,</span> <span class="n">number</span> <span class="o">*</span> <span class="n">number</span><span class="p">)</span>
-</span></span></code></pre><h2>while-else문</h2>
+</span></span></code></pre><h2 id="while-else문">while-else문<a class="anchor" href="#while-else문" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>while 문을 작성하고, 그 아래에 else 문을 작성할 수 있다.
 반복문이 break를 쓰지 않고 자연스럽게 종료됬다면 else문이 실행된다.
 반복문이 break에 의해 종료되었다면 else문이 실행되지 않는다.</p>
@@ -152,7 +152,7 @@ while 문이 종료되면 그 다음 줄이 실행된다.</p>
 </span></span><span class="line"><span class="cl"><span class="n">중단</span>
 </span></span></code></pre><p>else문은 break 문에 의해 반복문이 중단되지 않고 모든 항목을 순회했는지 확인할 때 유용하다.</p>
 <p>while 문을 무언가를 찾는 것으로 생각하고, 찾지 못했다면 else문이 호출된다고 생각하면 좀 더 이해하기 쉬울 것이다.</p>
-<h2>for (in) 문</h2>
+<h2 id="for-in-문">for (in) 문<a class="anchor" href="#for-in-문" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬에서 이터레이터(iterator)는 유용하게 자주 쓰인다.
 이터레이터는 자료구조를 순회할 수 있도록 해준다.
 이터레이터는 데이터가 메모리에 맞지 않더라도 데이터 스트림을 처리할 수 있도록 허용해준다. =&gt; 터레이터가 모든 데이터를 한 번에 메모리에 올리지 않고, 필요할 때마다(요청할 때마다) 하나씩 값을 생성해서 반환한다는 뜻</p>
@@ -183,11 +183,11 @@ while 문이 종료되면 그 다음 줄이 실행된다.</p>
 </span></span><span class="line"><span class="cl"><span class="n">c</span>
 </span></span><span class="line"><span class="cl"><span class="n">d</span>
 </span></span></code></pre><p>while 문 보다는 for in 문의 방법이 더 파이써닉한 방법이다.</p>
-<h2>for 문 break</h2>
+<h2 id="for-문-break">for 문 break<a class="anchor" href="#for-문-break" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>break 문을 사용하여 for 문을 중단할 수 있다.</p>
-<h2>for 문 continue</h2>
+<h2 id="for-문-continue">for 문 continue<a class="anchor" href="#for-문-continue" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>continue 문을 사용하여 for 문을 다음 반복으로 즉시 건너뛸 수 있다.</p>
-<h2>for-else 문</h2>
+<h2 id="for-else-문">for-else 문<a class="anchor" href="#for-else-문" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>for 문을 작성하고, 그 아래에 else 문을 작성할 수 있다.
 반복문이 break를 쓰지 않고 자연스럽게 종료됬다면 else문이 실행된다.
 반복문이 break에 의해 종료되었다면 else문이 실행되지 않는다.</p>
@@ -203,7 +203,7 @@ while 문이 종료되면 그 다음 줄이 실행된다.</p>
 </span></span><span class="line"><span class="cl"><span class="n">리스트의</span> <span class="n">원소를</span> <span class="n">모두</span> <span class="n">출력했어요</span>
 </span></span></code></pre><p>else문은 break 문에 의해 반복문이 중단되지 않고 모든 항목을 순회했는지 확인할 때 유용하다.</p>
 <p>for 문을 무언가를 찾는 것으로 생각하고, 찾지 못했다면 else문이 호출된다고 생각하면 좀 더 이해하기 쉬울 것이다.</p>
-<h2>range() 함수</h2>
+<h2 id="range-함수">range() 함수<a class="anchor" href="#range-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>range(start, stop, step)</code> 의 형태로 숫자 시퀀스를 생성할 수 있다.</p>
 <p>range() 함수는 순회 가능한(이터러블) 객체를 반환한다.</p>
 <blockquote>
@@ -256,6 +256,9 @@ step이 2면 2씩 더해지는 거고, -2면 -2씩 더해지는 거다.</p>
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

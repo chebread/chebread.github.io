@@ -105,11 +105,11 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>파일과 디렉터리</h2>
+                    <article class="markdown-body"><h2 id="파일과-디렉터리">파일과 디렉터리<a class="anchor" href="#파일과-디렉터리" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파일(file)은 일련의 바이트이며 일부 파일 시스템(file system)에 저장되어 있는 파일 이름(filename)으로 접근한다.
 디렉터리(directory)는 파일과 다른 디렉터리의 모음집이다.
 폴더는 컴퓨터가 GUI를 얻었을 때 생겼으며, 디렉터리와 동의어다.</p>
-<h2>파일 입출력</h2>
+<h2 id="파일-입출력">파일 입출력<a class="anchor" href="#파일-입출력" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>데이터를 가장 간단하게 지속하려면 보통 파일(plain file)을 사용한다.
 이것을 플랫 파일(flat file)이라고 부르기도 한다.
 파일은 단지 파일 이름으로 저장된 바이트 시퀀스다.
@@ -120,7 +120,7 @@
 <p>Python은 이러한 'plain file'을 다룰 때, 그 안의 바이트를 어떻게 해석할지에 따라 크게 두 가지 종류(텍스트 파일 (Text File), 바이너리 파일 (Binary File))로 구분합니다. 이 두 종류 모두 'plain file'의 범주에 속합니다.</p>
 <p>텍스트 파일: 파일 안의 바이트들이 특정 인코딩(예: UTF-8) 규칙에 따라 인간이 읽을 수 있는 문자로 해석될 수 있는 플레인 파일이다.
 바이너리 파일: 파일 안의 바이트들이 문자뿐만 아니라 이미지, 소리, 실행 코드 등 기계가 해석해야 하는 원시(raw) 데이터를 포함하는 플레인 파일이다.</p>
-<h2>생성하기/열기: open()</h2>
+<h2 id="생성하기열기-open">생성하기/열기: open()<a class="anchor" href="#생성하기열기-open" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>open() 함수는</p>
 <ul>
 <li>기존 파일 읽기</li>
@@ -164,12 +164,12 @@
 <p>파일 확장자(extension)의 핵심 역할은 해당 파일의 종류(format)가 무엇인지 알려주는 역할을 한다. 단, 확장자는 단지 파일 이름의 일부일 뿐인 관례(convention)이자 약속이다. 확장자가 파일의 실제 내용을 보장하지는 않는다. 예를 들어, <code>music.mp3</code> 파일의 이름을 <code>music.txt</code>로 바꿀 수 있다.</p>
 <p>확장자가 없는 파일도 똑같은 파일이다. 확장자가 없다는 것은 그저 이름에 '꼬리표'가 붙어있지 않다는 의미일 뿐, 파일의 본질(바이트 시퀀스)이 달라지는 것은 아니다.</p>
 </blockquote>
-<h2>파일 닫기: close()</h2>
+<h2 id="파일-닫기-close">파일 닫기: close()<a class="anchor" href="#파일-닫기-close" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파일을 열은 후 다 사용했다면, 사용한 메모리를 해제(free)하기 위해 파일을 닫아야 한다.
 파일은 <code>fileobj</code> 객체의 <code>close()</code> 메서드로 해제한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">fout</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;oops.txt&#39;</span><span class="p">,</span> <span class="s1">&#39;wt&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">fout</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
-</span></span></code></pre><h2>텍스트 파일 쓰기: print()</h2>
+</span></span></code></pre><h2 id="텍스트-파일-쓰기-print">텍스트 파일 쓰기: print()<a class="anchor" href="#텍스트-파일-쓰기-print" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>print() 함수에서 file=fileobj 인수를 추가하여 내용을 쓸 수 있다.
 print() 함수에서 file 인수가 없다면, print() 함수는 터미널인 표준 출력에 내용을 쓴다.
 <code>print()</code> 함수에서 <code>file</code> 인수를 생략하면, file 인수에는 기본값인 <code>sys.stdout</code> 으로 설정된다.
@@ -191,7 +191,7 @@ print() 함수에서 file 인수가 없다면, print() 함수는 터미널인 �
 </span></span></code></pre><ul>
 <li><input disabled="" type="checkbox"> print 함수, input 함수는 따로 정리하기</li>
 </ul>
-<h2>텍스트 파일 쓰기: write()</h2>
+<h2 id="텍스트-파일-쓰기-write">텍스트 파일 쓰기: write()<a class="anchor" href="#텍스트-파일-쓰기-write" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>write() 함수를 사용하여 파일에 내용을 쓸 수 있다.
 write() 함수는 <code>fileobj.write(쓸 내용)</code> 이렇게 사용한다.
 write() 함수는 텍스트 모드에서 파일에 쓴 문자(character)의 수를 반환한다.
@@ -239,7 +239,7 @@ write() 함수는 이진 모드에서 파일에 쓴 바이트(byte)의 수를 �
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;exists!&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;exists!&#39;</span>
-</span></span></code></pre><h2>텍스트 파일 읽기: read()</h2>
+</span></span></code></pre><h2 id="텍스트-파일-읽기-read">텍스트 파일 읽기: read()<a class="anchor" href="#텍스트-파일-읽기-read" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>read() 함수를 인수 없이 호출하여 한 번에 파일 전체 내용을 읽을 수 있다.
 그러나, 대형 파일로 이 작업을 수행할 때 많은 메모리가 소비되므로 주의해야 한다.
 read() 함수를 사용하기 위해서는, <code>'r'</code> 모드로 파일을 열여야 한다.
@@ -264,7 +264,7 @@ read() 함수에 최대 읽을 문자 수를 인수로 입력한다.</p>
 <p><code>while</code> 루프가 계속 돌다가 파일 내용을 모두 읽고 나면, <code>fragment = fin.read(chunk)</code> 라인에서 <code>fragment</code> 변수에는 <code>''</code> 값이 저장된다.
 파이썬에서는 모든 객체를 참 또는 거짓으로 평가할 수 있다.
 not fragment 를 하게 되면 fragment가 공백이면 True가 된다. 파이썬에서 거짓으로 평가되는 것 외에는 모두 참으로 평가된다. 그러므로 공백이 아니면 not fragment는 False가 될 것이다.</p>
-<h2>텍스트 파일 읽기: readline()</h2>
+<h2 id="텍스트-파일-읽기-readline">텍스트 파일 읽기: readline()<a class="anchor" href="#텍스트-파일-읽기-readline" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>readline() 함수를 사용하여 파일을 줄 단위로 읽을 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">poem</span> <span class="o">=</span> <span class="s1">&#39;&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">fin</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;relativity&#39;</span><span class="p">,</span> <span class="s1">&#39;rt&#39;</span><span class="p">)</span>
@@ -277,7 +277,7 @@ not fragment 를 하게 되면 fragment가 공백이면 True가 된다. 파이�
 </span></span></code></pre><p>텍스트 파일의 빈 줄의 길이는 1이고('\n'), 이것을 True로 인식한다.
 주의할 점, 텍스트 파일의 빈 줄은 시각적으로 비어있을 뿐, 실제로는 한 줄을 구성하는 <code>\n</code> 문자를 포함하고 있다.
 readline() 함수는 read() 함수처럼 파일 끝에 도달했을 때, False로 간주하는 빈 문자열을 반환한다.</p>
-<h2>텍스트 파일 읽기: 이터레이터</h2>
+<h2 id="텍스트-파일-읽기-이터레이터">텍스트 파일 읽기: 이터레이터<a class="anchor" href="#텍스트-파일-읽기-이터레이터" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>텍스트 파일을 가장 읽기 쉬운 방법은 이터레이터를 사용하는 것이다.
 <code>open()</code> 함수는 파일 객체를 반환한다.
 이 파일 객체를 순환(iterate)하면, 그 파일의 내용을 한 줄씩 순서대로 읽어올 수 있다.</p>
@@ -286,7 +286,7 @@ readline() 함수는 read() 함수처럼 파일 끝에 도달했을 때, False�
 </span></span><span class="line"><span class="cl"><span class="k">for</span> <span class="n">line</span> <span class="ow">in</span> <span class="n">fin</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">	<span class="n">poem</span> <span class="o">+=</span> <span class="n">line</span>
 </span></span><span class="line"><span class="cl"><span class="n">fin</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
-</span></span></code></pre><h2>텍스트 파일 읽기: readlines()</h2>
+</span></span></code></pre><h2 id="텍스트-파일-읽기-readlines">텍스트 파일 읽기: readlines()<a class="anchor" href="#텍스트-파일-읽기-readlines" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>readlines() 함수는 한 번에 모든 줄을 읽고, 한 줄로 된 문자열가 담긴 리스트(list)를 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">fin</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;relativity&#39;</span><span class="p">,</span> <span class="s1">&#39;rt&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">lines</span> <span class="o">=</span> <span class="n">fin</span><span class="o">.</span><span class="n">readlines</span><span class="p">()</span>
@@ -297,7 +297,7 @@ readline() 함수는 read() 함수처럼 파일 끝에 도달했을 때, False�
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
 </span></span></code></pre><p>단, 각 줄에는 개행문자가 포함되어 있을 수도 있고 없을 수도 있다.
 <code>readlines()</code> 함수는 단지 파일에 있는 내용을 정직하게 그대로 읽어오는 것만 수행한다.</p>
-<h2>이진 파일 쓰기: write()</h2>
+<h2 id="이진-파일-쓰기-write">이진 파일 쓰기: write()<a class="anchor" href="#이진-파일-쓰기-write" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>mode를 <code>b</code> 로 변경시, 파일은 이진 모드로 열린다.
 그러면 문자열 대신 바이트를 읽고-쓸 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">bdata</span> <span class="o">=</span> <span class="nb">bytes</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">256</span><span class="p">))</span>
@@ -316,12 +316,12 @@ readline() 함수는 read() 함수처럼 파일 끝에 도달했을 때, False�
 </span></span><span class="line"><span class="cl">	<span class="n">fout</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">bdata</span><span class="p">[</span><span class="n">offset</span><span class="p">:</span><span class="n">offset</span><span class="o">+</span><span class="n">chuck</span><span class="p">])</span>
 </span></span><span class="line"><span class="cl">	<span class="n">offset</span> <span class="o">+=</span> <span class="n">chuck</span>
 </span></span><span class="line"><span class="cl"><span class="n">fout</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
-</span></span></code></pre><h2>이진 파일 읽기: read()</h2>
+</span></span></code></pre><h2 id="이진-파일-읽기-read">이진 파일 읽기: read()<a class="anchor" href="#이진-파일-읽기-read" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파일을 rb 모드 또는 <code>+</code> 모드로 열어서 이진 파일을 읽을 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">fin</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;bfile&#39;</span><span class="p">,</span> <span class="s1">&#39;rb&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">bdata</span> <span class="o">=</span> <span class="n">fin</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">fin</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
-</span></span></code></pre><h2>자동으로 파일 닫기: with</h2>
+</span></span></code></pre><h2 id="자동으로-파일-닫기-with">자동으로 파일 닫기: with<a class="anchor" href="#자동으로-파일-닫기-with" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>열려 있는 파일을 닫지 않았을 때, 파이썬은 이 파일이 더 이상 참조되지 않는 것을 확인한 뒤 파일을 닫는다.
 이것은 함수 안에 파일을 열어놓고 이를 명시적으로 닫지 않더라도 함수가 끝날 때 자동으로 파일이 닫힌다는 것을 의미한다.
 그러나 오랫동안 작동하는 함수 혹은 메인 프로그램에 파일을 열어 놓았다면, 파일에 쓰는 것을 마치기 위해 명시적으로 파일을 닫아야 한다.
@@ -358,16 +358,16 @@ readline() 함수는 read() 함수처럼 파일 끝에 도달했을 때, False�
 단, <code>with</code> 문은 파일만을 위한 문법이 아니며, <code>with</code> 문은 파이썬의 컨텍스트 관리 구문(Context Management Statement) 이라는 범용적인 문법이다.</p>
 <p>더불어, 주의할 점은 파이썬의 <code>with</code> 문은 새로운 스코프(scope)를 만들지 않는다는 것이다.
 따라서 <code>with</code> 블록 안에서 생성하고 값을 할당한 변수(<code>today_string</code>)는 <code>with</code> 블록이 끝난 후에도 해당 스코프(예: 함수 내부, 전역 등)에서 계속해서 접근하고 사용할 수 있다.</p>
-<h2>파일 위치 찾기: tell(), seek()</h2>
+<h2 id="파일-위치-찾기-tell-seek">파일 위치 찾기: tell(), seek()<a class="anchor" href="#파일-위치-찾기-tell-seek" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>tell() 함수는 파일 시작 위치에서 현재 오프셋을 바이트 단위로 반환한다.
 seek() 함수는 다른 바이트 오프셋으로 위치를 이동한다.</p>
-<h2>메모리 메핑: mmap 모듈</h2>
+<h2 id="메모리-메핑-mmap-모듈">메모리 메핑: mmap 모듈<a class="anchor" href="#메모리-메핑-mmap-모듈" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파일을 읽고 쓰는 것의 대안은 표준 mmap 모듈로 파일을 메모리에 메핑하는 것이다.
 <code>mmap</code>모듈은 운영체제의 가상 메모리 기능을 활용하여, 디스크 상의 파일을 메모리의 배열처럼 직접 다루게 해주는 강력하고 효율적인 고급 파일 처리 기법이다.</p>
-<h2>파일 명령어</h2>
+<h2 id="파일-명령어">파일 명령어<a class="anchor" href="#파일-명령어" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬은 다른 언어들처럼 유닉스의 파일 연산 패턴을 지니고 있다.
 파이썬이 os.path 모듈과 새로운 pathlib 모듈로 이러한 작업을 처리하는 방법을 살펴본다.</p>
-<h2>존재 여부 확인하기: exists()</h2>
+<h2 id="존재-여부-확인하기-exists">존재 여부 확인하기: exists()<a class="anchor" href="#존재-여부-확인하기-exists" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파일 혹은 디렉터리가 실존하는지 확인하기 위해 os.path 모듈의 exists() 함수를 사용한다.
 exists() 함수의 반환값은 불리언이다.
 exists() 함수의 인수로 상대 경로와 절대 경로를 사용할 수 있다.</p>
@@ -391,7 +391,7 @@ exists() 함수의 인수로 상대 경로와 절대 경로를 사용할 수 있
 </span></span><span class="line"><span class="cl"><span class="kc">True</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">exists</span><span class="p">(</span><span class="s1">&#39;..&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">True</span>
-</span></span></code></pre><h2>파일 확인하기: isfile()</h2>
+</span></span></code></pre><h2 id="파일-확인하기-isfile">파일 확인하기: isfile()<a class="anchor" href="#파일-확인하기-isfile" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os.path 모듈의 isfile() 함수는 인수로 절대/상대 경로를 전달하여 해당 경로의 것이 실존하는지, 파일인지 확인한다.
 isfile() 함수는 실존하지 않거나 파일이 아니라면, False를 반환한다.
 isfile() 함수는 실존하거나 파일이라면, True를 반환한다.</p>
@@ -399,7 +399,7 @@ isfile() 함수는 실존하거나 파일이라면, True를 반환한다.</p>
 </span></span><span class="line"><span class="cl"><span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;oops.txt&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isfile</span><span class="p">(</span><span class="n">name</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">True</span>
-</span></span></code></pre><h2>디렉터리 확인하기: isdir()</h2>
+</span></span></code></pre><h2 id="디렉터리-확인하기-isdir">디렉터리 확인하기: isdir()<a class="anchor" href="#디렉터리-확인하기-isdir" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os.path 모듈의  isdir() 함수는 인수로 절대/상대 경로를 전달하여 해당 경로의 것이 실존하는지, 디렉터리인지 확인한다.
 isdir() 함수는 실존하지 않거나 디렉터리가 아니라면, False를 반환한다.
 isdir() 함수는 실존하거나 디렉터리라면, True를 반환한다.</p>
@@ -410,7 +410,7 @@ isdir() 함수는 실존하거나 디렉터리라면, True를 반환한다.</p>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isdir</span><span class="p">(</span><span class="s1">&#39;.&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">True</span>
-</span></span></code></pre><h2>절대 경로 확인하기: isabs()</h2>
+</span></span></code></pre><h2 id="절대-경로-확인하기-isabs">절대 경로 확인하기: isabs()<a class="anchor" href="#절대-경로-확인하기-isabs" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os.path 모듈의 isabs() 함수는 인수가 절대 경로인지 확인한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;oops.txt&#39;</span>
@@ -419,19 +419,19 @@ isdir() 함수는 실존하거나 디렉터리라면, True를 반환한다.</p>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">isabs</span><span class="p">(</span><span class="s1">&#39;/big/fake&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">True</span>
-</span></span></code></pre><h2>파일 복사하기: copy()</h2>
+</span></span></code></pre><h2 id="파일-복사하기-copy">파일 복사하기: copy()<a class="anchor" href="#파일-복사하기-copy" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>shutil 모듈의 copy(file1, file2) 함수는 file1 파일을 file2에 복사한다.
 단, 디렉터리는 복사할 수 없다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">shutil</span>
 </span></span><span class="line"><span class="cl"><span class="n">shutil</span><span class="o">.</span><span class="n">copy</span><span class="p">(</span><span class="s1">&#39;oops.txt&#39;</span><span class="p">,</span> <span class="s1">&#39;ohno.txt&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>파일 이름 바꾸기: rename()</h2>
+</span></span></code></pre><h2 id="파일-이름-바꾸기-rename">파일 이름 바꾸기: rename()<a class="anchor" href="#파일-이름-바꾸기-rename" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os 모듈의 rename() 함수는 파일 이름을 변경한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="s1">&#39;ohno.txt&#39;</span><span class="p">,</span> <span class="s1">&#39;ohwell.txt&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>연결하기: link(), symlink()</h2>
+</span></span></code></pre><h2 id="연결하기-link-symlink">연결하기: link(), symlink()<a class="anchor" href="#연결하기-link-symlink" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>link() 함수는 하드 링크를 생성한다.
 symlink() 함수는 심볼릭 링크를 생성한다.</p>
-<h2>권한 바꾸기: chmod()</h2>
+<h2 id="권한-바꾸기-chmod">권한 바꾸기: chmod()<a class="anchor" href="#권한-바꾸기-chmod" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os 모듈의 chmod() 는 파일 권한(permission)을 변경한다.
 파일 권한은 사용자에 대한 읽기, 쓰기, 실행권한, 사용자가 속한 그룹과 나머지에 대한 권한이 있다.
 이 명령은 사용자, 그룹, 나머지 권한을 묶어서 압축된 8진수의 값을 취한다.</p>
@@ -442,41 +442,41 @@ symlink() 함수는 심볼릭 링크를 생성한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">stat</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">chmod</span><span class="p">(</span><span class="s1">&#39;oops.txt&#39;</span><span class="p">,</span> <span class="n">stat</span><span class="o">.</span><span class="n">S_IRUSR</span><span class="p">)</span>
-</span></span></code></pre><h2>소유권 바꾸기: chown()</h2>
+</span></span></code></pre><h2 id="소유권-바꾸기-chown">소유권 바꾸기: chown()<a class="anchor" href="#소유권-바꾸기-chown" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os 모듈의 chown() 함수는 숫자로된 사용자 아이디(uid)와 그룹 아이디(gid)를 지정하여 파일의 소유자와 그룹에 대한 소유권(ownership)을 바꿀 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">uid</span> <span class="o">=</span> <span class="mi">5</span>
 </span></span><span class="line"><span class="cl"><span class="n">gid</span> <span class="o">=</span> <span class="mi">22</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">chown</span><span class="p">(</span><span class="s1">&#39;oops.txt&#39;</span><span class="p">,</span> <span class="n">uid</span><span class="p">,</span> <span class="n">gid</span><span class="p">)</span>
-</span></span></code></pre><h2>파일 지우기: remove()</h2>
+</span></span></code></pre><h2 id="파일-지우기-remove">파일 지우기: remove()<a class="anchor" href="#파일-지우기-remove" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os 모듈의 remove() 함수를 사용하여 파일을 삭제할 수 있다.
 삭제하려는 파일이 존재하지 않을 경우, <code>os.remove()</code> 함수는  예외(Exception)를 발생시킨다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="s1">&#39;oops.txt&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>디렉터리 명령어</h2>
+</span></span></code></pre><h2 id="디렉터리-명령어">디렉터리 명령어<a class="anchor" href="#디렉터리-명령어" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>대부분 운영체제에서 파일은 디렉터리(폴더)의 계층 구조 안에 존재한다.
 이러한 모든 파일과 디렉터리의 컨테이너는 파일 시스템(볼륨(volume))이다.
 표준 os 모듈은 이러한 운영체제의 특성을 처리하고, 조작할 수 있는 함수를 제공한다.</p>
-<h2>디텍터리 생성하기: mkdir()</h2>
+<h2 id="디텍터리-생성하기-mkdir">디텍터리 생성하기: mkdir()<a class="anchor" href="#디텍터리-생성하기-mkdir" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os 모듈의 mkdir() 함수를 사용하여 디렉터리를 생성한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">mkdir</span><span class="p">(</span><span class="s1">&#39;poems&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>디렉터리 삭제하기: rmdir()</h2>
+</span></span></code></pre><h2 id="디렉터리-삭제하기-rmdir">디렉터리 삭제하기: rmdir()<a class="anchor" href="#디렉터리-삭제하기-rmdir" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os 모듈의 rmdir() 함수를 사용하여 디렉터리를 삭제한다</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">rmdir</span><span class="p">(</span><span class="s1">&#39;poems&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>콘텐츠 나열하기: listdir()</h2>
+</span></span></code></pre><h2 id="콘텐츠-나열하기-listdir">콘텐츠 나열하기: listdir()<a class="anchor" href="#콘텐츠-나열하기-listdir" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os 모듈의 listdir() 함수를 사용하여 디렉터리의 내용을 리스트 타입으로 나열한다.
 <code>os.listdir()</code>는 오직 해당 디렉터리 바로 아래에 있는 파일과 하위 디렉터리들의 이름까지만 나열한다.
 하위 디렉터리 안으로 더 들어가서 그 안에 있는 파일이나 폴더명까지 보여주지는 않는다.
 현재부터 하위의 모든 내용을 나열하기 위해서는 <code>os.walk()</code> 함수를 사용한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">listdir</span><span class="p">(</span><span class="s1">&#39;poems&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>현재 디렉터리 위치 바꾸기: chdir()</h2>
+</span></span></code></pre><h2 id="현재-디렉터리-위치-바꾸기-chdir">현재 디렉터리 위치 바꾸기: chdir()<a class="anchor" href="#현재-디렉터리-위치-바꾸기-chdir" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os 모듈의 chdir() 함수는 현재 디렉터리의 위치를 다른 디렉터리의 위치로 바꾼다.
 <code>os.chdir(새로운_경로)</code> 형태로 함수를 호출하며, 호출시 스크립트의 <code>현재 위치</code> 가 <code>새로운_경로</code>로 즉시 변경된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">chdir</span><span class="p">(</span><span class="s1">&#39;poems&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>일치하는 파일 나열하기: glob()</h2>
+</span></span></code></pre><h2 id="일치하는-파일-나열하기-glob">일치하는 파일 나열하기: glob()<a class="anchor" href="#일치하는-파일-나열하기-glob" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>glob 모듈의 glob() 함수는 복잡한 정규 표현식이 아닌, 유닉스 셸 규칙을 사용하여 일치하는 파일이나 디렉터리 이름을 검색해준다.
 규칙은 다음과 같다.</p>
 <ul>
@@ -498,7 +498,7 @@ symlink() 함수는 심볼릭 링크를 생성한다.</p>
 </span></span></code></pre><p>k or l or m으로 시작하고 e로 끝나는 단어를 찾는다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">glob</span><span class="o">.</span><span class="n">glob</span><span class="p">(</span><span class="s1">&#39;[klm]*e&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
-</span></span></code></pre><h2>경로 이름</h2>
+</span></span></code></pre><h2 id="경로-이름">경로 이름<a class="anchor" href="#경로-이름" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>모든 컴퓨터는 계층적 파일 시스템을 사용한다.
 디렉터리는 파일과 디렉터리를 다양한 형태로 포함한다.
 특정 파일 혹은 디렉터리를 참조하려면 경로 이름(pathname)이 필요하다.
@@ -523,15 +523,15 @@ MS-DOS가 나중에 폴더를 추가할 때 백슬래시를 사용해야 했다.
 <li>os.path.join() 으로 경로 이름을 만든다.</li>
 <li>pathlib 모듈을 사용한다.</li>
 </ul>
-<h2>절대 경로 얻기: abspath()</h2>
+<h2 id="절대-경로-얻기-abspath">절대 경로 얻기: abspath()<a class="anchor" href="#절대-경로-얻기-abspath" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os.path 모듈의 abspath() 함수는 상대 경로를 절대 경로로 만들어 준다.</p>
 <p>현재 디렉터리가 <code>/usr/gaberlunzie</code> 고, <code>oops.txt</code> 파일이 거기에 있다면, 다음과 같이 절대 경로를 만들 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
 </span></span><span class="line"><span class="cl"><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">abspath</span><span class="p">(</span><span class="s1">&#39;oops.txt&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;/usr/gaberlunzie/oops.txt&#39;</span>
-</span></span></code></pre><h2>심볼릭 링크 얻기: realpath()</h2>
+</span></span></code></pre><h2 id="심볼릭-링크-얻기-realpath">심볼릭 링크 얻기: realpath()<a class="anchor" href="#심볼릭-링크-얻기-realpath" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os.path 모듈의 realpath() 함수는 주어진 경로에 포함된 모든 심볼릭 링크(symbolic link) 요소를 해석하여, 해당 파일이나 디렉터리의 실제 물리적인 절대 경로를 반환한다.</p>
-<h2>경로 이름 작성하기: os.path.join()</h2>
+<h2 id="경로-이름-작성하기-ospathjoin">경로 이름 작성하기: os.path.join()<a class="anchor" href="#경로-이름-작성하기-ospathjoin" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>os.path.join() 을 호출하여 운영체제에 적합한 경로 구분 문자로 경로를 결합할 수 있다.
 <code>os.path.join</code>은 파일 시스템 경로를 다룰 때 발생할 수 있는 오류를 줄여주고, 코드의 호환성을 높여주는 필수적인 함수다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">os</span>
@@ -543,7 +543,7 @@ MS-DOS가 나중에 폴더를 추가할 때 백슬래시를 사용해야 했다.
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="s1">&#39;eek</span><span class="se">\\</span><span class="s1">urk</span><span class="se">\\</span><span class="s1">snort.txt&#39;</span>
 </span></span></code></pre><p>그러나, 이처럼 같은 코드가 실행되는 위치에 따라 다른 결과가 나온다면 문제가 될 수 있다.
 이러한 문제를 위해서 pathlib 모듈을 사용할 수 있다.</p>
-<h2>pathlib 모듈</h2>
+<h2 id="pathlib-모듈">pathlib 모듈<a class="anchor" href="#pathlib-모듈" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>pathlib 모듈은 os.path 모듈의 대안으로 사용할 수 있다.
 파일 시스템 경로 이름을 문자열로 취급하는 대신 Path 객체를 도입하여 파일 시스템 경로 이름을 더 높은 수준으로 처리한다.
 Path 클래스를 사용하여 Path 객체를 만든 후, 경로를 '/' 문자가 아닌 그냥 / 슬래시로 묶는다.
@@ -565,7 +565,7 @@ Path 클래스를 사용하여 Path 객체를 만든 후, 경로를 '/' 문자�
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">file_path</span><span class="o">.</span><span class="n">stem</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;snort&#39;</span>
-</span></span></code></pre><h2>BytesIO와 StringIO</h2>
+</span></span></code></pre><h2 id="bytesio와-stringio">BytesIO와 StringIO<a class="anchor" href="#bytesio와-stringio" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>(pass)</p>
 </article>
                 </div>
@@ -598,6 +598,9 @@ Path 클래스를 사용하여 Path 객체를 만든 후, 경로를 '/' 문자�
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

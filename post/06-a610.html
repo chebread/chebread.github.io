@@ -105,10 +105,10 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>자료구조</h2>
+                    <article class="markdown-body"><h2 id="자료구조">자료구조<a class="anchor" href="#자료구조" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>데이터 타입은 원자이고, 자료구조는 분자이다.</p>
 <p>파이썬에서 자료구조는 튜플, 리스트, 딕셔너리, 셋이 있다.</p>
-<h2>시퀀스</h2>
+<h2 id="시퀀스">시퀀스<a class="anchor" href="#시퀀스" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>시퀀스란 데이터를 순서대로 나열한 것을 의미한다.</p>
 <p>파이썬에서는 3가지의 시퀀스 타입(문자열, 리스트, 튜플)이 있다.</p>
 <p>모든 시퀀스는 순서가 유지되며, 정수 인덱싱을 지원하고, 길이가 존재한다.</p>
@@ -120,7 +120,7 @@
 <p>튜플과 리스트의 차이점은,</p>
 <p>튜플은 불변(immutable)이지만, 리스트는 가변(mutable)이다.</p>
 <p>튜플에 항목을 할당하고 나면 바꿀 수 없다. 리스트는 항목을 할당하고 나서 자유롭게 수정하거나 삭제할 수 있다.</p>
-<h2>튜플</h2>
+<h2 id="튜플">튜플<a class="anchor" href="#튜플" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>튜플은 다양한 방법으로 생성할 수 있다.</p>
 <p>튜플을 생성하는 방법은 비일관적(inconsistent)이다.</p>
 <p>튜플을 정의할 때는 괄호가 필요 없다.</p>
@@ -173,7 +173,7 @@
 <p>type('G',)라고 쓰면 인자가 두 개를 전달한 것이 아니라 하나만 전달한 것이니까 에러가 발생하는 거 아닌가?</p>
 <p>아니다. 파이썬은 전달된 인자의 <strong>개수</strong>를 기준으로 함수 호출을 처리하지, 인자에 “대입되지 않았다”고 해서 에러를 내지 않는다.</p>
 <p>즉, 파이썬에서는 &quot;함수에 전달된 인자의 개수와 그 인자들이 함수에 정의된 인자의 개수와 일치하는가?&quot;만 신경쓴다.</p>
-<h2>튜플 언패킹</h2>
+<h2 id="튜플-언패킹">튜플 언패킹<a class="anchor" href="#튜플-언패킹" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>튜플을 사용하여 한 번에 여러 변수에 값을 할당할 수 있다.</p>
 <p>이를 튜플 언패킹이라고 부른다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">marx_tuple</span> <span class="o">=</span> <span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">)</span>
@@ -197,7 +197,7 @@
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">b</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;a&#39;</span>
-</span></span></code></pre><h2>시퀀스 언패킹(이터러블 언패킹)</h2>
+</span></span></code></pre><h2 id="시퀀스-언패킹이터러블-언패킹">시퀀스 언패킹(이터러블 언패킹)<a class="anchor" href="#시퀀스-언패킹이터러블-언패킹" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>시퀀스 언패킹(이터러블 언패킹)은 이터러블(iterable)의 각 항목을 개별 변수에 할당하는 기능을 말합니다.
 즉, 할당문의 왼쪽에 여러 변수를 놓고, 오른쪽에 있는 이터러블의 각 요소를 이 변수들에 차례대로 할당하는 것이다.
 튜플 언패킹, 리스트 언패킹, ... 모두 통칭하여 시퀀스 언패킹이라고 부른다.
@@ -208,7 +208,7 @@
 </span></span><span class="line"><span class="cl"><span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="s1">&#39;AB&#39;</span>          <span class="c1"># 문자열 언패킹</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="nb">range</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span>      <span class="c1"># range 언패킹</span>
 </span></span></code></pre><p>참고로 <code>range()</code> 는 불변 시퀀스 타입이기에 가능하다.</p>
-<h2>시퀀스 언패킹 연산자(이터러블 언패킹 연산자)</h2>
+<h2 id="시퀀스-언패킹-연산자이터러블-언패킹-연산자">시퀀스 언패킹 연산자(이터러블 언패킹 연산자)<a class="anchor" href="#시퀀스-언패킹-연산자이터러블-언패킹-연산자" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>시퀀스 언패킹 연산자 <code>*</code>는 이터러블 객체를 풀어서 개별 요소로 분리할 때 사용한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="c1">#활용 1</span>
 </span></span><span class="line"><span class="cl"><span class="n">my_list</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
@@ -221,7 +221,7 @@
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">my_list2</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">func</span><span class="p">(</span><span class="o">*</span><span class="n">my_list2</span><span class="p">)</span> <span class="c1">#결과 : 1 2 3</span>
-</span></span></code></pre><h2>tuple()</h2>
+</span></span></code></pre><h2 id="tuple">tuple()<a class="anchor" href="#tuple" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>tuple()</code> 함수는 다른 객체를 튜플로 만들어 준다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">marx_list</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="nb">tuple</span><span class="p">(</span><span class="n">marx_list</span><span class="p">)</span>
@@ -229,17 +229,17 @@
 </span></span></code></pre><p><code>tuple()</code> 함수로 빈 튜플을 생성할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">a</span> <span class="o">=</span> <span class="nb">tuple</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="p">()</span>
-</span></span></code></pre><h2>튜플 결합하기</h2>
+</span></span></code></pre><h2 id="튜플-결합하기">튜플 결합하기<a class="anchor" href="#튜플-결합하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>+</code> 연산자를 사용하여 튜플을 결합할 수 있다.</p>
 <p>튜플을 결합하여 새 튜플을 만들 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="p">)</span> <span class="o">+</span> <span class="p">(</span><span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>튜플 항목 복제하기</h2>
+</span></span></code></pre><h2 id="튜플-항목-복제하기">튜플 항목 복제하기<a class="anchor" href="#튜플-항목-복제하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>*</code> 연산자를 사용하여 튜플의 전체 항목을 복제할 수 있다.</p>
 <p>튜플을 복제하여 새 튜플을 만들 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">)</span> <span class="o">*</span> <span class="mi">3</span>
 </span></span><span class="line"><span class="cl"><span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>튜플 비교하기</h2>
+</span></span></code></pre><h2 id="튜플-비교하기">튜플 비교하기<a class="anchor" href="#튜플-비교하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>tuple1 == tuple2</code> 은 <code>tuple1</code> 튜플과 <code>tuple2</code> 튜플의 모든 요소가 순서대로 동일한지 확인한다.</p>
 <p><code>tuple1 &gt;(=) tuple2</code> or <code>tuple1 &lt;(=) tuple2</code> 은 튜플의 요소들의 크기를 순서대로 비교하여 튜플의 크기를 비교한다.</p>
 <p>비교되는 튜플의 요소들은 같은 타입이어야 한다. 타입이 다른 경우, 비교는 의미가 없거나 예상치 못한 결과가 나올 수 있다.</p>
@@ -258,7 +258,7 @@
 <p>그래서 위의 튜플을 괄호로 묶어주면 에러는 해결된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">,)</span> <span class="o">&gt;</span> <span class="p">(</span><span class="s1">&#39;b&#39;</span><span class="p">,)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">False</span>
-</span></span></code></pre><h2>튜플 순회하기</h2>
+</span></span></code></pre><h2 id="튜플-순회하기">튜플 순회하기<a class="anchor" href="#튜플-순회하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>튜플 순회는 다른 타입과 똑같이 동작한다.</p>
 <p>for in 문으로 순회할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">words</span> <span class="o">=</span> <span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span>
@@ -267,7 +267,7 @@
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;a&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;b&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;c&#39;</span>
-</span></span></code></pre><h2>튜플 수정하기</h2>
+</span></span></code></pre><h2 id="튜플-수정하기">튜플 수정하기<a class="anchor" href="#튜플-수정하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>튜플 객체는 수정이 불가능하다.</p>
 <p><strong>주의해야 할 것은 튜플 객체 자체는 수정이 불가능하지만, 튜플을 참조하는 변수는 다른 튜플로 변경이 가능하다는 것이다.</strong></p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="s1">&#39;a&#39;</span><span class="p">,</span>
@@ -292,13 +292,13 @@
 </span></span><span class="line"><span class="cl"><span class="n">t1</span> <span class="o">+=</span> <span class="n">t2</span>
 </span></span><span class="line"><span class="cl"><span class="nb">id</span><span class="p">(</span><span class="n">t1</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="mf">4.</span><span class="o">.</span><span class="mf">.4</span>
-</span></span></code></pre><h2>리스트</h2>
+</span></span></code></pre><h2 id="리스트">리스트<a class="anchor" href="#리스트" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>리스트는 데이터를 순차적으로 파악하는 데 유용하다.</p>
 <p>리스트는 0개 이상의 요소를 가진다.</p>
 <p>리스트는 콤마로 구분하고 대괄호로 감싸서 정의한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">list1</span> <span class="o">=</span> <span class="p">[]</span>
 </span></span><span class="line"><span class="cl"><span class="n">list2</span> <span class="o">=</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">]</span>
-</span></span></code></pre><h2>list()</h2>
+</span></span></code></pre><h2 id="list">list()<a class="anchor" href="#list" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>list()</code> 함수는 다른 데이터 타입(튜플, 문자열, 셋, 딕셔너리 등)을 리스트로 변환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">list</span><span class="p">(</span><span class="s1">&#39;cat&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;c&#39;</span><span class="p">,</span> <span class="s1">&#39;a, &#39;</span><span class="n">t</span><span class="s1">&#39;]</span>
@@ -309,7 +309,7 @@
 <p>왜 결과가 <code>['cat']</code>가 아닌가?</p>
 <p><strong>이유는, <code>list()</code> 함수는 이터러블 객체를 받아, 그 각 요소를 하나씩 꺼내서 리스트의 요소로 만든다.</strong></p>
 <p>그래서 문자열은 이터러블이기에 문자열을 순회하여 리스트의 요소로 만든 것이다.</p>
-<h2>리스트 항목 얻기</h2>
+<h2 id="리스트-항목-얻기">리스트 항목 얻기<a class="anchor" href="#리스트-항목-얻기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>문자열과 마찬가지로 리스트는 오프셋으로 특정 요소를 추출할 수 있다.</p>
 <p>양수 인덱스는 0번째부터 시작한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">list</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">]</span>
@@ -329,7 +329,7 @@
 </span></span><span class="line"><span class="cl">    <span class="nb">list</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl">    <span class="o">~~~~^^^</span>
 </span></span><span class="line"><span class="cl"><span class="ne">IndexError</span><span class="p">:</span> <span class="nb">list</span> <span class="n">index</span> <span class="n">out</span> <span class="n">of</span> <span class="nb">range</span>
-</span></span></code></pre><h2>슬라이스로 항목 얻기</h2>
+</span></span></code></pre><h2 id="슬라이스로-항목-얻기">슬라이스로 항목 얻기<a class="anchor" href="#슬라이스로-항목-얻기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>문자열에서 사용했던 슬라이스 처럼, 슬라이스를 사용해서 리스트의 서브시퀀스를 추출할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">list</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="nb">list</span><span class="p">[</span><span class="mi">0</span><span class="p">:</span><span class="mi">2</span><span class="p">]</span>
@@ -346,7 +346,7 @@
 </span></span></code></pre><p>슬라이스는 서브시퀀스를 반환만 할뿐, 슬라이스한 리스트에는 영향을 미치지는 않는다.</p>
 <p>그러나, 슬라이스로 리스트를 수정할 수도 있다.</p>
 <p>슬라이스는 유효한 범위의 인덱스를 반환하거나, 빈 리스트를 반환한다. 예외는 발생하지 않는다.</p>
-<h2>리스트 뒤집기: reverse()</h2>
+<h2 id="리스트-뒤집기-reverse">리스트 뒤집기: reverse()<a class="anchor" href="#리스트-뒤집기-reverse" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>reverse()</code> 함수를 사용해서 리스트 자체를 반대로 뒤집을 수 있다.</p>
 <p><code>reserve()</code> 함수는 리스트 자체를 변경하지만, 변경한 값을 반환하지는 않는다.</p>
 <p>이렇게 원본 자체를 변경하는 것을 &quot;파괴적 연산(in place, destructive)&quot;이라고 한다.</p>
@@ -355,7 +355,7 @@
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="nb">list</span><span class="o">.</span><span class="n">reverse</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="nb">list</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">]</span>
-</span></span></code></pre><h2>리스트 끝에 항목 추가: append()</h2>
+</span></span></code></pre><h2 id="리스트-끝에-항목-추가-append">리스트 끝에 항목 추가: append()<a class="anchor" href="#리스트-끝에-항목-추가-append" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>append(항목)</code> 함수는 리스트 자체 끝에 새 항목을 하나 추가한다.</p>
 <p><code>append()</code> 함수는 인자를 하나만 받으며, 인자로 어떤 데이터 타입도 올 수 있다.</p>
 <p><code>append()</code> 함수는 원본 데이터를 변경하므로 파괴적 연산 함수이다.</p>
@@ -364,19 +364,19 @@
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">3</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="nb">list</span><span class="o">.</span><span class="n">append</span><span class="p">([</span><span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
-</span></span></code></pre><h2>리스트 특정 위치에 항목 추가:  insert()</h2>
+</span></span></code></pre><h2 id="리스트-특정-위치에-항목-추가-insert">리스트 특정 위치에 항목 추가:  insert()<a class="anchor" href="#리스트-특정-위치에-항목-추가-insert" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>append()</code> 함수는 리스트 끝에 항목을 추가하지만,</p>
 <p><code>insert(오프셋, 항목)</code> 함수는 원하는 오프셋 위치에 항목을 추가할 수 있다.</p>
 <p>추가할 위치가 리스트의 끝을 넘으면, 파이썬은 예외를 발생시키지 않고 리스트 마지막에 항목을 추가한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s1">&#39;k&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;k&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">]</span>
-</span></span></code></pre><h2>리스트 복제하기: *</h2>
+</span></span></code></pre><h2 id="리스트-복제하기">리스트 복제하기: *<a class="anchor" href="#리스트-복제하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>*</code> 연산자를 사용하여 리스트의 전체 항목을 복제할 수 있다.</p>
 <p>리스트를 복제하여 새 리스트를 만들 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">]</span> <span class="o">*</span> <span class="mi">3</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">]</span>
-</span></span></code></pre><h2>리스트 병합하기: extend(), +</h2>
+</span></span></code></pre><h2 id="리스트-병합하기-extend">리스트 병합하기: extend(), +<a class="anchor" href="#리스트-병합하기-extend" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>extend() 함수를 사용하여 다른 리스트를 병합할 수 있다.</p>
 <p>x.extend(a) 하면 x 리스트에 a 요소가 추가된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
@@ -396,7 +396,7 @@
 </span></span><span class="line"><span class="cl"><span class="n">a</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">b</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="p">[</span><span class="mi">3</span><span class="p">]]</span>
-</span></span></code></pre><h2>오프셋으로 리스트 항목 변경</h2>
+</span></span></code></pre><h2 id="오프셋으로-리스트-항목-변경">오프셋으로 리스트 항목 변경<a class="anchor" href="#오프셋으로-리스트-항목-변경" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>오프셋으로 항목을 얻어 항목을 바꿀 수 있다.</strong></p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">=</span> <span class="mi">3</span>
@@ -415,7 +415,7 @@
 <blockquote>
 <p>둘의 차이점을 명확히 하자.</p>
 </blockquote>
-<h2>슬라이스로 리스트 항목 변경</h2>
+<h2 id="슬라이스로-리스트-항목-변경">슬라이스로 리스트 항목 변경<a class="anchor" href="#슬라이스로-리스트-항목-변경" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>슬라이스 구문은 할당 연산자과 함께 쓰일 때는 조회가 아닌, 수정 역할을 할 수 있다.</strong></p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">]</span>
@@ -437,7 +437,7 @@
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span><span class="p">[</span><span class="mi">1</span><span class="p">:</span><span class="mi">3</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;what?&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="n">w</span><span class="p">,</span> <span class="n">h</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">t</span><span class="p">,</span> <span class="err">?</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
-</span></span></code></pre><h2>오프셋으로 리스트 항목 삭제하기: del</h2>
+</span></span></code></pre><h2 id="오프셋으로-리스트-항목-삭제하기-del">오프셋으로 리스트 항목 삭제하기: del<a class="anchor" href="#오프셋으로-리스트-항목-삭제하기-del" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>del list[offset]</code> 이렇게 특정 항목을 오프셋으로 삭제할 수 있다.</p>
 <p>del은 리스트 메서드가 아니라 파이썬 구문이다.</p>
 <p><code>list[offset].del()</code>을 수행할 수 없다.</p>
@@ -446,14 +446,14 @@
 <p>아니면 <code>del 변수의 항목</code>으로 자료형에 속한 항목을 무효화시킬 수도 있다.</p>
 <p>그러나 <code>del string의 항목</code>은 삭제할 수 없다.</p>
 <p>즉, <code>del &quot;hello&quot;[0]</code>는 안된다는 말이다.</p>
-<h2>값으로 리스트 항목 삭제하기: remove()</h2>
+<h2 id="값으로-리스트-항목-삭제하기-remove">값으로 리스트 항목 삭제하기: remove()<a class="anchor" href="#값으로-리스트-항목-삭제하기-remove" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>리스트에서 삭제할 항목의 오프셋을 모른다면, <code>remove(값)</code> 함수로 값으로 항목을 삭제할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
 </span></span></code></pre><p>만약 리스트에 같은 값으로 항목이 중복된다면, <code>remove()</code> 는 첫 번째 항목만 삭제한다.</p>
-<h2>오프셋으로 리스트 항목을 얻은 후 삭제하기: pop()</h2>
+<h2 id="오프셋으로-리스트-항목을-얻은-후-삭제하기-pop">오프셋으로 리스트 항목을 얻은 후 삭제하기: pop()<a class="anchor" href="#오프셋으로-리스트-항목을-얻은-후-삭제하기-pop" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>pop()</code> 함수는 리스트에서 항목을 가져오는 동시에 그 항목을 삭제한다.</p>
 <p><code>list.pop(offset)</code> 의 형태로 사용하고, 만약 인수에 오프셋이 없다면 기본값은 <code>-1</code> 이다.</p>
 <p><code>list.pop(0)</code> 는 리스트의 head를 반환한다.
@@ -469,7 +469,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">2</span><span class="p">]</span>
 </span></span></code></pre><p>스택(Stack) 자료구조: append()로 새로운 항목을 끝에 추가한 뒤 pop()으로 다시 마지막 항목을 제거했다면, 후입 선출(LIFO) 자료구조인 스택을 구현한 것이다. 수집한 데이터에서 가장 오래된 것을 먼저 사용할때는 LIFO가 유용하다.</p>
 <p>큐(Queue) 자료구조: append()로 새로운 항목을 끝에 추가한 뒤 pop(0)으로 처음 항목을 제거했다면, 선입 선출(FIFO) 자료구조인 큐를 구현한 것이다. 수집한 데이터에서 최근 것을 먼저 사용할 때는 FIFO가 유용하다.</p>
-<h2>모든 리스트 항목 삭제하기: clear()</h2>
+<h2 id="모든-리스트-항목-삭제하기-clear">모든 리스트 항목 삭제하기: clear()<a class="anchor" href="#모든-리스트-항목-삭제하기-clear" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>clear()</code> 함수를 사용하여 모든 항목을 지울 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span><span class="o">.</span><span class="n">clear</span><span class="p">()</span>
@@ -479,7 +479,7 @@
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">numbers</span> <span class="o">=</span> <span class="p">[]</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span>
 </span></span><span class="line"><span class="cl"><span class="p">[]</span>
-</span></span></code></pre><h2>값으로 리스트 오프셋 찾기: index()</h2>
+</span></span></code></pre><h2 id="값으로-리스트-오프셋-찾기-index">값으로 리스트 오프셋 찾기: index()<a class="anchor" href="#값으로-리스트-오프셋-찾기-index" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>index()</code> 함수를 사용하여 리스트 항목 값의 오프셋을 알 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
@@ -488,7 +488,7 @@
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="mi">0</span>
-</span></span></code></pre><h2>리스트 값의 존재여부 확인하기: in()</h2>
+</span></span></code></pre><h2 id="리스트-값의-존재여부-확인하기-in">리스트 값의 존재여부 확인하기: in()<a class="anchor" href="#리스트-값의-존재여부-확인하기-in" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>리스트에서 어떤 값을 존재를 확인하기 위해 <code>in</code> 을 사용한다.</p>
 <p><code>a in x</code> 라고 하면 <code>x</code> 에 <code>a</code> 가 있는가를 알 수 있다.</p>
 <p>존재 여부는 불리언 값으로 반환한다.</p>
@@ -499,13 +499,13 @@
 </span></span><span class="line"><span class="cl"><span class="kc">False</span>
 </span></span></code></pre><p>리스트에서는 같은 값이 여러 개 존재할 수 있다.</p>
 <p>리스트에 값이 적어도 하나 이상 존재하면 True를 반환한다.</p>
-<h2>리스트의 값 개수 세기: count()</h2>
+<h2 id="리스트의-값-개수-세기-count">리스트의 값 개수 세기: count()<a class="anchor" href="#리스트의-값-개수-세기-count" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>리스트에 특정 항목이 얼마나 있는지 세기 위해 <code>count(특정 항목)</code> 함수를 사용한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">numbers</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="mi">2</span>
 </span></span></code></pre><p>특정 항목이 존재하지 않으면 <code>0</code> 을 반환한다.</p>
-<h2>리스트 정렬하기: sort(), sorted()</h2>
+<h2 id="리스트-정렬하기-sort-sorted">리스트 정렬하기: sort(), sorted()<a class="anchor" href="#리스트-정렬하기-sort-sorted" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>sort()</code> 는 리스트 자체를 내부적으로(in place) 정렬한다.
 <code>sort()</code> 는 값을 반환하지 않는다.
 <code>sort()</code> 는 파괴적 연산이다.</p>
@@ -534,13 +534,13 @@
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span><span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="n">reverse</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">numbers</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mf">4.0</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">]</span>
-</span></span></code></pre><h2>리스트 항목 개수 얻기: len()</h2>
+</span></span></code></pre><h2 id="리스트-항목-개수-얻기-len">리스트 항목 개수 얻기: len()<a class="anchor" href="#리스트-항목-개수-얻기-len" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>len()</code> 은 리스트의 전체 항목 수를 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="nb">len</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="mi">3</span>
 </span></span></code></pre><p>빈 리스트면 <code>0</code> 을 반환한다.</p>
-<h2>할당하기: =</h2>
+<h2 id="할당하기">할당하기: =<a class="anchor" href="#할당하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>한 리스트를 변수 두 곳에 할당했을 때, 한 리스트를 변경하면 다른 리스트도 같이 변경된다.</p>
 <p><strong>이를 얕은 복사라 한다.</strong></p>
 <p>얕은 복사라는 것은 변수를 복사했다고 생각했지만 실제로는 서로 연결되어있는 것을 의미한다.</p>
@@ -554,7 +554,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;surprise&#39;</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
 </span></span></code></pre><p>b는 단지 같은 리스트 객체 a를 참조하는 것이다.</p>
 <p>그러므로 a 또는 b 리스트 내용을 변경하면 두 변수 모두에 반영된다.</p>
-<h2>복사하기: copy(), list(), 슬라이스 <code>[:]</code></h2>
+<h2 id="복사하기-copy-list-슬라이스">복사하기: copy(), list(), 슬라이스 <code>[:]</code><a class="anchor" href="#복사하기-copy-list-슬라이스" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <ul>
 <li>copy() 메서드</li>
 <li>list() 변환 함수</li>
@@ -608,14 +608,14 @@
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">10</span><span class="p">]]</span>
 </span></span><span class="line"><span class="cl"><span class="n">b</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="p">[</span><span class="mi">8</span><span class="p">,</span> <span class="mi">9</span><span class="p">]]</span>
-</span></span></code></pre><h2>리스트 비교</h2>
+</span></span></code></pre><h2 id="리스트-비교">리스트 비교<a class="anchor" href="#리스트-비교" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>리스트 비교는 튜플 비교와 똑같다.</p>
 <p><code>list1 == list2</code> 은 <code>list1</code> 리스트과 <code>list2</code> 리스트의 모든 요소가 순서대로 동일한지 확인한다.</p>
 <p><code>list1 &gt;(=) list2</code> or <code>list1 &lt;(=) list2</code> 은 리스트의 요소들의 크기를 순서대로 비교하여 리스트의 크기를 비교한다.</p>
 <p>비교되는 리스트의 요소들은 같은 타입이어야 한다. 타입이 다른 경우, 비교는 의미가 없거나 예상치 못한 결과가 나올 수 있다.</p>
 <p>만약 리스트에 속한 요소들의 타입이 문자열이라면, 파이썬은 요소를 차례대로 사전식(lexicographical)으로 비교한다.</p>
 <p>즉, 문자열끼리의 비교가 그대로 적용된다.</p>
-<h2>리스트 순회하기: for...in</h2>
+<h2 id="리스트-순회하기-forin">리스트 순회하기: for...in<a class="anchor" href="#리스트-순회하기-forin" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>for in 문으로 리스트를 순회할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="k">for</span> <span class="n">i</span> <span class="ow">in</span> <span class="n">a</span><span class="p">:</span>
@@ -623,7 +623,7 @@
 </span></span><span class="line"><span class="cl"><span class="mi">1</span>
 </span></span><span class="line"><span class="cl"><span class="mi">2</span>
 </span></span><span class="line"><span class="cl"><span class="mi">3</span>
-</span></span></code></pre><h2>여러 시퀀스 순회하기: zip()</h2>
+</span></span></code></pre><h2 id="여러-시퀀스-순회하기-zip">여러 시퀀스 순회하기: zip()<a class="anchor" href="#여러-시퀀스-순회하기-zip" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>zip()</code> 함수는 여러 개의 순회 가능한(iterable) 객체를 인자로 받고,  순회 가능한 값(iterator)을 반환한다.</p>
 <p><code>zip()</code> 함수를 사용해서 두 항목의 시퀀스를 쉽게 생성할 수 있다.</p>
 <p><code>zip()</code> 함수를 사용하면 마치 옷의 지퍼를 올리는 것 처럼 양 측에 있는 데이터를 하나씩 차례로 짝을 지어준다.</p>
@@ -675,7 +675,7 @@
 </span></span></code></pre><p>길이가 짧은 쪽 기준으로 동작한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span> <span class="n">b</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">]</span> <span class="nb">list</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">))</span>  <span class="c1"># [(1, &#39;a&#39;), (2, &#39;b&#39;)]</span>
 </span></span></code></pre><p>길이가 안 맞으면 짧은 쪽까지만 결과를 만든다.</p>
-<h2>리스트 생성: append()</h2>
+<h2 id="리스트-생성-append">리스트 생성: append()<a class="anchor" href="#리스트-생성-append" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>append()</code> 를 사용하여 리스트를 생성할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">list</span> <span class="o">=</span> <span class="p">[]</span>
 </span></span><span class="line"><span class="cl"><span class="nb">list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
@@ -683,18 +683,18 @@
 </span></span><span class="line"><span class="cl"><span class="nb">list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="nb">list</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>
-</span></span></code></pre><h2>리스트 생성: for...in</h2>
+</span></span></code></pre><h2 id="리스트-생성-forin">리스트 생성: for...in<a class="anchor" href="#리스트-생성-forin" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">list</span> <span class="o">=</span> <span class="p">[]</span>
 </span></span><span class="line"><span class="cl"><span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">,</span> <span class="mi">1</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">	<span class="nb">list</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="nb">list</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
-</span></span></code></pre><h2>리스트 생성: range()</h2>
+</span></span></code></pre><h2 id="리스트-생성-range">리스트 생성: range()<a class="anchor" href="#리스트-생성-range" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>list()</code> 변환 함수의 인자로 <code>range()</code> 함수의 반환값을 전달하여 리스트를 생성할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">list</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
 </span></span><span class="line"><span class="cl"><span class="nb">list</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
-</span></span></code></pre><h2>리스트 컴프리헨션(list comprehension)</h2>
+</span></span></code></pre><h2 id="리스트-컴프리헨션list-comprehension">리스트 컴프리헨션(list comprehension)<a class="anchor" href="#리스트-컴프리헨션list-comprehension" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>컴프리헨션이란 새로운 자료형을 만드는 축약 문법이다.</p>
 <p>컴프리헨션은 가변 타입만 제공한다.</p>
 <p><code>[]</code> 또는 list() 함수를 사용하여 리스트를 작성했다.</p>
@@ -737,14 +737,14 @@
 </span></span></code></pre><p><code>for row in rows</code> 이게 바깥 루프다.</p>
 <p><code>for col in cols</code> 이게 안쪽 루프다.</p>
 <p><code>[(row, col) ...]</code> 각 쌍을 튜플로 저장한다.</p>
-<h2>튜플 컴프리헨션은 없다.</h2>
+<h2 id="튜플-컴프리헨션은-없다">튜플 컴프리헨션은 없다.<a class="anchor" href="#튜플-컴프리헨션은-없다" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>가변 타입(리스트, 딕셔너리, 셋, ..)에는 컴프리헨션이 있다.
 문자열과 튜플과 같은 불변 타입은 컴프리헨션이 없다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">number_thing</span> <span class="o">=</span> <span class="p">(</span><span class="n">number</span> <span class="k">for</span> <span class="n">number</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">))</span>
 </span></span></code></pre><p>이것은 튜플 컴프리헨션이 아니라, 제너레이터 컴프리헨션이다.
 제너레이터 컴프리헨션은 제너레이터 객체를 반환한다.
 제너레이터는 반복문에 데이터를 제공하는 한 방법이다.</p>
-<h2>중첩 리스트</h2>
+<h2 id="중첩-리스트">중첩 리스트<a class="anchor" href="#중첩-리스트" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>일반적인 리스트를 1차원 리스트라고 부른다.
 리스트의 리스트를 중첩 리스트, 2차원 리스트라고 부른다.
 중첩 리스트는 <code>list[offset][offset]</code> 이렇게 추출할 수 있다.
@@ -753,7 +753,7 @@
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">temp</span> <span class="o">=</span> <span class="nb">list</span><span class="p">[</span><span class="n">offset1</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="n">result</span> <span class="o">=</span> <span class="n">temp</span><span class="p">[</span><span class="n">offset2</span><span class="p">]</span>
 </span></span></code></pre><p>이걸 한 줄로 줄이면 <code>list[offset1][offset2]</code>인 거다.</p>
-<h2>튜플 vs 리스트</h2>
+<h2 id="튜플-vs-리스트">튜플 vs 리스트<a class="anchor" href="#튜플-vs-리스트" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>튜플은 리스트의 <code>append(), insert()</code> 등과 같은 함수가 없고, 튜플을 생성한 후에는 수정할 수 없어서 함수의 수가 매우 적다.</p>
 <p>그렇다면 리스트를 사용하지 않고, 튜플을 사용하는 이유는 뭘까?</p>
 <ul>
@@ -794,6 +794,9 @@
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

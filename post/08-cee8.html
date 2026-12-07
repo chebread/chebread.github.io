@@ -105,7 +105,7 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>함수</h2>
+                    <article class="markdown-body"><h2 id="함수">함수<a class="anchor" href="#함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>코드 재사용을 위해 함수를 사용한다.</p>
 <p>함수는 이름이 붙여진 코드 조각이다.</p>
 <p>코드 스니펫(Code Snipet) 또는 코드 조각은 재사용 가능한 소스 코드, 기계어, 텍스트의 작은 부분을 의미한다.</p>
@@ -119,17 +119,17 @@
 </ul>
 <p>피호출함수(callee)란 호출된 함수를 말한다.
 호출자(caller)란 함수를 호출한 쪽을 의미한다.</p>
-<h2>반환</h2>
+<h2 id="반환">반환<a class="anchor" href="#반환" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>반환한다는 것은 함수가 호출자에게 값을 돌려주는 것(반환하는 것)을 의미한다.
 함수는 <code>return</code> 문을 사용하여 값을 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">add</span><span class="p">(</span><span class="n">x</span><span class="p">,</span> <span class="n">y</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">	<span class="k">return</span> <span class="n">x</span> <span class="o">+</span> <span class="n">y</span>
 </span></span><span class="line"><span class="cl"><span class="n">n</span> <span class="o">=</span> <span class="n">add</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span> <span class="c1"># 7</span>
-</span></span></code></pre><h2>함수 변수 자체 출력</h2>
+</span></span></code></pre><h2 id="함수-변수-자체-출력">함수 변수 자체 출력<a class="anchor" href="#함수-변수-자체-출력" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>함수 객체 <code>a</code>를 print()하면 → <code>a.__repr__()</code> 결과가 출력된다.
 <code>a.__repr__()</code>는   함수 객체 <code>a</code>를 개발자에게 보여줄 용도로 문자열로 표현해주는 함수이다.
 <code>print(a)</code>는 사실상 내부적으로 <code>repr(a)</code> 또는 <code>a.__repr__()</code>을 호출해서 출력한다.</p>
-<h2>함수 정의하기: def</h2>
+<h2 id="함수-정의하기-def">함수 정의하기: def<a class="anchor" href="#함수-정의하기-def" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬 함수는 <code>def 함수 이름():</code> 으로 정의한다.
 괄호 안에는 옵션으로 매개변수(parameter)를 입력할 수 있다.
 매개변수는 꼭 괄호 안에 지정해야 한다. 이때의 괄호는 생략해선 안된다.
@@ -139,7 +139,7 @@
 </span></span><span class="line"><span class="cl">	<span class="k">pass</span>
 </span></span></code></pre><p>pass문은 코드는 필요하지만, 아무 작업도 하지 않기를 원할 때 사용한다.
 나중에 코드를 추가 할 계획이거나 , 예외가 발생했을 때 처리하되, 아무 수행을 하지 않고 무시하는 데 사용할 수 있다.</p>
-<h2>함수 호출하기: ()</h2>
+<h2 id="함수-호출하기">함수 호출하기: ()<a class="anchor" href="#함수-호출하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>함수 이름과 괄호를 입력해서 함수를 호출할 수 있다.</p>
 <p>매개변수가 없는 함수를 정의하고 호출해보자.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">make_a_sound</span><span class="p">():</span>
@@ -152,7 +152,7 @@
 </span></span><span class="line"><span class="cl">	<span class="k">return</span> <span class="kc">True</span>
 </span></span></code></pre><p><strong>if 문에서 이 agree() 함수를 호출하여 반환되는 값으로 조건 테스트를 할 수 있다.</strong></p>
 <p><strong>함수를 조건문과 반복문의 조건 부분에 사용한다면, 이전에 못했던 많은 일을 수행할 수 있다.</strong></p>
-<h2>인수와 매개변수</h2>
+<h2 id="인수와-매개변수">인수와 매개변수<a class="anchor" href="#인수와-매개변수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>함수로 전달한 값을 인수(argument) 또는 인자(argument)라고 부른다.
 인수는 함수를 호출할 때 전달하는 값이다.
 인수는 함수 호출부의 전달값이다.</p>
@@ -168,7 +168,7 @@
 </span></span></code></pre><p>함수의 인수는 개수에 상관없이 모든 유형의 인수를 취할 수 있다.
 반환값도 마찬가지로 개수에 상관없이 모든 유형을 반환할 수 있다.</p>
 <p><strong>함수가 명시적으로 return을 호출하지 않으면, 호출자는 반환값으로 None을 얻는다.</strong></p>
-<h2>유용한 None</h2>
+<h2 id="유용한-none">유용한 None<a class="anchor" href="#유용한-none" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>None</code> 은 아무것도 없다는 것을 뜻하는 파이썬의 특별한 값이다.
 불리언 값의 False 처럼 보이지만 다른 값을 의미한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">thing</span> <span class="o">=</span> <span class="kc">None</span>
@@ -189,14 +189,14 @@
 </span></span><span class="line"><span class="cl"><span class="mi">1</span>
 </span></span></code></pre><p>None은 빈 값을 구분하기 위해서 사용한다.
 <strong>정수 0, 부동소수점 0.0, 빈 문자열, 빈 리스트, 빈 튜플, 빈 딕셔너리, 빈 셋은 모두 False만, None은 아니다라는 것을 꼭 기억하자.</strong></p>
-<h2>위치 인수(positional argument)</h2>
+<h2 id="위치-인수positional-argument">위치 인수(positional argument)<a class="anchor" href="#위치-인수positional-argument" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>위치 인수란 전달 받은 값을 순서대로 상응하는 매개변수에 복사하는 것이다.
 위치 인수의 단점은 각 위치의 의미(역할)을 알고 있어야 한다는 것이다.
 위치가 달라지면 이상한 결과가 도출될 수도 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">menu</span><span class="p">(</span><span class="n">wine</span><span class="p">,</span> <span class="n">entree</span><span class="p">,</span> <span class="n">dessert</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">	<span class="k">return</span> <span class="p">{</span> <span class="s1">&#39;wine&#39;</span><span class="p">:</span> <span class="n">wine</span><span class="p">,</span> <span class="s1">&#39;entree&#39;</span><span class="p">:</span> <span class="n">entree</span><span class="p">,</span> <span class="s1">&#39;dessert&#39;</span><span class="p">:</span> <span class="n">dessert</span> <span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="n">menu</span><span class="p">(</span><span class="s2">&#34;chardonnay&#39;, &#39;chicken&#39;, &#39;cake&#39;)</span>
-</span></span></code></pre><h2>키워드 인수(keyword argument)</h2>
+</span></span></code></pre><h2 id="키워드-인수keyword-argument">키워드 인수(keyword argument)<a class="anchor" href="#키워드-인수keyword-argument" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>위치 인수의 혼란을 피하기 위해 매개변수에 상응하는 이름을 인수에 지정할 수 있다.
 인수를 함수에 정의된 인수의 순서와 다르게 지정할 수도 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">menu</span><span class="p">(</span><span class="n">wine</span><span class="p">,</span> <span class="n">entree</span><span class="p">,</span> <span class="n">dessert</span><span class="p">):</span>
@@ -211,7 +211,7 @@
 오직,</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">menu</span><span class="p">(</span><span class="s1">&#39;frontenac&#39;</span><span class="p">,</span> <span class="n">dessert</span><span class="o">=</span><span class="s2">&#34;flan&#34;</span><span class="p">,</span> <span class="n">entree</span><span class="o">=</span><span class="s2">&#34;fist&#34;</span><span class="p">)</span>
 </span></span></code></pre><p>이렇게 위치 인수 먼저 와야 한다.</p>
-<h2>기본 매개변수 값 지정하기</h2>
+<h2 id="기본-매개변수-값-지정하기">기본 매개변수 값 지정하기<a class="anchor" href="#기본-매개변수-값-지정하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>함수를 정의할 때 매개변수에 기본값을 지정할 수 있다.
 호출자가 대응하는 인수를 제공하지 않으면 기본값을 사용한다.
 호출자가 대응하는 인수를 제공하면 입력한 인수를 사용한다.
@@ -262,7 +262,7 @@ buggy 함수를 정의할 때 (선언할 때) result 변수를 이 함수 내부
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">nonbuggy</span><span class="p">[</span><span class="s1">&#39;b&#39;</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;b&#39;</span><span class="p">]</span>
-</span></span></code></pre><h2>위치 가변 인수(튜플 매개변수, <code>*args</code> 인수)</h2>
+</span></span></code></pre><h2 id="위치-가변-인수튜플-매개변수-args-인수">위치 가변 인수(튜플 매개변수, <code>*args</code> 인수)<a class="anchor" href="#위치-가변-인수튜플-매개변수-args-인수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>함수의 매개변수에 애스터리스크(*)를 사용할 때 애스터리스크는 매개변수에서 위치 인수 변수를 튜플로 묶는다.</strong> 즉, 위치 가변 인수를 사용할 때는 <code>*</code> 를 매개변수 앞에 사용한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">print_args</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="s1">&#39;tuple:&#39;</span><span class="p">,</span> <span class="n">args</span><span class="p">)</span>
@@ -289,7 +289,7 @@ buggy 함수를 정의할 때 (선언할 때) result 변수를 이 함수 내부
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">print_args</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">(</span><span class="mi">2</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="s1">&#39;x&#39;</span><span class="p">)</span>
 </span></span></code></pre><p><strong><code>print_args(*args)</code> 는 시퀀스 자료형을 언패킹하여 각각의 가변 인자로 전달한다. 이는 시퀀스 언패킹 연산자를 활용해서, 시퀀스 자료형을 언패킹하여, 언패킹한 객체를 함수의 가변 인자로서 전달하는 것으로, 이는 문법적인 약속이다. 즉, 시퀀스 언패킹 연산자를 활용하여 시퀀스 객체를 가변 인수로서 처리되도록 전달할 수 있다.</strong></p>
-<h2>키워드 가변 인수(딕셔너리 매개변수, <code>**kwargs</code> 인수)</h2>
+<h2 id="키워드-가변-인수딕셔너리-매개변수-kwargs-인수">키워드 가변 인수(딕셔너리 매개변수, <code>**kwargs</code> 인수)<a class="anchor" href="#키워드-가변-인수딕셔너리-매개변수-kwargs-인수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>키워드 인수를 딕셔너리로 묶기 위해 두 개의 애스터리스크(<code>**</code>)를 사용할 수 있다.</strong> 즉, 키워드 가변 인수를 사용할 때 <code>**</code>를 매개변수 앞에 사용한다.
 인수의 이름은 키고, 값은 이 키에 대응하는 딕셔너리 값이다.</p>
 <blockquote>
@@ -312,7 +312,7 @@ buggy 함수를 정의할 때 (선언할 때) result 변수를 이 함수 내부
 </ol>
 <p>키워드 가변 인수를 사용할 때는 인수 이름을 관용적으로 kwargs로 사용한다.</p>
 <p>위치 가변 인수와 동일하게, 함수 외부에서 <code>**kwargs</code> 를 인수로 전달하면, 딕셔너리 <code>kwargs</code> 를 <code>이름=값</code> 키워드 인수로 분해하여 전달한다.</p>
-<h2>키워드 전용 인수</h2>
+<h2 id="키워드-전용-인수">키워드 전용 인수<a class="anchor" href="#키워드-전용-인수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>키워드 전용 인수란 오직 키워드 인수로만 인수를 전달해야 하는 인수이다.
 즉, 위치 인수로 인수를 전달이 불가능하며, 키워드 인수로만 인수를 전달해야 하는 인수이다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">print_data</span><span class="p">(</span><span class="n">data</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">end</span><span class="o">=</span><span class="mi">100</span><span class="p">):</span>
@@ -332,7 +332,7 @@ buggy 함수를 정의할 때 (선언할 때) result 변수를 이 함수 내부
 </span></span></code></pre><p>a, b는 위치 인수다.
 c, d는 키워드 전용 인수다.
 즉, 호출할 때 반드시 c=값, d=값처럼 이름 붙여서 전달해야 된다.</p>
-<h2>가변/불변 인수</h2>
+<h2 id="가변불변-인수">가변/불변 인수<a class="anchor" href="#가변불변-인수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>함수에 인수를 전달할 때 주의해야 한다.
 인수가 가변 객체인 경우 해당 매개변수를 통해 함수 내부에서 해당 객체의 값을 변경할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">outside</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;one&#39;</span><span class="p">,</span> <span class="s1">&#39;fine&#39;</span><span class="p">,</span> <span class="s1">&#39;day&#39;</span><span class="p">]</span>
@@ -346,7 +346,7 @@ c, d는 키워드 전용 인수다.
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">outside</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;one&#39;</span><span class="p">,</span> <span class="s1">&#39;terrible!&#39;</span><span class="p">,</span> <span class="s1">&#39;day&#39;</span><span class="p">]</span>
 </span></span></code></pre><p>함수 내에서 인수가 변경될 수 있는 함수는 안좋은 코드이다.</p>
-<h2>독스트링</h2>
+<h2 id="독스트링">독스트링<a class="anchor" href="#독스트링" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>함수의 독스트링(docstring)이란 함수 바디 시작 부분에 문자열을 포함시켜 함수 정의에 문서를 붙일 수 있다는 것을 의미한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">echo</span><span class="p">(</span><span class="n">anything</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">	<span class="s1">&#39;echo returns its input qrgument&#39;</span>
@@ -368,7 +368,7 @@ c, d는 키워드 전용 인수다.
 <p>서식 없는 독스트링은 <code>함수 객체.__doc__</code> 에 담겨 있다. 이것을 출력하면 서식 없는 독스트링을 볼 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">echo</span><span class="o">.</span><span class="vm">__doc__</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
-</span></span></code></pre><h2>일등 시민: 함수</h2>
+</span></span></code></pre><h2 id="일등-시민-함수">일등 시민: 함수<a class="anchor" href="#일등-시민-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬에서 모든 것은 객체다.
 객체는 숫자, 문자열, 튜플, 리스트, 딕셔너리, 함수를 포함한다.</p>
 <p>함수 또한 객체이기에, 함수를 리스트, 튜플, 셋, 딕셔너리의 요소로 사용할 수 있다.
@@ -420,7 +420,7 @@ sum() 함수는 숫자로만 이루어진 이터러블 내부의 모든 요소�
 </span></span></code></pre><p>이는</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">sum_args</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
 </span></span></code></pre><p>와 같은 코드이다.</p>
-<h2>내부 함수</h2>
+<h2 id="내부-함수">내부 함수<a class="anchor" href="#내부-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>함수 안에 또 다른 함수를 정의할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">outer</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">	<span class="k">def</span> <span class="nf">inner</span><span class="p">(</span><span class="n">c</span><span class="p">,</span> <span class="n">d</span><span class="p">):</span>
@@ -434,7 +434,7 @@ sum() 함수는 숫자로만 이루어진 이터러블 내부의 모든 요소�
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">knights</span><span class="p">(</span><span class="s1">&#39;Ni&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s2">&#34;We are the knights who say: &#39;Ni&#39;&#34;</span>
-</span></span></code></pre><h2>클로저</h2>
+</span></span></code></pre><h2 id="클로저">클로저<a class="anchor" href="#클로저" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <blockquote>
 <p>내부 함수와 클로저의 차이점을 명확히 해야 한다.
 내부 함수는 함수 안에 정의된 다른 함수이며, 클로저는 내부 함수가 외부 함수의 변수에 접근할 수 있는 특수한 형태의 함수이다.</p>
@@ -459,7 +459,7 @@ knights2()는 inner2 함수 이름을 호출하지 않고 함수 객체를 직�
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
 </span></span><span class="line"><span class="cl"><span class="n">b</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
-</span></span></code></pre><h2>익명 함수: lambda</h2>
+</span></span></code></pre><h2 id="익명-함수-lambda">익명 함수: lambda<a class="anchor" href="#익명-함수-lambda" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬 람다 함수(lambda function)는 단일 문장으로 표현되는 익명 함수(anonymous function)이다.
 람다 함수는 <code>lambda argument: expression</code> 이렇게 쓰고, 인자는 콤마로 구분되며 표현식을 계산한 값을 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">edit_story</span><span class="p">(</span><span class="n">words</span><span class="p">,</span> <span class="n">func</span><span class="p">):</span>
@@ -494,7 +494,7 @@ def로 선언한 것이든, lambda로 선언한 것이든 결과적으로는 함
 <p>대부분의 경우, 실제 함수를 정의하여 사용하는 것이 람다 함수를 사용하는 것보다 훨씬 더 명확하다.
 람다는 많은 작은 함수를 정의하고, 이들을 호추랳서 얻은 모든 결과값을 저장해야 하는 경우에 유용하다.
 특히 콜백 함수를 정의하는 GUI에서 람다를 사용할 수 있다.</p>
-<h2>제너레이터</h2>
+<h2 id="제너레이터">제너레이터<a class="anchor" href="#제너레이터" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>제너레이터(generator)는 시퀀스 객체를 생성하는 객체다.</strong>
 제너레이터로 전체 시퀀스를 한 번에 메모리에 생성하고 정렬할 필요 없이, 잠재적으로 아주 큰 시퀀스를 순회할 수 있다.
 제너레이터는 이터레이터에 대한 데이터의 소스로 자주 사용된다.
@@ -504,7 +504,7 @@ range() 함수도 제너레이터이다. range() 함수는 일련의 정수(시�
 일반 함수는 이전 호출에 대한 메모리가 없고, 항상 똑같은 상태로 첫 번째 줄부터 수행한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">sum</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">101</span><span class="p">))</span>
 </span></span><span class="line"><span class="cl"><span class="mi">5050</span>
-</span></span></code></pre><h2>제너레이터 함수</h2>
+</span></span></code></pre><h2 id="제너레이터-함수">제너레이터 함수<a class="anchor" href="#제너레이터-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>잠재적으로 큰 시퀀스를 생성하고, 제너레이터 컴프리헨션에 대한 코드가 아주 길다면 제너레이터 함수를 사용하면 된다.
 제너레이터 함수는 일반 함수와 똑같지만, return 문으로 값을 반환하지 않고 yield 문으로 값을 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">def</span> <span class="nf">my_range</span><span class="p">(</span><span class="n">first</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">last</span><span class="o">=</span><span class="mi">10</span><span class="p">,</span> <span class="n">step</span><span class="o">=</span><span class="mi">1</span><span class="p">):</span>
@@ -529,7 +529,7 @@ range() 함수도 제너레이터이다. range() 함수는 일련의 정수(시�
 <p>순회를 마친 제너레이터를 다시 순회한다면 다음과 같이 아무것도 반환하지 않는다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">for</span> <span class="n">try_again</span> <span class="ow">in</span> <span class="n">ranger</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="n">try_again</span><span class="p">)</span>
-</span></span></code></pre><h2>제너레이터 컴프리헨션</h2>
+</span></span></code></pre><h2 id="제너레이터-컴프리헨션">제너레이터 컴프리헨션<a class="anchor" href="#제너레이터-컴프리헨션" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>리스트, 딕셔너리, 셋 컴프리헨션을 살펴봤다.
 제너레이터 컴프리헨션은 이들과 비슷하다.
 대괄호, 중괄호 대신 괄호로 묶어서 사용한다.
@@ -542,7 +542,7 @@ range() 함수도 제너레이터이다. range() 함수는 일련의 정수(시�
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="n">thing</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;1&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">(</span><span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;2&#39;</span><span class="p">)</span>
-</span></span></code></pre><h2>데커레이터</h2>
+</span></span></code></pre><h2 id="데커레이터">데커레이터<a class="anchor" href="#데커레이터" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>코드를 바꾸지 않고, 사용하고 있는 함수를 수정할 때 데커레이터를 사용한다.
 데커레이터(decorator)는 하나의 함수를 취해서 또 다른 함수를 반환하는 함수다.
 즉, 데커레이터는 함수를 또다른 함수에 감싸서 호출하는 래핑 함수다.</p>
@@ -619,7 +619,7 @@ range() 함수도 제너레이터이다. range() 함수는 일련의 정수(시�
 </span></span><span class="line"><span class="cl">	<span class="k">return</span> <span class="n">a</span> <span class="o">+</span> <span class="n">b</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">add_ints</span><span class="p">(</span><span class="mi">3</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
-</span></span></code></pre><h2>네임스페이스와 스코프</h2>
+</span></span></code></pre><h2 id="네임스페이스와-스코프">네임스페이스와 스코프<a class="anchor" href="#네임스페이스와-스코프" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>이름(변수)은 사용되는 위치(스코프)에 따라 다른 것을 참조할 수 있다.
 파이썬 프로그램에서는 다양한 네임스페이스(namespace)가 있다.
 네임스페이스는 특정 이름이 유일하고, 다른 네임스페이스에서의 같은 이름과 관계가 없는 것을 말한다.</p>
@@ -679,7 +679,7 @@ range() 함수도 제너레이터이다. range() 함수는 일련의 정수(시�
 </span></span><span class="line"><span class="cl"><span class="nb">globals</span><span class="p">()</span>
 </span></span></code></pre><p>change_local() 함수 내 로컬 네임스페이스에는 animal 로컬 변수만 있다.
 메인 프로그램의 글로벌 네임스페이스에는 animal 전역 변수와 다른 여러 가지가 포함되어 있다.</p>
-<h2>이름에 <code>_</code>와 <code>__</code> 사용하기</h2>
+<h2 id="이름에-와-사용하기">이름에 <code>_</code>와 <code>__</code> 사용하기<a class="anchor" href="#이름에-와-사용하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>언더바 두 개(<code>__</code>)로 시작하고 끝나는 이름은 파이썬 내부 사용을 위해 예약되어 있다.
 그러므로, 변수를 선언할 때 두 언더바를 사용하면 안된다.
 개발자들이 이와 같은 변수 이름을 선택할 가능성이 낮아서, 이러한 네이밍 패턴을 선택한 것이다.</p>
@@ -692,7 +692,7 @@ range() 함수도 제너레이터이다. range() 함수는 일련의 정수(시�
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="n">amazing</span><span class="o">.</span><span class="vm">__doc__</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">amazing</span><span class="p">()</span>
 </span></span></code></pre><p>메인 프로그램은 특별한 이름 <code>__main__</code> 으로 할당되어 있다.</p>
-<h2>재귀 함수</h2>
+<h2 id="재귀-함수">재귀 함수<a class="anchor" href="#재귀-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>함수가 자기 자신을 호출하는 것을 재귀(recursion)라고 한다.
 파이썬에서 재귀가 깊다면(자기 자신을 너무 많이 호출하면) 예외가 발생한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">sys</span>
@@ -719,7 +719,7 @@ range() 함수도 제너레이터이다. range() 함수는 일련의 정수(시�
 </span></span><span class="line"><span class="cl">			<span class="k">yield from</span> <span class="n">flatten</span><span class="p">(</span><span class="n">item</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">		<span class="k">else</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">			<span class="k">yield</span> <span class="n">item</span>
-</span></span></code></pre><h2>비동기 함수</h2>
+</span></span></code></pre><h2 id="비동기-함수">비동기 함수<a class="anchor" href="#비동기-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>비동기 함수(asynchronous function)를 정의하고 실행하기 위해서 async와 await 키워드가 파이썬 3.5에서 추가됬다. 이들의 특징은 다음과 같다.</p>
 <ul>
 <li>비교적 새로운 기능이다.</li>
@@ -730,11 +730,11 @@ range() 함수도 제너레이터이다. range() 함수는 일련의 정수(시�
 마찬가지로 함수를 호출하기 전에 await 키워드가 있으면 해당 함수는 비동기적이라는 것을 알면 된다.
 비동기 함수와 일반 함수의 주요 차이점은 비동기 함수는 실행을 완료하기보다 제어를 넘겨주는 것(give up control)이다.</li>
 </ul>
-<h2>예외</h2>
+<h2 id="예외">예외<a class="anchor" href="#예외" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬에서는 코드 관련 에러가 발생할 때 실행되는 예외(exception)를 사용한다.
 어떤 상황에서 실패할 수 있는 코드를 실행할 때, 잠재적인 모든 에러를 방지하기 위해 적절한 예외 처리(exception handler)가 필요하다.
 사용자가 어디에서 예외를 발생할 것인지 예측하고, 예외 처리를 하는 것은 좋은 습관이다.</p>
-<h2>예외 처리하기: try, except</h2>
+<h2 id="예외-처리하기-try-except">예외 처리하기: try, except<a class="anchor" href="#예외-처리하기-try-except" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>예러가 예상되는 코드에 try 문을 사용하고, 그 에러를 처리하기 위해 except 문을 사용한다.
 try 문의 코드를 실행할 때 에러가 있다면 예외가 발생하고 except 문의 코드가 실행된다. try 문에 에러가 없다면 except 문을 건너뛴다.
 인수가 없는 except 문은 모든 예외 타입을 잡는다는 것을 말한다.</p>
@@ -762,7 +762,7 @@ try 문의 코드를 실행할 때 에러가 있다면 예외가 발생하고 ex
 </span></span><span class="line"><span class="cl">    <span class="nb">print</span><span class="p">(</span><span class="nb">type</span><span class="p">(</span><span class="n">err</span><span class="p">))</span>   <span class="c1"># &lt;class &#39;ValueError&#39;&gt;</span>
 </span></span><span class="line"><span class="cl">    <span class="nb">print</span><span class="p">(</span><span class="n">err</span><span class="o">.</span><span class="n">args</span><span class="p">)</span>    <span class="c1"># (&#39;이건 값 오류야&#39;,)</span>
 </span></span><span class="line"><span class="cl">    <span class="nb">print</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">err</span><span class="p">))</span>    <span class="c1"># 이건 값 오류야</span>
-</span></span></code></pre><h2>예외 만들기</h2>
+</span></span></code></pre><h2 id="예외-만들기">예외 만들기<a class="anchor" href="#예외-만들기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>필요한 예외 처리를 선택해서 사용할 수 있다.</p>
 <p>새로운 예외 유형을 정의하려면 클래스 객체 타입을 정의해야 한다.</p>
 <p>예외는 클래스고, Exception 클래스의 자식이다.
@@ -815,6 +815,9 @@ try 문의 코드를 실행할 때 에러가 있다면 예외가 발생하고 ex
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

@@ -105,11 +105,11 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>파이썬의 모든 것은 객체다</h2>
+                    <article class="markdown-body"><h2 id="파이썬의-모든-것은-객체다">파이썬의 모든 것은 객체다<a class="anchor" href="#파이썬의-모든-것은-객체다" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬의 모든 것은 객체다.
 하지만 파이썬은 특수 구문을 이용해서 대부분의 객체를 숨긴다.
 num = 7을 입력했을 때 7이 담긴 정수 유형의 객체를 생성하고 객체 참조를 num에 할당한다.</p>
-<h2>객체란 무엇인가?</h2>
+<h2 id="객체란-무엇인가">객체란 무엇인가?<a class="anchor" href="#객체란-무엇인가" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>객체(object)는 데이터(변수, 속성(attribute))와 코드(함수, 메서드(method))를 포함하는 커스텀 자료구조다.</strong>
 객체는 어떤 구체적인 것의 유일한 인스턴스(instance)를 나타낸다. =&gt; 파이썬에서 어떤 클래스를 정의하고 그 클래스로부터 실제 데이터를 담고 동작할 수 있는 '실체'를 만들면, 그 실체를 '객체'라고 부르며 동시에 그 클래스의 '인스턴스'라고 부른다는 의미이다.
 인스턴스(Instance)란 특정 클래스로부터 만들어진 객체를 의미한다.</p>
@@ -122,9 +122,9 @@ num = 7을 입력했을 때 7이 담긴 정수 유형의 객체를 생성하고 
 <p>참고: 인스턴스 필드: <code>__init__()</code> 으로 정의하는 인스턴스의 속성
 클래스 필드: 클래스 속성</p>
 </blockquote>
-<h2>인스턴스</h2>
+<h2 id="인스턴스">인스턴스<a class="anchor" href="#인스턴스" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>인스턴스(Instance)란 특정 클래스로부터 만들어진 객체를 의미한다.</p>
-<h2>클래스 선언하기: class</h2>
+<h2 id="클래스-선언하기-class">클래스 선언하기: class<a class="anchor" href="#클래스-선언하기-class" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>새 객체를 생성하기 위해서 객체에 포함된 내용을 나타내는 클래스(class)를 정의한다.
 <strong>즉, 클래스로 객체를 생성한다.</strong></p>
 <blockquote>
@@ -150,7 +150,7 @@ num = 7을 입력했을 때 7이 담긴 정수 유형의 객체를 생성하고 
 <p><strong>Cat()은 Cat 클래스로부터 개별 객체를 생성한다</strong>. =&gt; 매번 <code>Cat()</code>을 호출할 때마다, 파이썬은 이전에 생성된 객체와는 완전히 독립적인 새로운 객체를 만들어낸다. 즉,  a_cat과 another_cat 객체는 서로 다른 별개의 객체이다.
 그리고 이런 개체를 a_cat과 another_cat 변수에 할당한다.
 그러나, Cat 클래스는 빈 클래스이기 때문에 생성한 객체만 존재할 뿐 아무것도 할 수 없다.</p>
-<h2>속성</h2>
+<h2 id="속성">속성<a class="anchor" href="#속성" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>속성(attribute)은 클래스나 객체 내부의 변수다.</strong>
 속성을 이야기할 때, 일반적으로 객체의 속성을 의미한다.
 단, 클래스 속성도 존재햔다.</p>
@@ -198,7 +198,7 @@ another_cat 객체는 age, name, nemesis 속성을 할당하지 않았으므로 
 </span></span></code></pre><p>nemesis에 할당된 객체에 속성을 할당할 수도 있다.</p>
 <p>이와 같이 객체를 여러 속성을 저장하는데 사용할 수 있다.
 즉, 다른 자료구조를 사용하는 대신 여러 객체를 사용하여 다른 값을 저장할 수 있다.</p>
-<h2>메서드</h2>
+<h2 id="메서드">메서드<a class="anchor" href="#메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>메서드(method)는 클래스 또는 객체의 함수다.
 메서드는 함수와 비슷하다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Car</span><span class="p">():</span>
@@ -208,7 +208,7 @@ another_cat 객체는 age, name, nemesis 속성을 할당하지 않았으므로 
 대부분의 경우, &quot;메서드를 만든다&quot;고 하면 클래스 정의 내부에 <code>def</code>를 사용하여 만드는 것을 의미한다.</p>
 <p><strong>메서드를 만들때는 항상 첫 번째 인자 self가 필요하다.</strong></p>
 <p>Q: 객체에서 메서드를 할당하는 방법은 무엇인가?</p>
-<h2>객체 초기화 메서드:  <code>__init__()</code></h2>
+<h2 id="객체-초기화-메서드-init">객체 초기화 메서드:  <code>__init__()</code><a class="anchor" href="#객체-초기화-메서드-init" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>객체를 생성할 때(인스턴스에) 속성을 할당하려면 객체 초기화 메서드 <code>__init__()</code> 을 사용한다.</strong>
 <strong><code>__init__()</code> 은 클래스 정의에서 선언하여, 개별 객체를 초기화하는 특수 메서드다.</strong>
 객체 초기화 메서드는 클래스를 생성할 때(정의할 때) 속성을 할당하는 것이 아니다.
@@ -221,7 +221,7 @@ another_cat 객체는 age, name, nemesis 속성을 할당하지 않았으므로 
 <code>__init__()</code> 메서드는 다른 언어에서 부르는 생성자의 개념이 아니다.
 <code>__init__()</code> 메서드 호출 전에 이미 객체를 클래스 호출로부터 생성했기 때문이다.
 <code>__init__()</code>  메서드는 인스턴스에 속성을 초기화하는 메서드(초기화 메서드)라고 생각해야 한다.</p>
-<h2>객체 초기화 메서드: self 매개변수</h2>
+<h2 id="객체-초기화-메서드-self-매개변수">객체 초기화 메서드: self 매개변수<a class="anchor" href="#객체-초기화-메서드-self-매개변수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Cat</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">		<span class="k">pass</span>
@@ -240,7 +240,7 @@ another_cat 객체는 age, name, nemesis 속성을 할당하지 않았으므로 
 </ul>
 </li>
 </ul>
-<h2>객체 초기화 메서드: 동적 속성</h2>
+<h2 id="객체-초기화-메서드-동적-속성">객체 초기화 메서드: 동적 속성<a class="anchor" href="#객체-초기화-메서드-동적-속성" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Cat</span><span class="p">():</span>
 </span></span><span class="line"><span class="cl">	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">		<span class="bp">self</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="n">name</span>
@@ -259,7 +259,7 @@ another_cat 객체는 age, name, nemesis 속성을 할당하지 않았으므로 
 프로그램에서는 한 클래스 객체만 있다. =&gt; <code>class Cat(): ...</code>과 같이 클래스를 한 번 정의하면, 해당 프로그램 내에서 그 클래스 객체 <code>Cat</code>은 유일하게 하나만 존재한다. =&gt; <code>Cat()</code>을 여러 번 호출해서 여러 인스턴스를 만들더라도, 그 인스턴스들의 &quot;설계도&quot; 역할을 하는 클래스 객체 <code>Cat</code> 자체는 여전히 하나이다. =&gt; 이것은 <code>Cat</code> 클래스의 <em>인스턴스</em>(예: <code>furball</code>)를 하나만 만들 수 있다는 뜻이 절대 아니다.
 위 예제처럼 Cat 클래스를 정의했다면, 프로그램에서 이 클래스의 객체 하나만 존재한다. =&gt; 위 문장과 동일한 뜻이다.</p>
 <p>더불어, <code>__init__</code> 메서드(또는 클래스를 호출하여 객체를 생성할 때 전달되는 다른 특별 메서드들)에게 인자를 제공할 때 <strong>키워드 인자(keyword arguments)를 사용할 수 있다.</strong> 위치 인수(positional arguments)만 사용해야 하는 것은 아니다.</p>
-<h2>상속</h2>
+<h2 id="상속">상속<a class="anchor" href="#상속" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>상속(inherit)은 기존 클래스에서 일부를 추가하거나 변경하여 새 클래스를 생성하는 것을 의미한다.
 코드를 재사용하는 좋은 방법이다.
 상속을 이용하면 새로운 클래스는 기존 클래스를 복사하지 않고 기존 클래스의 모든 코드를 사용할 수 있다.
@@ -304,7 +304,7 @@ give_me_a_yugo 객체는 Yugo 클래스의 인스턴스이고, Car 클래스가 
 상속을 너무 많이 사용하면 프로그램을 관리하기 어렵다.
 대신 애그리게이션(aggregation), 콤퍼지션(composition)과 같은 기술을 사용하는 것이 더욱 좋을 수도 있다.</p>
 <p>Q: 속성 상속은 어떻게 하고, 속성 상속은 어떻게 오버라이드 하나?</p>
-<h2>메서드 오버라이드</h2>
+<h2 id="메서드-오버라이드">메서드 오버라이드<a class="anchor" href="#메서드-오버라이드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>자식 클래스는 부모 클래스로부터 모든 것을 상속받는다.
 좀더 나아가서, 부모 메서드를 어떻게 오버라이드(대체)하는지 살펴볼 것이다.</p>
 <p>Yugo 클래스는 어떤 식으로든 Car 클래스와 달라야 한다. 그렇지 않으면 새로운 클래스를 정의하는 것이 무슨 의미가 있겠는가?</p>
@@ -349,7 +349,7 @@ give_me_a_yugo 객체는 Yugo 클래스의 인스턴스이고, Car 클래스가 
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">lawyer</span><span class="o">.</span><span class="n">name</span><span class="p">)</span>
 </span></span></code></pre><p>이러한 경우 초기화 메서드는 부모 클래스의 person과 같은 인수를 취하지만, 객체의 인스턴스 내부에서는 다른 name 값을 저장한다. =&gt; 이 말은 자식 클래스들(<code>MDPerson</code>, <code>JDPerson</code>)의 <code>__init__</code> 메서드가 <strong>호출될 때 받는 인수의 형태(개수, 이름 등)가 부모 클래스 <code>Person</code>의 <code>__init__</code> 메서드가 받는 인수의 형태와 동일하다</strong>는 뜻이다. 즉, 인수의 형태가 뭐 동일하다 이런 의미다. 즉, self, name을 동일하게 받지만, 처리는 다르다는 뜻이다. 왜냐면 mdperson은 상속을 받았어도 init을 재작성을 했기에 다르게 작동할 수 밖에 없다. mdperson 클래스에게 인수를 전달한 것은 person 클래스의 init 메서드의 매개변수에게 가지 않는다. 재작성한 mdperson의 init 메서드의 매개변수로 전달된다.</p>
-<h2>메서드 추가하기</h2>
+<h2 id="메서드-추가하기">메서드 추가하기<a class="anchor" href="#메서드-추가하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>자식 클래스에서 부모 클래스에 없는 메서드를 추가할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Car</span><span class="p">():</span>
 </span></span><span class="line"><span class="cl">	<span class="k">def</span> <span class="nf">exclaim</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
@@ -371,7 +371,7 @@ give_me_a_yugo 객체는 Yugo 클래스의 인스턴스이고, Car 클래스가 
 </span></span><span class="line"><span class="cl"><span class="n">Traceback</span> <span class="o">...</span>
 </span></span></code></pre><p>Yugo 클래스에만 있는 새로운 메서드를 정의할 수 있다.
 Yugo는 Car가 못하는 뭔가를 할 수 있고, 독특한 개성을 나타낼 수 있다.</p>
-<h2>부모에게 도움받기: super()</h2>
+<h2 id="부모에게-도움받기-super">부모에게 도움받기: super()<a class="anchor" href="#부모에게-도움받기-super" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>지금까지 자식 클래스에서 메서드를 추가하거나, 부모 클래스로부터 메서드를 오버라이드하는 방법을 살펴봤다.</p>
 <p>자식 클래스에서 부모 클래스를 호출하고 싶다면 어떻게 할끼? super() 메서드를 사용하면 된다.
 super() 로 부모 클래스 내부에 존재하는 메서드를 자식 클래스에 가져와서 호출할 수 있다.</p>
@@ -411,7 +411,7 @@ self.email = email 은 EmailPerson 클래스를 Person 클래스와 다르게 �
 Person 클래스 정의가 나중에 바뀌면 Person 클래스로부터 상속받은 EmailPerson 클래스의 속성과 메서드에 변경 사항이 변경된다는 것이다.
 매우 효율적이다.</p>
 <p>즉, 현실의 부모와 자식의 관계처럼, 자식 클래스가 자신의 방식으로 무언가를 처리하지만, 여전히 부모 클래스로부터 무언가가 필요할 때 super() 메서드를 사용한다.</p>
-<h2>다중 상속</h2>
+<h2 id="다중-상속">다중 상속<a class="anchor" href="#다중-상속" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>클래스는 여러 부모 클래스를 상속받을 수 있다.
 괄호에 2개 이상 클래스 이름을 기입하여 다중 상속을 할 수 있다.</p>
 <p>클래스가 가지고 있지 않은 메서드 또는 속성을 참조하게 되면, 파이썬은 모든 부모 클래스를 조사한다.
@@ -453,9 +453,9 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;Neigh!&#39;</span>
 </span></span></code></pre><p>Mule 클래스가 says 메서드를 가지지 않으니, MRO에 따라 Donkey 클래스를 먼저 참조하고, 이에 정의된 says 메서드를 실행한 결과를 반환한다.</p>
 <p>Horse, Donkey 클래스에서 says() 메서드를 가지고 있지 않다면 mule 이나 hinny 객체는 부모의 부모인 Animal 클래스를 사용하여 I speak! 를 반환한다.</p>
-<h2>믹스인</h2>
+<h2 id="믹스인">믹스인<a class="anchor" href="#믹스인" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>pass</p>
-<h2>자신: self</h2>
+<h2 id="자신-self">자신: self<a class="anchor" href="#자신-self" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Car</span><span class="p">():</span>
 </span></span><span class="line"><span class="cl">	<span class="k">def</span> <span class="nf">exclaim</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 </span></span><span class="line"><span class="cl">		<span class="nb">print</span><span class="p">(</span><span class="s2">&#34;I&#39;m a Car!&#34;</span><span class="p">)</span>
@@ -496,10 +496,10 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 <blockquote>
 <p>혼란할 수 있다. 익숙해져야 한다.</p>
 </blockquote>
-<h2>속성 접근</h2>
+<h2 id="속성-접근">속성 접근<a class="anchor" href="#속성-접근" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬은 일반적으로 객체 속성과 메서드는 공개되어 있기에, 이를 개발자가 스스로 잘 관리해야 한다. 이를 동의 성인 정책이라고 부른다.
 이번 절에서는 직접 접근 방식과 일부 대안을 살펴본다.</p>
-<h2>직접 접근</h2>
+<h2 id="직접-접근">직접 접근<a class="anchor" href="#직접-접근" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>객체(클래스(다시 한 번 말한다. 클래스 또한 그냥 객체 덩어리다.))의 속성 값을 직접 가져와서 설정할 수 있다.
 <code>객체.속성</code> 이렇게 점 표기법으로 속성 값을 직접 가져올 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Duck</span><span class="p">:</span>
@@ -518,7 +518,7 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 <p><strong>파이썬에서는 이미 존재하는 객체의 속성을 수정할 수 있다.</strong>
 <strong>파이썬에서는 이미 존재하는 객체에 새로운 속성을 동적으로 할당할 수 있다.</strong></p>
 <p>다음 두 절에서는 실수로 어떤 개발자가 위 예제와 같이 수정하지 못하도록 속성에 대한 접근 프라이버시를 얻는 방법을 살펴보자.</p>
-<h2>Getter/Setter 메서드</h2>
+<h2 id="gettersetter-메서드">Getter/Setter 메서드<a class="anchor" href="#gettersetter-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>객체 지향 언어에서는 외부로부터 바로 접근할 수 없는 private 객체 속성을 지원한다.
 파이썬 개발자는 private 속성의 값을 읽고 쓰기 위해 getter/setter 메서드를 사용한다.</p>
 <p>파이썬에는 private 속성이 없다. 그러나 조금의 프라이버시를 얻기 위해 getter/setter 메서드를 사용할 수 있다.
@@ -551,11 +551,11 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 </span></span><span class="line"><span class="cl"><span class="n">don</span><span class="o">.</span><span class="n">hidden_name</span> <span class="o">=</span> <span class="s1">&#39;Daisy&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">don</span><span class="o">.</span><span class="n">get_name</span><span class="p">())</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;Daisy&#39;</span>
-</span></span></code></pre><h2>속성 접근을 위한 프로퍼티</h2>
+</span></span></code></pre><h2 id="속성-접근을-위한-프로퍼티">속성 접근을 위한 프로퍼티<a class="anchor" href="#속성-접근을-위한-프로퍼티" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>속성 프라이버시를 위한 파이써닉한 방법은 프로퍼티(property)를 사용하는 것이다.</p>
 <p><strong>프로퍼티(<code>property</code>)는 getter와 setter 메서드를 일반적인 속성(attribute)처럼 편리하게 접근하고 사용할 수 있도록 해주는 기능이다.</strong></p>
 <p>두 방법으로 프로퍼티를 사용할 수 있다.</p>
-<h2>property() 함수</h2>
+<h2 id="property-함수">property() 함수<a class="anchor" href="#property-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>첫 번째 방법은 property() 함수를 활용하는 것이다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Duck</span><span class="p">():</span>
 </span></span><span class="line"><span class="cl">	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">input_name</span><span class="p">):</span>
@@ -583,7 +583,7 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;a&#39;</span>
 </span></span></code></pre><p>그러나, property로 할당한 속성 이름 name 을 활용하여 hidden_name 속성을 가져오거나(getter), 설정할 수 있다(setter).</p>
 <p>위에서 볼 수 있듯이, 프로퍼티는 getter/setter를 특정 속성 이름으로 편리하게 접근하게 하는 것이다.</p>
-<h2>@property 데커레이터</h2>
+<h2 id="property-데커레이터">@property 데커레이터<a class="anchor" href="#property-데커레이터" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>두 번째 방법은 @property 데커레이터를 활용하는 것이다.</p>
 <ol>
 <li>두 메서드 이름(get_name, set_name)을 name으로 바꾼다.</li>
@@ -618,7 +618,7 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 </span></span><span class="line"><span class="cl"><span class="n">fowl</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;a&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
 </span></span></code></pre><p><strong>하지만 다시 한 번 말하지만, fowl.hidden_name 으로 이 속성을 바로 읽고-수정할 수 있다. 속성 이름은 완전히 숨길 수는 없는 것이다. 그러나, 속성 이름을 약간 숨길 수 있는 방법이 있다. (<code>__</code>를 사용하는 것이다.)</strong></p>
-<h2>계산된 값의 프로퍼티</h2>
+<h2 id="계산된-값의-프로퍼티">계산된 값의 프로퍼티<a class="anchor" href="#계산된-값의-프로퍼티" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>프로퍼티는 계산된 값(computed value)을 참조할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Circle</span><span class="p">():</span>
 </span></span><span class="line"><span class="cl">	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">radius</span><span class="p">):</span>
@@ -677,7 +677,7 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 </span></span><span class="line"><span class="cl"><span class="n">Traceback</span><span class="o">...</span>
 </span></span></code></pre><p>단, @property는 getter이기에 이렇게 하면 에러가 난다.
 @diameter.setter 라는 setter를 추가해야 한다.</p>
-<h2>프라이버시를 위한 네임 맹글링</h2>
+<h2 id="프라이버시를-위한-네임-맹글링">프라이버시를 위한 네임 맹글링<a class="anchor" href="#프라이버시를-위한-네임-맹글링" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬은 클래스 정의 외부에서 볼 수 없도록 하는 속성에 대한 네이밍 컨벤션이 있다.
 속성 이름 앞에 두 언더바(<code>__</code>)를 붙이면 된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Duck</span><span class="p">():</span>
@@ -727,7 +727,7 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 </span></span></code></pre><p>즉, 네임 맹글링은 속성의 의도적인 직접 접근을 어렵게 만든다.
 그러나, 이것이 속성을 완벽하게 보호할 수는 없다.
 아직도 접근은 가능하기 때문이다.</p>
-<h2>클래스와 객체 속성</h2>
+<h2 id="클래스와-객체-속성">클래스와 객체 속성<a class="anchor" href="#클래스와-객체-속성" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>클래스에 속성을 할당할 수 있고(이를 클래스 속성이라고 부른다.), 해당 속성은 자식 객체로 상속된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Fruit</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">	<span class="n">color</span> <span class="o">=</span> <span class="s1">&#39;red&#39;</span>
@@ -766,17 +766,17 @@ mro() 메서드는 해당 클래스 객체에 대한 메서드 또는 속성을 
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;red&#39;</span>
 </span></span></code></pre><p>클래스 속성을 변경해도 기존 자식 객체에는 영향을 미치지 않는다.
 다시 한 번 말한다. 객체의 속성도 나중에 변경 가능하다.</p>
-<h2>메서드 타입(종류)</h2>
+<h2 id="메서드-타입종류">메서드 타입(종류)<a class="anchor" href="#메서드-타입종류" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <ul>
 <li>메서드 앞에 데커레이터가 없다면 이것은 인스턴스 메서드다. 첫 번째 인수는 객체 자신을 참조하는 self다.</li>
 <li>메서드 앞에 @classmethod 데커레이터가 있다면 클래스 메서드다. 첫 번째 인수는 클래스 자체를 참조하는 cls다.</li>
 <li>메서드 앞에 @staticmethod 데커레이터가 있다면 정적 메서드다. 첫 번째 인수는 위와 같이 자신의 객체나 클래스가 아니다.</li>
 </ul>
-<h2>인스턴스 메서드</h2>
+<h2 id="인스턴스-메서드">인스턴스 메서드<a class="anchor" href="#인스턴스-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>클래스 정의에서 메서드의 첫 번째 인수가 self라면 이 메서드는 인스턴스 메서드(instance method)다.
 인스턴스 메서드의 첫 번째 매개변수는 self이고, 파이썬은 이 메서드를 호출할 때 클래스로부터 생성된 객체(인스턴스)를 전달한다.
 인스턴스 메서드를 쓰려면 self 첫 번째 인자가 인스턴스를 받으니까, 인스턴스를 무조건 꼭 생성해야 한다.</p>
-<h2>클래스 메서드</h2>
+<h2 id="클래스-메서드">클래스 메서드<a class="anchor" href="#클래스-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>클래스 메서드(Class Method)는 첫 번째 매개변수로 클래스 자신을 받으며, 관례적으로 이 매개변수를 <code>cls</code>라고 부른다.</strong>
 클래스 매서드는 첫 번째 매개변수가 클래스 자기 자신인 것만 빼면, 인스턴스 메서드와 동일하다.</p>
 <p>클래스 메서드(class method)는 클래스 전체에 영향을 미친다.
@@ -807,7 +807,7 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
 클래스 메서드는 <code>클래스이름.메서드이름()</code> 형태로 인스턴스를 생성하지 않고도 호출할 수 있다.
 그래서 클래스 메서드를 쓰는 거다.
 미쳤다. 매우 명료하다.</p>
-<h2>정적 메서드</h2>
+<h2 id="정적-메서드">정적 메서드<a class="anchor" href="#정적-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>정적 메서드(static method)는 클래스나 객체에 영향을 미치지 못한다.
 이 메서드는 단지 편의를 위해 존재한다.
 정적 메서드는 @staticmethod 데커레이터가 있고, 첫 번째 매개변수로 self가 cls가 없다.
@@ -819,7 +819,7 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">CoyoteWeapon</span><span class="o">.</span><span class="n">commercial</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
-</span></span></code></pre><h2>덕 타이핑</h2>
+</span></span></code></pre><h2 id="덕-타이핑">덕 타이핑<a class="anchor" href="#덕-타이핑" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬은 다형성(polymorphism)을 느슨(loose)하게 구현했다. 이것은 클래스에 상관없이 같은 동작을 다른 객체에 적용할 수 있다는 것을 의미한다.</p>
 <blockquote>
 <p>프로그램 언어의 다형성(polymorphism)은 그 프로그래밍 언어의 자료형 체계의 성질을 나타내는 것으로, 프로그램 언어의 각 요소들이 다양한 자료형에 속하는 것이 허가되는 성질을 가리킨다.</p>
@@ -889,7 +889,7 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
 </span></span><span class="line"><span class="cl"><span class="n">Brook</span> <span class="n">says</span> <span class="n">Babble</span>
 </span></span></code></pre><p>brook 객체는 다른 객체와 전혀 관계없다. 예전부터 이러한 행위를 덕 타이핑(duck typing)이라고 불렀다.</p>
 <p>오리처럼 꽥꽥거리고 걷는다면, 그것은 오리다.</p>
-<h2>매직 메서드</h2>
+<h2 id="매직-메서드">매직 메서드<a class="anchor" href="#매직-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>a = 3 + 8과 같은 무언가를 입력했을 때, 값 3과 8이 정수 객체고, + 기호로 더하라는 것을 어떻게 알까? 그리고 name = &quot;Daffy&quot; + &quot; &quot; + &quot;Duck&quot;을 입력하면 문자열을 연결한다는 것을 어떻게 알까?
 파이썬의 특수 메서드(매직 메서드)를 사용하여 이러한 연산자를 사용할 수 있다.
 특수 메서드의 이름은 두 언더바로 시작하고 끝난다. 이러한 이름은 개발자가 이렇게 변수 이름을 짓지 않을 것이다.</p>
@@ -1056,7 +1056,7 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
 </span></span><span class="line"><span class="cl"><span class="n">first</span> <span class="c1"># __repr__ 호출</span>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">first</span><span class="p">)</span> <span class="c1"># __str__ 호출</span>
-</span></span></code></pre><h2>애그리게이션과 콤퍼지션</h2>
+</span></span></code></pre><h2 id="애그리게이션과-콤퍼지션">애그리게이션과 콤퍼지션<a class="anchor" href="#애그리게이션과-콤퍼지션" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>상속: 자식 is-a 부모
 애그리게이션(aggregation)과 콤퍼지션(composition): X has-a Y</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">Bill</span><span class="p">():</span>
@@ -1078,7 +1078,7 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
 </span></span><span class="line"><span class="cl"><span class="n">duck</span><span class="o">.</span><span class="n">about</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">This</span> <span class="n">duck</span> <span class="n">has</span> <span class="n">a</span> <span class="n">wide</span> <span class="n">orange</span> <span class="n">bill</span> <span class="ow">and</span> <span class="n">a</span> <span class="n">long</span> <span class="n">tail</span>
 </span></span></code></pre><p>애그리게이션은 관계를 표현하지만 조금 더 느슨하다. 한 객체는 다른 객체르 사용하지만, 둘다 독립젹으로 존재한다.</p>
-<h2>객체, 모듈은 언제 사용할까?</h2>
+<h2 id="객체-모듈은-언제-사용할까">객체, 모듈은 언제 사용할까?<a class="anchor" href="#객체-모듈은-언제-사용할까" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <ul>
 <li>비슷한 행동(메서드)을 하지만 내부 상태(속성)가 다른 개별 인스턴스가 필요할 때, 객체는 매우 유용하다.</li>
 <li>클래스는 상속을 지원하지만, 모듈은 상속을 지원하지 않는다.</li>
@@ -1088,7 +1088,7 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
 <li>귀도의 조언: 자료구조를 과하게 엔지니어링하는 것을 피해해야 한다. 객체보다 튜플이 더 낫다(네임드 튜플을 써보라). getter/setter 함수보다 간단한 필드(field)가 더 낫다. 내장된 데이터 타입은 우리 친구다. 숫자, 문자열, 튜플, 리스트, 셋, 딕셔너리를 사용하라. 또한 데크와 같은 컬렉션 라이브러리를 활용하라.</li>
 <li>새로운 대안은 데이터 클래스다.</li>
 </ul>
-<h2>네임드 튜플</h2>
+<h2 id="네임드-튜플">네임드 튜플<a class="anchor" href="#네임드-튜플" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>네임드 튜플은 튜플의 서브 클래스다.
 네임드 튜플은 이름(.name)과 위치(<code>[offset]</code>)로 값에 접근할 수 있다.
 네임드 튜플은 모듈(from collections import namedtuple)을 불러와야 한다.</p>
@@ -1131,7 +1131,7 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
 <li>네임드 튜플을 딕셔너리의 키처럼 쓸 수 있다.</li>
 </ul>
 <p>단, 네임드 튜플은 속성만 저장할 수 있다. 메서드는 저장할 수 없다.</p>
-<h2>데이터 클래스</h2>
+<h2 id="데이터-클래스">데이터 클래스<a class="anchor" href="#데이터-클래스" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>데이터 클래스도 모듈(from dataclasses import dataclass)을 불러와한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="k">class</span> <span class="nc">TeenyClass</span><span class="p">():</span>
 </span></span><span class="line"><span class="cl">	<span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">name</span><span class="p">):</span>
@@ -1177,7 +1177,7 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
 </span></span><span class="line"><span class="cl">		<span class="s2">&#34;&#34;&#34;점 P를 dx, dy만큼 이동시킵니다.&#34;&#34;&#34;</span>
 </span></span><span class="line"><span class="cl">		<span class="bp">self</span><span class="o">.</span><span class="n">x</span> <span class="o">+=</span> <span class="n">dx</span>
 </span></span><span class="line"><span class="cl">		<span class="bp">self</span><span class="o">.</span><span class="n">y</span> <span class="o">+=</span> <span class="n">dy</span>
-</span></span></code></pre><h2>attrs</h2>
+</span></span></code></pre><h2 id="attrs">attrs<a class="anchor" href="#attrs" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>attrs</code>는 파이썬에서 클래스를 보다 쉽게 정의하고 관리할 수 있도록 해주는 라이브러리이다.</p>
 </article>
                 </div>
@@ -1210,6 +1210,9 @@ class는 예약어이기에 사용이 불가능하기 때문이다.</p>
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

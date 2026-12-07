@@ -105,10 +105,10 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>모듈과 import 문</h2>
+                    <article class="markdown-body"><h2 id="모듈과-import-문">모듈과 import 문<a class="anchor" href="#모듈과-import-문" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>모듈이란 파이썬 코드 파일이다.
 개발자는 특별한 작업 없이 코드를 모듈로 사용할 수 있다.</p>
-<h2>모듈 임포트하기</h2>
+<h2 id="모듈-임포트하기">모듈 임포트하기<a class="anchor" href="#모듈-임포트하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>import 문을 사용하여 다른 모듈의 코드를 참조할 수 있다.
 import 문을 사용하여 간단하게 모듈을 임포트 할 수 있다.
 확장자 .py를 제외한 파이썬 파일의 이름을 입력한다.</p>
@@ -139,7 +139,7 @@ import 문을 사용하여 간단하게 모듈을 임포트 할 수 있다.
 this.py 모듈에는 print()가 포함되어 있다.
 모듈을 임포트 하면 모듈을 한 번 실행하고, 이를 sys.module에 추가한다.
 즉, 임포트 하면 한 번 그 모듈 파일을 실행하니까, print()가 실행되니까 출력되는 것이다.</p>
-<h2>다른 이름으로 모듈 임포트하기</h2>
+<h2 id="다른-이름으로-모듈-임포트하기">다른 이름으로 모듈 임포트하기<a class="anchor" href="#다른-이름으로-모듈-임포트하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="c1"># fast3.py</span>
 </span></span><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">fast</span> <span class="k">as</span> <span class="nn">f</span>
 </span></span><span class="line"><span class="cl"><span class="n">place</span> <span class="o">=</span> <span class="n">f</span><span class="o">.</span><span class="n">pick</span><span class="p">()</span>
@@ -147,7 +147,7 @@ this.py 모듈에는 print()가 포함되어 있다.
 </span></span></code></pre><p>이렇게 에일리어스(alias)를 사용할 수 있다.
 <code>import 모듈 이름 as 축약할 이름</code> 이런 문법으로 축약할 수 있다.
 단, 지정한 축약 이름(에일리어스, alias)으로만 해당 모듈을 참조할 수 있다. 원래 모듈 이름인 <code>fast</code>로는 직접 참조할 수 없다.</p>
-<h2>필요한 모듈만 임포트하기</h2>
+<h2 id="필요한-모듈만-임포트하기">필요한 모듈만 임포트하기<a class="anchor" href="#필요한-모듈만-임포트하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>모듈 전체나 필요한 부분만 임포트할 수 있다.
 <code>from 모듈 이름 import 필요한 객체</code> 이렇게 해서 필요한 객체만 모듈에서 가져올 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="c1"># fast4.py</span>
@@ -158,7 +158,7 @@ this.py 모듈에는 print()가 포함되어 있다.
 </span></span><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">fast</span> <span class="kn">import</span> <span class="n">pick</span> <span class="k">as</span> <span class="n">who_cares</span>
 </span></span><span class="line"><span class="cl"><span class="n">place</span> <span class="o">=</span> <span class="n">who_cares</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">place</span><span class="p">)</span>
-</span></span></code></pre><h2>패키지</h2>
+</span></span></code></pre><h2 id="패키지">패키지<a class="anchor" href="#패키지" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬 애플리케이션을 좀 더 확장하기 위해 모듈을 패키지(package)라는 파일과 모듈 계층 구조에 구성할 수 있다.
 패키지는 .py 파일을 포함한 하위 디렉터리이다.
 단, 패키지 디렉터리 안에 <code>.py</code> 파일 외의 다른 종류의 파일(예: 데이터 파일, 텍스트 파일, 이미지 파일, 컴파일된 확장 모듈 등)이 포함되어 있어도 패키지로 취급되는 데는 전혀 문제가 없다.</p>
@@ -195,7 +195,7 @@ this.py 모듈에는 print()가 포함되어 있다.
 </blockquote>
 <p>파이썬 3.3 이전 버전인 경우, 코드 하위 디렉터리에 <code>__init__.py</code> 파일이 하나 더 필요하다(하위 디렉터리를 패키지로 만들어준다.) <code>__init__.py</code> 파일은 빈 파일이다. 그러나, 파이썬 3.3 이전 버전에서는 이 파일을 포함하는 디렉터리만 패키지로 간주하기 때문에 필요하다.
 단, 파이썬 3.3 이후 버전은 자동으로 패키지라는 것을 간주한다.</p>
-<h2>모듈 탐색 경로</h2>
+<h2 id="모듈-탐색-경로">모듈 탐색 경로<a class="anchor" href="#모듈-탐색-경로" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬 인터프리터가 보는(임포트하는) 모든 위치를 보려면 표준 sys 모듈을 임포트해서 path 리스트를 살펴본다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">sys</span>
 </span></span><span class="line"><span class="cl"><span class="k">for</span> <span class="n">place</span> <span class="ow">in</span> <span class="n">sys</span><span class="o">.</span><span class="n">path</span>
@@ -209,7 +209,7 @@ this.py 모듈에는 print()가 포함되어 있다.
 <strong>파이썬이 다른 것보다 먼저 <code>/my/modules</code> 디렉터리에서 탐색하길 원한다고 가정하면 다음과 같이 코드를 추가한다.</strong></p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">sys</span>
 </span></span><span class="line"><span class="cl"><span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s2">&#34;my/modules&#34;</span><span class="p">)</span>
-</span></span></code></pre><h2>상대/절대 경로 임포트</h2>
+</span></span></code></pre><h2 id="상대절대-경로-임포트">상대/절대 경로 임포트<a class="anchor" href="#상대절대-경로-임포트" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬은 상대(absolute)/절대(relative) 경로 임포트를 지원한다.</p>
 <p><strong>&quot;절대 임포트&quot;는 모듈의 이름을 항상 <code>sys.path</code>의 시작점부터 전체적으로 지정하는 방식이고, &quot;상대 임포트&quot;는 현재 모듈의 위치를 기준으로 경로를 지정하는 방식이라고 이해하면 된다.</strong></p>
 <ul>
@@ -240,7 +240,7 @@ this.py 모듈에는 print()가 포함되어 있다.
 <p>(현재 디렉터리)와 ..(부모 디렉터리) 표기법에 대한 것은 유닉스에서 사용했다.</p>
 </li>
 </ul>
-<h2>네임스페이스 패키지</h2>
+<h2 id="네임스페이스-패키지">네임스페이스 패키지<a class="anchor" href="#네임스페이스-패키지" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <pre><code>north
 	critters
 		wendigo.py
@@ -251,7 +251,7 @@ south
 </code></pre>
 <p>이런 상황에서는, <code>from critters import wendigo, rougarou</code> 이렇게 단일 디렉터리 패키지를 공동으로 사용하는 것처럼 모듈을 가져올 수 있다.</p>
 <p>네임스페이스 패키지는 하나의 패키지가 <strong>물리적으로 여러 개의 서로 다른 디렉터리에 나뉘어 존재</strong>할 수 있도록 하는 기능이다. 마치 여러 조각들이 모여 하나의 전체 그림을 이루는 것처럼, 서로 다른 위치에 있는 디렉터리들이 동일한 이름의 패키지 공간을 공유하게 된다.</p>
-<h2>모듈 vs 객체</h2>
+<h2 id="모듈-vs-객체">모듈 vs 객체<a class="anchor" href="#모듈-vs-객체" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>언제 코드를 모듈로 사용해야 하는가? 아니면 객체로 사용해야 하는가?
 모듈과 객체는 여러면에서 비슷하게 보인다.
 (모듈 이름.객체 이렇게 사용하고 객체도 객체 이름.속성or메서드 이렇게 사용하기 때문이다.)</p>
@@ -271,10 +271,10 @@ south
 <p>&quot;<code>import math; math.pi = 3.0</code> 이렇게 하면 <code>math.pi</code>라는 값이 다 바뀐다는 것인가?&quot;
 <strong>네, 그렇습니다! 현재 실행 중인 파이썬 프로그램 내에서는 <code>math.pi</code>의 값이 3.0으로 변경되며, 이후 <code>math.pi</code>를 참조하는 모든 곳에서 이 변경된 값을 사용하게 됩니다.</strong>
 <strong>그러나, 사용자님이 예시로 드신 <code>math.pi = 3.0</code>처럼 표준 라이브러리나 잘 알려진 외부 라이브러리의 값을 이렇게 직접 수정하는 것은 매우 위험하며 일반적으로 강력히 권장되지 않는 방식입니다.</strong></p>
-<h2>파이썬 표준 라이브러리</h2>
+<h2 id="파이썬-표준-라이브러리">파이썬 표준 라이브러리<a class="anchor" href="#파이썬-표준-라이브러리" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬은 배터리 포함(batteries included)이라는 모토가 있다.
 표준 라이브러리 모듈은 핵심 언어가 늘어나는 것을 피하기 위해 분리되어 있다.</p>
-<h2>누락된 키 처리하기: setdefault()와 defaultdict()</h2>
+<h2 id="누락된-키-처리하기-setdefault와-defaultdict">누락된 키 처리하기: setdefault()와 defaultdict()<a class="anchor" href="#누락된-키-처리하기-setdefault와-defaultdict" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong><code>setdefault()</code> 함수는 <code>get()</code> 함수와 같지만, 키가 누락된 경우 딕셔너리에 항목을 할당할 수 있다.</strong>
 존재하는 키에 다른 기본값을 할당하려면 키에 대한 원래 값이 반환되고 아무것도 바뀌지 않는다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">periodic_table</span> <span class="o">=</span> <span class="p">{</span> <span class="s1">&#39;Hydrogen&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;Helium&#39;</span><span class="p">:</span> <span class="mi">2</span> <span class="p">}</span>
@@ -294,7 +294,7 @@ south
 </span></span><span class="line"><span class="cl"><span class="n">periodic_table</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span> <span class="s1">&#39;Hydrogen&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;Helium&#39;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span> <span class="s1">&#39;Carbon&#39;</span><span class="p">:</span> <span class="mi">12</span> <span class="p">}</span>
 </span></span></code></pre><p>defaultdict() 함수도 비슷하다. 다른 점은 딕셔너리를 생성할 때 모든 새 키에 대한 기본값을 먼저 지정한다는 것이다. 이 함수의 인수는 함수다.</p>
-<h2>항목 세기: Counter()</h2>
+<h2 id="항목-세기-counter">항목 세기: Counter()<a class="anchor" href="#항목-세기-counter" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>표준 라이브러리에는 항목을 셀 수 있는 여러 함수가 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">collections</span> <span class="kn">import</span> <span class="n">Counter</span>
 </span></span><span class="line"><span class="cl"><span class="n">breakfast</span> <span class="o">=</span> <span class="p">[</span><span class="s1">&#39;spam&#39;</span><span class="p">,</span> <span class="s1">&#39;spam&#39;</span><span class="p">,</span> <span class="s1">&#39;eggs&#39;</span><span class="p">,</span> <span class="s1">&#39;spam&#39;</span><span class="p">]</span>
@@ -325,7 +325,7 @@ south
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">breakfast_counter</span> <span class="o">|</span> <span class="n">lunch_counter</span>
 </span></span><span class="line"><span class="cl"><span class="n">Counter</span><span class="p">({</span><span class="s1">&#39;spam: 3, &#39;</span><span class="n">eggs</span><span class="s1">&#39;: &#39;</span><span class="mi">2</span><span class="s1">&#39;, &#39;</span><span class="n">bacon</span><span class="s1">&#39;: 1})</span>
-</span></span></code></pre><h2>키 정렬하기: OrderedDict()</h2>
+</span></span></code></pre><h2 id="키-정렬하기-ordereddict">키 정렬하기: OrderedDict()<a class="anchor" href="#키-정렬하기-ordereddict" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬 3.7 버전 부터는 딕셔너리의 키는 추가된 순서대로 그 키 순서를 유지한다.
 OrderedDict는 파이선 3.7 이전 버전에서 키 순서를 유지하려 할 때 유용하다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">collections</span> <span class="kn">import</span> <span class="n">OrderedDict</span>
@@ -338,7 +338,7 @@ OrderedDict는 파이선 3.7 이전 버전에서 키 순서를 유지하려 할 
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="n">stooge</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;a&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;b&#39;</span>
-</span></span></code></pre><h2>스택 + 큐 == 데크</h2>
+</span></span></code></pre><h2 id="스택-큐-데크">스택 + 큐 == 데크<a class="anchor" href="#스택-큐-데크" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>데크(deque)는 스택과 큐의 기능을 모두 가진 출입구가 양 끝에 있는 큐다.
 데크는 시퀀스의 양 끝으로부터 항목을 추가하거나 삭제할 때 유용하게 쓰인다.
 여기에서 회문(palindrome)(앞에서부터 읽으나 뒤에서부터 읽으나 같은 구문) 인지 확인하기 위해 양쪽 끝에서 중간까지 문자를 확인한다.
@@ -379,7 +379,7 @@ pop() 함수는 오른쪽 끝의 항목을 제거한 후, 그 항목을 반환�
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">another_palindrome</span><span class="p">(</span><span class="s1">&#39;halibut&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">False</span>
-</span></span></code></pre><h2>코드 구조 순회하기: itertools</h2>
+</span></span></code></pre><h2 id="코드-구조-순회하기-itertools">코드 구조 순회하기: itertools<a class="anchor" href="#코드-구조-순회하기-itertools" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>itertools는 특수 목적의 이터레이터 함수를 포함하고 있다.
 for ... in 반복문에서 이터레이터 함수를 호출할 때 함수는 한 번에 한 항목을 반환하고 호출 상태를 기억한다.</p>
 <p>chain() 함수는 순회가능한 인수들을 차례로 반복한다.</p>
@@ -421,7 +421,7 @@ for ... in 반복문에서 이터레이터 함수를 호출할 때 함수는 한
 </span></span><span class="line"><span class="cl"><span class="mi">24</span>
 </span></span></code></pre><p>itertools 모듈은 많은 함수를 제공하며, 조합 및 순열을 위한 함수도 있다.
 직접 작성하는 구현 시간을 절약할 수 있다.</p>
-<h2>깔끔하게 출력하기: pprint()</h2>
+<h2 id="깔끔하게-출력하기-pprint">깔끔하게 출력하기: pprint()<a class="anchor" href="#깔끔하게-출력하기-pprint" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>지금까지 모든 예제를 print() 함수를 사용해서 출력하거나 대화식 인터프리터에서 변수 이름으로 출력했다.
 출력된 결과를 읽기 힘든 경우 pprint() 함수와 같은 멋진 프린트가 필요하다.</p>
 <p>print() 함수의 출력 결과는 다음과 같다.
@@ -437,13 +437,13 @@ pprint() 함수는 가독성을 위해 요소들을 정렬하여 출력한다.</
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">pprint</span><span class="p">(</span><span class="n">quotes</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="mi">2</span><span class="p">}</span>
-</span></span></code></pre><h2>임의값 얻기: random</h2>
+</span></span></code></pre><h2 id="임의값-얻기-random">임의값 얻기: random<a class="anchor" href="#임의값-얻기-random" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>random.choice() 는 주어진 것(리스트, 튜플, 딕셔너리, 문자열)의 인수에서 값을 임의로 반환하다.</p>
 <p>한 번에 둘 이상의 값을 얻으려면 sample() 함수를 사용한다.</p>
 <p>어떤 범위에서 임의의 정수를 얻으려면 choice() 와 sample()을 range()와 같이 사용하거나 randint()와 randrange()를 사용한다.</p>
 <p>randrange()는 range()와 같은 인수를 가진다. 시작(포함), 끝(제외), 스탭(옵션값)</p>
 <p>random()을 사용하여 0.0과 0.1 사이의 임의의 실수를 얻는다.</p>
-<h2>배터리 장착: 다른 파이썬 코드 가져오기</h2>
+<h2 id="배터리-장착-다른-파이썬-코드-가져오기">배터리 장착: 다른 파이썬 코드 가져오기<a class="anchor" href="#배터리-장착-다른-파이썬-코드-가져오기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>외부 패키지를 사용할 수 있다.</p>
 </article>
                 </div>
@@ -476,6 +476,9 @@ pprint() 함수는 가독성을 위해 요소들을 정렬하여 출력한다.</
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

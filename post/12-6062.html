@@ -105,12 +105,12 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>날짜, 시간 파이썬 표준 라이브러리</h2>
+                    <article class="markdown-body"><h2 id="날짜-시간-파이썬-표준-라이브러리">날짜, 시간 파이썬 표준 라이브러리<a class="anchor" href="#날짜-시간-파이썬-표준-라이브러리" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>개발자는 날짜와 시간에 많은 노력을 기울인다.
 이번 2장에서는 프로그래머들이 부딪히는 몇 가지 문제에 대해 살펴보고, 이를 좀 더 단순하게 만드는 트릭과 모범 사례에 대해 살펴본다.
 파이썬 표준 라이브러리는 datetime, time, calendar, dateutil 등 시간과 날짜에 대한 여러 가지 모듈이 있다.
 일부 중복되는 기능이 있어서 조금 헷갈린다.</p>
-<h2>윤년</h2>
+<h2 id="윤년">윤년<a class="anchor" href="#윤년" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>윤년(leap year)은 특정한 시간 주기다.
 윤년은 4년에 한 번씩 온다.
 100년 마다 오는 해는 윤년이 아니지만, 400년 마다 오는 해는 윤년이라는 사실을 알고 있는가?</p>
@@ -155,7 +155,7 @@
 </ul>
 </li>
 </ul>
-<h2>datetime 모듈</h2>
+<h2 id="datetime-모듈">datetime 모듈<a class="anchor" href="#datetime-모듈" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>표준 datetime 모듈은 날짜와 시간을 처리한다
 datetime 모듈은 여러 메서드를 가진 4개의 클래스를 제공한다.</p>
 <ul>
@@ -164,7 +164,7 @@ datetime 모듈은 여러 메서드를 가진 4개의 클래스를 제공한다.
 <li>datetime 날짜, 시간</li>
 <li>timedelta: 날짜 및 시간 간격</li>
 </ul>
-<h2>date 클래스</h2>
+<h2 id="date-클래스">date 클래스<a class="anchor" href="#date-클래스" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime 모듈의 date 클래스는 day, month, year를 인자로 받으며, datetime.date 객체(date 객체)를 반환한다.
 <code>datetime.date(...)</code> 객체는 여러 속성을 제공한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">date</span>
@@ -180,23 +180,23 @@ datetime 모듈은 여러 메서드를 가진 4개의 클래스를 제공한다.
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">halloween</span><span class="o">.</span><span class="n">year</span>
 </span></span><span class="line"><span class="cl"><span class="mi">2019</span>
-</span></span></code></pre><h2>date 객체.isoformat() 메서드</h2>
+</span></span></code></pre><h2 id="date-객체isoformat-메서드">date 객체.isoformat() 메서드<a class="anchor" href="#date-객체isoformat-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>date 객체는 isoformat() 메서드를 사용하여 <code>yyyy-mm-dd</code> 형식의 날짜를 출력할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">date</span>
 </span></span><span class="line"><span class="cl"><span class="n">halloween</span> <span class="o">=</span> <span class="n">date</span><span class="p">(</span><span class="mi">2019</span><span class="p">,</span> <span class="mi">10</span><span class="p">,</span> <span class="mi">31</span><span class="p">)</span> <span class="c1"># 객체</span>
 </span></span><span class="line"><span class="cl"><span class="n">halloween</span><span class="o">.</span><span class="n">isoformat</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="mi">2019</span><span class="o">-</span><span class="mi">10</span><span class="o">-</span><span class="mi">31</span>
-</span></span></code></pre><h2>date 클래스.today() 메서드</h2>
+</span></span></code></pre><h2 id="date-클래스today-메서드">date 클래스.today() 메서드<a class="anchor" href="#date-클래스today-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>date.today() 메서드는 오늘 날짜를 출력한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">date</span>
 </span></span><span class="line"><span class="cl"><span class="n">date</span><span class="o">.</span><span class="n">today</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">(</span><span class="mi">2019</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">)</span>
-</span></span></code></pre><h2>date 객체.weekday() 메서드</h2>
+</span></span></code></pre><h2 id="date-객체weekday-메서드">date 객체.weekday() 메서드<a class="anchor" href="#date-객체weekday-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime.date 객체의 weekday() 메서드를 사용하면 해당 날짜에 대한 요일을 가져올 수 있다.
 weekday() 메서드에서는 0이 월요일이고, 6이 일요일이다.</p>
-<h2>date 객체.isoweekday() 메서드</h2>
+<h2 id="date-객체isoweekday-메서드">date 객체.isoweekday() 메서드<a class="anchor" href="#date-객체isoweekday-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>isoweekday() 메서드에서는 1이 월요일이고, 7이 일요일이다.</p>
-<h2>timedelta 객체</h2>
+<h2 id="timedelta-객체">timedelta 객체<a class="anchor" href="#timedelta-객체" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime 모듈의 timedelta 객체를 사용하여 date 객체에 시간 간격을 더할 수 있다.
 날짜의 범위는 date.min 부터 date.max 까지다.
 결과적으로 천문학적인 날짜는 계산할 수 없다.</p>
@@ -215,7 +215,7 @@ weekday() 메서드에서는 0이 월요일이고, 6이 일요일이다.</p>
 </span></span><span class="line"><span class="cl"><span class="n">yesterday</span> <span class="o">=</span> <span class="n">now</span> <span class="o">-</span> <span class="n">one_day</span>
 </span></span><span class="line"><span class="cl"><span class="n">yesterday</span>
 </span></span><span class="line"><span class="cl"><span class="n">datetime</span><span class="o">.</span><span class="n">date</span><span class="p">(</span><span class="mi">2019</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
-</span></span></code></pre><h2>time 객체</h2>
+</span></span></code></pre><h2 id="time-객체">time 객체<a class="anchor" href="#time-객체" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime 모듈의 time 객체는 하루의 시간을 나타내는 데 사용된다.
 time 클래스는 인자로 hour, minute, second, microsecond 를 받고, <code>datetime.time</code> 객체(time 객체)를 반환한다.
 <code>datetime.time(...)</code> 객체는 여러 속성을 제공한다.
@@ -238,21 +238,21 @@ ms 측정의 정확성은 hw와 os의 많은 요소에 따라 달라진다.</p>
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">noon</span><span class="o">.</span><span class="n">microsecond</span>
 </span></span><span class="line"><span class="cl"><span class="mi">0</span>
-</span></span></code></pre><h2>datetime 클래스</h2>
+</span></span></code></pre><h2 id="datetime-클래스">datetime 클래스<a class="anchor" href="#datetime-클래스" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime 모듈의 datetime 객체는 날짜와 시간을 모두 포함한다.
 datetime 클래스는 인수로 year, month, day, hour, minute, second, microsecond 를 받으며,  datetime.datetime 객체(datetime 객체)를 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">datetime</span>
 </span></span><span class="line"><span class="cl"><span class="n">some_day</span> <span class="o">=</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">2019</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">some_day</span>
 </span></span><span class="line"><span class="cl"><span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="p">(</span><span class="mi">2019</span><span class="p">,</span> <span class="o">...</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
-</span></span></code></pre><h2>datetime 객체.isoformat() 메서드</h2>
+</span></span></code></pre><h2 id="datetime-객체isoformat-메서드">datetime 객체.isoformat() 메서드<a class="anchor" href="#datetime-객체isoformat-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime 객체에도 isoformat() 메서드가 있다.
 isoformat() 메서드의 결과값의 <code>T</code> 는 날짜와 시간을 구분한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">datetime</span>
 </span></span><span class="line"><span class="cl"><span class="n">some_day</span> <span class="o">=</span> <span class="n">datetime</span><span class="p">(</span><span class="mi">2019</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">some_day</span><span class="o">.</span><span class="n">isoformat</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;2019-01-02T03:04:05.0000006&#39;</span>
-</span></span></code></pre><h2>datetime 클래스.now() 메서드</h2>
+</span></span></code></pre><h2 id="datetime-클래스now-메서드">datetime 클래스.now() 메서드<a class="anchor" href="#datetime-클래스now-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime 클래스의 now() 메서드로 현재 날짜와 시간을 얻을 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">datetime</span>
 </span></span><span class="line"><span class="cl"><span class="n">now</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">now</span><span class="p">()</span>
@@ -266,7 +266,7 @@ isoformat() 메서드의 결과값의 <code>T</code> 는 날짜와 시간을 구
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">now</span><span class="o">.</span><span class="n">microsecond</span>
 </span></span><span class="line"><span class="cl"><span class="mi">580562</span>
-</span></span></code></pre><h2>datetime 클래스.combine() 메서드</h2>
+</span></span></code></pre><h2 id="datetime-클래스combine-메서드">datetime 클래스.combine() 메서드<a class="anchor" href="#datetime-클래스combine-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime 클래스의 combine(date 객체, time 객체) 메서드로 date 객체와 time 객체를 datetime 객체로 병합할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">from</span> <span class="nn">datetime</span> <span class="kn">import</span> <span class="n">datetime</span><span class="p">,</span> <span class="n">time</span><span class="p">,</span> <span class="n">date</span> <span class="c1"># 한꺼번에 모듈을 불러올 수 있다</span>
 </span></span><span class="line"><span class="cl"><span class="n">noon</span> <span class="o">=</span> <span class="n">time</span><span class="p">(</span><span class="mi">12</span><span class="p">)</span>
@@ -274,27 +274,27 @@ isoformat() 메서드의 결과값의 <code>T</code> 는 날짜와 시간을 구
 </span></span><span class="line"><span class="cl"><span class="n">noon_today</span> <span class="o">=</span> <span class="n">datetime</span><span class="o">.</span><span class="n">combine</span><span class="p">(</span><span class="n">this_day</span><span class="p">,</span> <span class="n">noon</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">noon_today</span>
 </span></span><span class="line"><span class="cl"><span class="n">datetime</span><span class="o">.</span><span class="n">datetime</span><span class="p">(</span><span class="o">...</span><span class="p">)</span>
-</span></span></code></pre><h2>time 모듈</h2>
+</span></span></code></pre><h2 id="time-모듈">time 모듈<a class="anchor" href="#time-모듈" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>datetime 모듈의 time 객체와 별도의 time 모듈이 존재한다.
 헷갈림을 주의해야 한다.</p>
 <p><strong>절대 시간을 나타내는 한 가지 방법은 어떤 시작점 이후 부터 초를 계속 세는 것이다.</strong>
 유닉스 시간은 1970년 1월 1일 자정(이 날짜는 유닉스가 탄생한 시점이다.) 이후 시간의 초를 사용한다.
 이 값을 에폭(epoch)이라 부르며, 에폭은 시스템 간의 날짜와 시간을 교환하는 아주 간단한 방식이다.
 에폭 값은 JavaScript와 같은 다른 시스템에서 날짜와 시간을 교환하기 위한 유용한 공통분모다.</p>
-<h2>time() 함수</h2>
+<h2 id="time-함수">time() 함수<a class="anchor" href="#time-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>time 모듈의 time() 함수는 현재 시간을 에폭 값으로 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
 </span></span><span class="line"><span class="cl"><span class="n">now</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">now</span>
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
 </span></span></code></pre><p>1970년 1월 1일부터 현재까지 10억초가 넘는다.</p>
-<h2>ctime() 함수</h2>
+<h2 id="ctime-함수">ctime() 함수<a class="anchor" href="#ctime-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>time 모듈의 ctime() 함수를 사용하여 에폭 값을 문자열로 변환할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
 </span></span><span class="line"><span class="cl"><span class="n">now</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">time</span><span class="o">.</span><span class="n">ctime</span><span class="p">(</span><span class="n">now</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;Fri Apr 5 19:55:32 2019&#39;</span>
-</span></span></code></pre><h2>struct_time 객체</h2>
+</span></span></code></pre><h2 id="structtime-객체">struct_time 객체<a class="anchor" href="#structtime-객체" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>time.struct_time</code> 객체는 <code>time</code> 모듈에서 시간을 표현하기 위한 표준적인 데이터 구조이다.
 <code>gmtime()</code>, <code>localtime()</code>, <code>strptime()</code>과 같은 여러 <code>time</code> 모듈 함수들이 이 <code>struct_time</code> 객체를 반환한다.</p>
 <ul>
@@ -377,7 +377,7 @@ isoformat() 메서드의 결과값의 <code>T</code> 는 날짜와 시간을 구
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">now</span><span class="o">.</span><span class="n">time_year</span> <span class="c1"># 속성 가져오는 것처럼 값 접근 가능</span>
 </span></span><span class="line"><span class="cl"><span class="mi">2019</span>
-</span></span></code></pre><h2>localtime() 메서드</h2>
+</span></span></code></pre><h2 id="localtime-메서드">localtime() 메서드<a class="anchor" href="#localtime-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>time 모듈의 localtime() 메서드는 시간을 시스템의 표준 시간대로 반환하며, time 모듈의 struct_time 객체로서 반환한다.</p>
 <blockquote>
 <p>참고로, 표준 시간대 대신 UTC를 사용하는 것을 추천한다.
@@ -392,7 +392,7 @@ isoformat() 메서드의 결과값의 <code>T</code> 는 날짜와 시간을 구
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
 </span></span><span class="line"><span class="cl"><span class="n">time</span><span class="o">.</span><span class="n">localtime</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">time</span><span class="o">.</span><span class="n">struct_time</span><span class="p">(</span><span class="n">tm_year</span><span class="o">...</span><span class="p">)</span>
-</span></span></code></pre><h2>gmtime() 메서드</h2>
+</span></span></code></pre><h2 id="gmtime-메서드">gmtime() 메서드<a class="anchor" href="#gmtime-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>time 모듈의 gmtime() 메서드는 시간을 UTC로 반환하며, time 모듈의 struct_time 객체로서 반환한다.</p>
 <p>gmtime() 메서드는 인자로 에폭 값을 받을 수 있으며, 인자가 주어진 경우에는 주어진 에폭 값을 struct_time 객체로서 반환하게 된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
@@ -403,7 +403,7 @@ isoformat() 메서드의 결과값의 <code>T</code> 는 날짜와 시간을 구
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
 </span></span><span class="line"><span class="cl"><span class="n">time</span><span class="o">.</span><span class="n">gmtime</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">time</span><span class="o">.</span><span class="n">struct_time</span><span class="p">(</span><span class="n">tm_year</span><span class="o">...</span><span class="p">)</span>
-</span></span></code></pre><h2>mktime() 메서드</h2>
+</span></span></code></pre><h2 id="mktime-메서드">mktime() 메서드<a class="anchor" href="#mktime-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>time 모듈의 mktime() 메서드는 struct_time 객체를 에폭 초로 변환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">time</span>
 </span></span><span class="line"><span class="cl"><span class="n">now</span> <span class="o">=</span> <span class="n">time</span><span class="o">.</span><span class="n">time</span><span class="p">()</span>
@@ -412,7 +412,7 @@ isoformat() 메서드의 결과값의 <code>T</code> 는 날짜와 시간을 구
 </span></span><span class="line"><span class="cl"><span class="o">...</span>
 </span></span></code></pre><p>이 값은 now() 의 에폭 값과 정확하게 일치하지 않는다.
 struct_time 객체는 시간을 초까지만 유지하기 때문이다.</p>
-<h2>strftime() 메서드, 함수</h2>
+<h2 id="strftime-메서드-함수">strftime() 메서드, 함수<a class="anchor" href="#strftime-메서드-함수" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>strftime() 는 날짜와 시간을 특정 포맷 문자열의 형태로 출력할 수 있다.
 strftime() 메서드는 datetime, date, time 객체에서 제공된다.
 strftime() 함수는 time 모듈에서 제공된다.
@@ -519,7 +519,7 @@ strftime() 메서드, 함수는 문자열의 출력 포맷을 지정할 수 있�
 </span></span><span class="line"><span class="cl"><span class="n">fmt</span> <span class="n">fmt</span> <span class="o">=</span> <span class="s2">&#34;It&#39;s %A, %B </span><span class="si">%d</span><span class="s2">, %Y, local time %I:%M:%S%p&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="n">some_time</span><span class="o">.</span><span class="n">strftime</span><span class="p">(</span><span class="n">fmt</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s2">&#34;It&#39;s Monday, January 01, 1900, local time 10:35:00AM&#34;</span>
-</span></span></code></pre><h2>strptime()</h2>
+</span></span></code></pre><h2 id="strptime">strptime()<a class="anchor" href="#strptime" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>time 모듈의 strptime() 함수를 사용하여 특정 포맷 형태의 문자열을 날짜/시간을 담은 time.struct_time 객체로 반환한다.
 특정 포맷 형태의 문자열은 strftime() 에서 사용하는 포맷 문자열이다.
 특정 포맷 형태는 사용자가 임의로 지정할 수 있다.
@@ -545,7 +545,7 @@ strftime() 메서드, 함수는 문자열의 출력 포맷을 지정할 수 있�
 </span></span><span class="line"><span class="cl"><span class="n">fmt</span> <span class="o">=</span> <span class="s2">&#34;%Y-%m-</span><span class="si">%d</span><span class="s2">&#34;</span>
 </span></span><span class="line"><span class="cl"><span class="n">time</span><span class="o">.</span><span class="n">strptime</span><span class="p">(</span><span class="s2">&#34;2019-13-19&#34;</span><span class="p">,</span> <span class="n">fmt</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">Traceback</span><span class="o">...</span>
-</span></span></code></pre><h2>형식 지시어 로케일</h2>
+</span></span></code></pre><h2 id="형식-지시어-로케일">형식 지시어 로케일<a class="anchor" href="#형식-지시어-로케일" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <table>
 <thead>
 <tr>
@@ -643,10 +643,10 @@ strftime() 메서드, 함수는 문자열의 출력 포맷을 지정할 수 있�
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="kn">import</span> <span class="nn">locale</span>
 </span></span><span class="line"><span class="cl"><span class="n">locale</span><span class="o">.</span><span class="n">locale_alias</span><span class="o">.</span><span class="n">keys</span><span class="p">()</span>
 </span></span></code></pre><p>에서 찾을 수 있다.</p>
-<h2>시간 모듈 변환</h2>
+<h2 id="시간-모듈-변환">시간 모듈 변환<a class="anchor" href="#시간-모듈-변환" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><img src="https://cdn.chebread.org/blog/introduce-python-calc.png" alt="시간 상호 변환 요약도">
 이는 시간 상호 변환 요약도이다.</p>
-<h2>대체 모듈</h2>
+<h2 id="대체-모듈">대체 모듈<a class="anchor" href="#대체-모듈" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <ul>
 <li>arrow</li>
 <li>dateutil</li>
@@ -686,6 +686,9 @@ strftime() 메서드, 함수는 문자열의 출력 포맷을 지정할 수 있�
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

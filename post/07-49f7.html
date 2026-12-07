@@ -105,14 +105,14 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>딕셔너리</h2>
+                    <article class="markdown-body"><h2 id="딕셔너리">딕셔너리<a class="anchor" href="#딕셔너리" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>딕셔너리는 리스트와 비슷하다.</p>
 <p>리스트와 다른 점은 항목의 순서를 따지지 않으며, 오프셋으로 항목을 선택할 수 없다.</p>
 <p><strong>대신 값에 상응하는 고유한 키를 지정한다.</strong></p>
 <p><strong>키는 모든 불변 타입(불리언, 정수, 부동소수점, 튜플, 문자열 등)이 될 수 있다.</strong></p>
 <p>딕셔너리는 변경 가능하므로 요소를 추가, 삭제, 수정할 수 있다.</p>
 <p>딕셔너리를 연관 배열(associative array), 해시(hash), 해시맵(hashmap), 딕트(dict)라고도 부른다.</p>
-<h2>딕셔너리 생성하기:</h2>
+<h2 id="딕셔너리-생성하기">딕셔너리 생성하기:<a class="anchor" href="#딕셔너리-생성하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>딕셔너리를 만드려면 중괄호 안에 콤마로 구분한 <code>키:값</code> 쌍을 지정한다.</p>
 <p><code>{}</code> 는 키:값 쌍이 없는 빈 딕셔너리다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">dict</span> <span class="o">=</span> <span class="p">{</span>
@@ -131,7 +131,7 @@
 </span></span></code></pre><p>리스트, 튜플, 딕셔너리의 마지막 항목에는 콤마를 입력하지 않아도 된다.</p>
 <p><strong>파이썬에서 들여쓰기는 중요하지만, 키와 값을 입력할 때 중괄호 내에 반드시 들여쓰기를 할 필요는 없다.</strong></p>
 <p>그러나 중괄호 내부에 들여쓰기를 하는 이유는, 가독성을 좋게 만들기 때문이다.</p>
-<h2>딕셔너리 생성하기: dict()</h2>
+<h2 id="딕셔너리-생성하기-dict">딕셔너리 생성하기: dict()<a class="anchor" href="#딕셔너리-생성하기-dict" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>키와 값을 dict() 함수 인수에 키워드 인자 형식으로 전달하여 딕셔너리를 생성할 수 있다.</strong></p>
 <p>키워드 인자 형식으로 딕셔너리를 생성할 때는 키워드 인자는 오로지 문자열만 가능하기에 딕셔너리의 키는 문자열만 가능하다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">acme_customer</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">first</span><span class="o">=</span><span class="s2">&#34;Wile&#34;</span><span class="p">,</span> <span class="n">middle</span><span class="o">=</span><span class="s2">&#34;E&#34;</span><span class="p">)</span>
@@ -143,7 +143,7 @@
 </span></span><span class="line"><span class="cl"><span class="n">greet</span><span class="p">(</span><span class="n">name</span><span class="o">=</span><span class="s2">&#34;Alice&#34;</span><span class="p">,</span> <span class="n">age</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span>  <span class="c1"># ← 여기가 키워드 인자</span>
 </span></span></code></pre><p><code>name=&quot;Alice&quot;</code>, <code>age=30</code></p>
 <p>이런 형식이 키워드 인자이다.</p>
-<h2>변환하기: dict()</h2>
+<h2 id="변환하기-dict">변환하기: dict()<a class="anchor" href="#변환하기-dict" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>dict() 함수를 사용해서 <strong>두 값으로 이루어진 시퀀스</strong>를 딕셔너리로 변환할 수 있다.</p>
 <p>각 시퀀스의 첫 번째 항목은 키로, 두 번째 항목은 값으로 사용된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">lol</span> <span class="o">=</span> <span class="p">[[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">],</span> <span class="p">[</span><span class="s1">&#39;c&#39;</span><span class="p">,</span> <span class="s1">&#39;d&#39;</span><span class="p">],</span> <span class="p">[</span><span class="s1">&#39;e&#39;</span><span class="p">,</span> <span class="s1">&#39;f&#39;</span><span class="p">]]</span>
@@ -167,7 +167,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">:</span> <span class="s1">&#39;d&#39;</span><span class="p">,</span> <span class="s1">&#39;e&#39;</span><span class="p">:</span> <span class="s1">&#39;f&#39;</span><span class="p">}</span>
 </span></span></code></pre><p>두 문자열로 구성된 튜플을 딕셔너리로 변환할 수 있다.</p>
 <p>zip() 함수를 사용해서 두 항목의 시퀀스를 쉽게 생성할 수 있다.</p>
-<h2>항목 추가/변경: <code>[key]</code></h2>
+<h2 id="항목-추가변경-key">항목 추가/변경: <code>[key]</code><a class="anchor" href="#항목-추가변경-key" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>dict[key] = value</code> 의 형태로 항목을 추가 또는 변경할 수 있다.</p>
 <p>딕셔너리에 이미 존재하는 키라면 그 값은 새로운 값으로 대체된다.</p>
 <p>키가 존재하지 않는다면 새 값과 키가 딕셔너리에 추가도니다.</p>
@@ -191,7 +191,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span> <span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="mi">2</span> <span class="p">}</span>
-</span></span></code></pre><h2>항목 얻기: <code>[key]</code></h2>
+</span></span></code></pre><h2 id="항목-얻기-key">항목 얻기: <code>[key]</code><a class="anchor" href="#항목-얻기-key" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>dict[key]</code> 로 키에 상응하는 값을 얻을 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">dict</span> <span class="o">=</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">	<span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span>
@@ -213,7 +213,7 @@
 </span></span></code></pre><p>이 문제를 피하는 좋은 방법은, <code>in</code> 으로 해당 키가 존재하는지 확인하는 것이다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="s1">&#39;l&#39;</span> <span class="ow">in</span> <span class="nb">dict</span>
 </span></span><span class="line"><span class="cl"><span class="kc">False</span>
-</span></span></code></pre><h2>항목 얻기: <code>get()</code></h2>
+</span></span></code></pre><h2 id="항목-얻기-get">항목 얻기: <code>get()</code><a class="anchor" href="#항목-얻기-get" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>dict.get(키)</code> 함수를 사용하여 값을 얻을 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">dict</span> <span class="o">=</span> <span class="p">{</span>
 </span></span><span class="line"><span class="cl">	<span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span>
@@ -228,7 +228,7 @@
 <p>단, 대화식 인터프리터에서는 <code>None</code> 이 아니라 아무것도 출력하지 않는다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">dict</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">&#39;l&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">None</span>
-</span></span></code></pre><h2>모든 키 얻기: keys()</h2>
+</span></span></code></pre><h2 id="모든-키-얻기-keys">모든 키 얻기: keys()<a class="anchor" href="#모든-키-얻기-keys" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>딕셔너리의 모든 키를 가져오기 위해 <code>dict.keys()</code> 를 사용한다.</p>
 <p><strong>keys() 는 이터러블 객체인 <code>dict_keys()</code> 를 반환한다.</strong></p>
 <p><code>dict_keys()</code> 이터러블 객체를 <code>list()</code> 변환 함수를 사용하여 리스트로 만들 수 있다.</p>
@@ -239,13 +239,13 @@
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;name&#39;</span><span class="p">,</span> <span class="s1">&#39;phone&#39;</span><span class="p">,</span> <span class="s1">&#39;birth&#39;</span><span class="p">]</span>
 </span></span></code></pre><p>파이썬 3에서는 이터러블 값을 일반적인 리스트로 변환하기 위해 <code>list()</code> 함수를 사용한다.</p>
 <p><code>list()</code> 함수는 이터러블 객체를 리스트 타입으로 변환해주는 변환 함수이기 때문이다.</p>
-<h2>모든 값 얻기: values()</h2>
+<h2 id="모든-값-얻기-values">모든 값 얻기: values()<a class="anchor" href="#모든-값-얻기-values" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>딕셔너리의 모든 값을 가져오기 위해 <code>dict.values()</code> 를 사용한다.</p>
 <p>values() 는 이터러블 객체인 <code>dict_values()</code> 를 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">a</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;name&#39;</span><span class="p">:</span> <span class="s1">&#39;pey&#39;</span><span class="p">,</span> <span class="s1">&#39;phone&#39;</span><span class="p">:</span> <span class="s1">&#39;010-9999-1234&#39;</span><span class="p">,</span> <span class="s1">&#39;birth&#39;</span><span class="p">:</span> <span class="s1">&#39;1118&#39;</span><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">a</span><span class="o">.</span><span class="n">values</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">dict_values</span><span class="p">([</span><span class="s1">&#39;pey&#39;</span><span class="p">,</span> <span class="s1">&#39;010-9999-1234&#39;</span><span class="p">,</span> <span class="s1">&#39;1118&#39;</span><span class="p">])</span>
-</span></span></code></pre><h2>모든 키-값 얻기: items()</h2>
+</span></span></code></pre><h2 id="모든-키-값-얻기-items">모든 키-값 얻기: items()<a class="anchor" href="#모든-키-값-얻기-items" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>딕셔너리의 모든 키/값을 얻기 위해 <code>dic.items()</code> 을 사용한다.</p>
 <p>items() 는 이터러블 객체인 <code>dict_items()</code> 를 반환한다.</p>
 <p>각 키와 값은 튜플로 반환된다.</p>
@@ -253,12 +253,12 @@
 </span></span><span class="line"><span class="cl"><span class="n">dict_items</span><span class="p">([(</span><span class="s1">&#39;name&#39;</span><span class="p">,</span> <span class="s1">&#39;pey&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;phone&#39;</span><span class="p">,</span> <span class="s1">&#39;010-9999-1234&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;birth&#39;</span><span class="p">,</span> <span class="s1">&#39;1118&#39;</span><span class="p">)])</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="nb">list</span><span class="p">(</span><span class="n">a</span><span class="o">.</span><span class="n">items</span><span class="p">())</span>
 </span></span><span class="line"><span class="cl"><span class="p">[(</span><span class="s1">&#39;name&#39;</span><span class="p">,</span> <span class="s1">&#39;pey&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;phone&#39;</span><span class="p">,</span> <span class="s1">&#39;010-9999-1234&#39;</span><span class="p">),</span> <span class="p">(</span><span class="s1">&#39;birth&#39;</span><span class="p">,</span> <span class="s1">&#39;1118&#39;</span><span class="p">)]</span>
-</span></span></code></pre><h2>길이 얻기: len()</h2>
+</span></span></code></pre><h2 id="길이-얻기-len">길이 얻기: len()<a class="anchor" href="#길이-얻기-len" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>len()</code> 함수로 딕셔너리에 있는 키-값 쌍의 개수를 구할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">len</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="mi">3</span>
 </span></span></code></pre><p>빈 딕셔너리는 <code>0</code> 을 반환한다.</p>
-<h2>결합하기: <code>{**a, **b}</code></h2>
+<h2 id="결합하기-a-b">결합하기: <code>{**a, **b}</code><a class="anchor" href="#결합하기-a-b" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong><code>**</code> 를 사용하여 딕셔너리를 두 개 이상 결합할 수 있다.</strong></p>
 <p>여기서 <code>**</code> 는 제곱 연산자가 아니라 다른 용도로 사용된다.</p>
 <p><code>**</code> 연산자는 딕셔너리 <code>a</code>와 <code>b</code>를 푼 다음, 그 내용들을 새로운 딕셔너리에 넣는다.</p>
@@ -280,7 +280,7 @@
 </span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="s1">&#39;x&#39;</span><span class="p">:</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">99</span><span class="p">]}</span> <span class="c1"># a도 바뀜</span>
 </span></span></code></pre><p>딕셔너리 키/값 전체 사본을 깊은 복사하고 싶다면 <code>deepcopy()</code> 를 수행한다.</p>
-<h2>결합하기: update()</h2>
+<h2 id="결합하기-update">결합하기: update()<a class="anchor" href="#결합하기-update" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>update()</code> 함수는 한 딕셔너리의 키와 값들을 복사해서 다른 딕셔너리에 붙여준다.</p>
 <p><code>dict_a.update(dict_b)</code> 처럼 사용하며, <code>dict_b</code> 딕셔너리를 <code>dict_a</code> 에 삽입한다.</p>
 <p>만약 삽입한 값 중에 기존 키:값이 있다면 마지막 <code>키:값</code>(두 번째 딕셔너리 값, 삽입한 딕셔너리 값)으로 변경된다.</p>
@@ -294,13 +294,13 @@
 </span></span><span class="line"><span class="cl"> 
 </span></span><span class="line"><span class="cl"><span class="nb">print</span><span class="p">(</span><span class="n">sample_dict</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="s1">&#39;수학&#39;</span><span class="p">:</span><span class="mi">95</span><span class="p">,</span> <span class="s1">&#39;국어&#39;</span><span class="p">:</span> <span class="mi">90</span><span class="p">,</span> <span class="s1">&#39;영어&#39;</span><span class="p">:</span><span class="mi">70</span><span class="p">}</span>
-</span></span></code></pre><h2>키와 del로 항목 삭제하기</h2>
+</span></span></code></pre><h2 id="키와-del로-항목-삭제하기">키와 del로 항목 삭제하기<a class="anchor" href="#키와-del로-항목-삭제하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>del dict[key]</code> 로 특정 <code>키:값</code> 항목을 삭제할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">a</span> <span class="o">=</span> <span class="p">{</span><span class="mi">1</span><span class="p">:</span> <span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="mi">2</span><span class="p">:</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;name&#39;</span><span class="p">:</span> <span class="s1">&#39;pey&#39;</span><span class="p">,</span> <span class="mi">3</span><span class="p">:</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]}</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="k">del</span> <span class="n">a</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">a</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="mi">2</span><span class="p">:</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;name&#39;</span><span class="p">:</span> <span class="s1">&#39;pey&#39;</span><span class="p">,</span> <span class="mi">3</span><span class="p">:</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]}</span>
-</span></span></code></pre><h2>키로 항목 가져온 뒤 삭제하기: pop()</h2>
+</span></span></code></pre><h2 id="키로-항목-가져온-뒤-삭제하기-pop">키로 항목 가져온 뒤 삭제하기: pop()<a class="anchor" href="#키로-항목-가져온-뒤-삭제하기-pop" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>pop()</code> 은 <code>get()</code> 과 <code>del</code> 을 함께 사용하는 것과 같다.</p>
 <p>딕셔너리에 있는 키와 <code>pop()</code> 의 인수가 일치한다면</p>
 <p>해당 값을 반환한 뒤, 딕셔너리에서 해당 <code>키-값</code> 을 삭제한다.</p>
@@ -315,7 +315,7 @@
 <p>딕셔너리에 키가 존재하지 않으면 두 번째 인수가 출력된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">sample_dict</span><span class="o">.</span><span class="n">pop</span><span class="p">(</span><span class="s1">&#39;e&#39;</span><span class="p">,</span> <span class="s2">&#34;딕셔너리에서 해당 key가 없습니다&#34;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">딕셔너리에서</span> <span class="n">해당</span> <span class="n">key가</span> <span class="n">없습니다</span>
-</span></span></code></pre><h2>모든 항목 삭제하기: clear()</h2>
+</span></span></code></pre><h2 id="모든-항목-삭제하기-clear">모든 항목 삭제하기: clear()<a class="anchor" href="#모든-항목-삭제하기-clear" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>딕셔너리에 있는 키와 값을 모두 삭제하기 위해서는 <code>dict.clear()</code>를 사용하면 된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">{</span> <span class="o">...</span> <span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span><span class="o">.</span><span class="n">clear</span><span class="p">()</span>
@@ -326,7 +326,7 @@
 </span></span><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">{}</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span>
 </span></span><span class="line"><span class="cl"><span class="p">{}</span>
-</span></span></code></pre><h2>키 맴버십 테스트: <code>in</code></h2>
+</span></span></code></pre><h2 id="키-맴버십-테스트-in">키 맴버십 테스트: <code>in</code><a class="anchor" href="#키-맴버십-테스트-in" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>딕셔너리에 키가 존재하는지 알고 싶다면 <code>in</code> 을 사용한다.</p>
 <p><strong>&quot;값이 존재하는가&quot;가 아님을 주의한다.</strong>
 <strong>&quot;키가 존재하는 가&quot;를 묻는 것이다.</strong>**</p>
@@ -334,7 +334,7 @@
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a</span> <span class="o">=</span> <span class="p">{</span> <span class="o">...</span> <span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;a&#39;</span> <span class="ow">in</span> <span class="n">a</span>
 </span></span><span class="line"><span class="cl"><span class="kc">True</span>
-</span></span></code></pre><h2>할당하기: <code>=</code></h2>
+</span></span></code></pre><h2 id="할당하기">할당하기: <code>=</code><a class="anchor" href="#할당하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>리스트와 마찬가지로, 한 딕셔너리를 변수 두 곳에 할당했을 때, 한 딕셔너리를 변경하면 다른 딕셔너리도 같이 변경된다.</p>
 <p>이를 얕은 복사라고 부른다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">signals</span> <span class="o">=</span> <span class="p">{</span> <span class="s1">&#39;green&#39;</span><span class="p">:</span> <span class="s1">&#39;go&#39;</span><span class="p">,</span> <span class="s1">&#39;yellow&#39;</span><span class="p">:</span> <span class="s1">&#39;go faster&#39;</span><span class="p">,</span> <span class="s1">&#39;red&#39;</span><span class="p">:</span> <span class="s1">&#39;smile for the camera&#39;</span><span class="p">}</span>
@@ -342,7 +342,7 @@
 </span></span><span class="line"><span class="cl"><span class="n">signals</span><span class="p">[</span><span class="s1">&#39;blue&#39;</span><span class="p">]</span> <span class="o">=</span> <span class="s1">&#39;confuse everyone&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">save_singals</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span> <span class="s1">&#39;green&#39;</span><span class="p">:</span> <span class="s1">&#39;go&#39;</span><span class="p">,</span> <span class="s1">&#39;yellow&#39;</span><span class="p">:</span> <span class="s1">&#39;go faster&#39;</span><span class="p">,</span> <span class="s1">&#39;red&#39;</span><span class="p">:</span> <span class="s1">&#39;smile for the camera&#39;</span><span class="p">,</span> <span class="s1">&#39;blue&#39;</span><span class="p">:</span> <span class="s1">&#39;confuse everyone&#39;</span> <span class="p">}</span>
-</span></span></code></pre><h2>복사: copy(), deepcopy()</h2>
+</span></span></code></pre><h2 id="복사-copy-deepcopy">복사: copy(), deepcopy()<a class="anchor" href="#복사-copy-deepcopy" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>copy() 를 사용하면 리스트와 마찬가지로 표면적으로는 깊은 복사인 것 처럼 동작하지만, 종속된 객체에 대해서는 얕은 복사가 수행된다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">signals</span> <span class="o">=</span> <span class="p">{</span> <span class="s1">&#39;green&#39;</span><span class="p">:</span> <span class="s1">&#39;go&#39;</span><span class="p">,</span> <span class="s1">&#39;yellow&#39;</span><span class="p">:</span> <span class="s1">&#39;go faster&#39;</span><span class="p">,</span> <span class="s1">&#39;red&#39;</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;stop&#39;</span><span class="p">,</span> <span class="s1">&#39;smile&#39;</span><span class="p">]}</span>
 </span></span><span class="line"><span class="cl"><span class="n">signals_copy</span> <span class="o">=</span> <span class="n">signals</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
@@ -370,7 +370,7 @@
 </span></span><span class="line"><span class="cl"><span class="p">{</span> <span class="s1">&#39;green&#39;</span><span class="p">:</span> <span class="s1">&#39;go&#39;</span><span class="p">,</span> <span class="s1">&#39;yellow&#39;</span><span class="p">:</span> <span class="s1">&#39;go faster&#39;</span><span class="p">,</span> <span class="s1">&#39;red&#39;</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;stop&#39;</span><span class="p">,</span> <span class="s1">&#39;sweat&#39;</span><span class="p">]}</span>
 </span></span><span class="line"><span class="cl"><span class="n">signals_copy</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span> <span class="s1">&#39;green&#39;</span><span class="p">:</span> <span class="s1">&#39;go&#39;</span><span class="p">,</span> <span class="s1">&#39;yellow&#39;</span><span class="p">:</span> <span class="s1">&#39;go faster&#39;</span><span class="p">,</span> <span class="s1">&#39;red&#39;</span><span class="p">:</span> <span class="p">[</span><span class="s1">&#39;stop&#39;</span><span class="p">,</span> <span class="s1">&#39;smile&#39;</span><span class="p">]}</span> <span class="c1"># 깊은 복사 발생</span>
-</span></span></code></pre><h2>딕셔너리 비교</h2>
+</span></span></code></pre><h2 id="딕셔너리-비교">딕셔너리 비교<a class="anchor" href="#딕셔너리-비교" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>비교 연산자(<code>==, !=</code>)를 사용하여 딕셔너리를 비교할 수 있다.</p>
 <p>단, 비교 연산자 <code>==, !=</code> 그 외의 비교 연산자는 사용할 수 없다.</p>
 <p>파이썬은 키/값의 순서에 상관없이 딕셔너리의 키/값을 하나씩 비교한다.</p>
@@ -385,7 +385,7 @@
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">a</span> <span class="o">!=</span> <span class="n">b</span>
 </span></span><span class="line"><span class="cl"><span class="kc">False</span>
-</span></span></code></pre><h2>순회하기: for in</h2>
+</span></span></code></pre><h2 id="순회하기-for-in">순회하기: for in<a class="anchor" href="#순회하기-for-in" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>딕셔너리를 순회하면 키가 반환된다.</strong></p>
 <p>즉, keys() 메서드 순회한 것과 같은 결과를 낸다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">accusation</span> <span class="o">=</span> <span class="p">{</span> <span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="mi">2</span> <span class="p">}</span>
@@ -413,7 +413,7 @@
 </span></span><span class="line"><span class="cl">	<span class="nb">print</span><span class="p">(</span><span class="n">card</span><span class="p">,</span> <span class="n">contents</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span><span class="p">,</span> <span class="mi">1</span>
 </span></span><span class="line"><span class="cl"><span class="n">b</span><span class="p">,</span> <span class="mi">2</span>
-</span></span></code></pre><h2>딕셔너리 컴프리헨션</h2>
+</span></span></code></pre><h2 id="딕셔너리-컴프리헨션">딕셔너리 컴프리헨션<a class="anchor" href="#딕셔너리-컴프리헨션" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>리스트 컴프리헨션과 같이 딕셔너리 컴프리헨션이 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="p">{</span><span class="n">키</span> <span class="n">표현식</span> <span class="p">:</span> <span class="n">값</span> <span class="n">표현식</span> <span class="k">for</span> <span class="n">표현식</span> <span class="ow">in</span> <span class="n">이터러블</span><span class="p">}</span>
 </span></span></code></pre><pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">word</span> <span class="o">=</span> <span class="s1">&#39;letters&#39;</span>
@@ -430,12 +430,12 @@
 </span></span><span class="line"><span class="cl"><span class="n">v_counts</span> <span class="o">=</span> <span class="p">{</span><span class="n">letter</span><span class="p">:</span> <span class="n">word</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="n">letter</span><span class="p">)</span> <span class="k">for</span> <span class="n">letter</span> <span class="ow">in</span> <span class="nb">set</span><span class="p">(</span><span class="n">word</span><span class="p">)</span> <span class="k">if</span> <span class="n">letter</span> <span class="ow">in</span> <span class="n">v</span><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="n">v_counts</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span> <span class="o">...</span> <span class="p">}</span>
-</span></span></code></pre><h2>셋(집합)</h2>
+</span></span></code></pre><h2 id="셋집합">셋(집합)<a class="anchor" href="#셋집합" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>셋은 값은 버리고 키만 남은 딕셔너리와 같다.</p>
 <p>셋의 각 요소는 유일해야 한다.</p>
 <p><strong>셋에서 중복된 값은 자동으로 제거한다.</strong>
 <strong>셋은 수학적 집합과 같은 개념이다.</strong></p>
-<h2>셋 생성하기</h2>
+<h2 id="셋-생성하기">셋 생성하기<a class="anchor" href="#셋-생성하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>셋을 생성할 때는 <code>{}</code> 안에 콤마로 구분된 값을 넣는다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">even_numbers</span> <span class="o">=</span> <span class="p">{</span><span class="mi">0</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="n">even_numbers</span>
@@ -448,7 +448,7 @@
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">empty_set</span> <span class="o">=</span> <span class="nb">set</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="n">empty_set</span>
 </span></span><span class="line"><span class="cl"><span class="nb">set</span><span class="p">()</span>
-</span></span></code></pre><h2>변환하기: set()</h2>
+</span></span></code></pre><h2 id="변환하기-set">변환하기: set()<a class="anchor" href="#변환하기-set" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>set() 함수를 사용하여 리스트, 문자열, 튜플, 딕셔너리 등 이터러블 객체의 중복된 값을 삭제하여 셋을 생성할 수 있다.</p>
 <p>문자열을 set() 함수로 셋으로 만들어보자.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">set</span><span class="p">(</span><span class="s1">&#39;letters&#39;</span><span class="p">)</span>
@@ -464,22 +464,22 @@
 </span></span></code></pre><p>딕셔너리에 set()을 사용하면 키만 셋으로 만들어진다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">set</span><span class="p">({</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="mi">2</span><span class="p">})</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">}</span>
-</span></span></code></pre><h2>길이 얻기: len()</h2>
+</span></span></code></pre><h2 id="길이-얻기-len-1">길이 얻기: len()<a class="anchor" href="#길이-얻기-len-1" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>len() 함수는 셋의 원소의 개수를 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">len</span><span class="p">(</span><span class="nb">set</span><span class="p">({</span><span class="s1">&#39;a&#39;</span><span class="p">:</span> <span class="mi">1</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">:</span> <span class="mi">2</span><span class="p">}))</span>
 </span></span><span class="line"><span class="cl"><span class="mi">2</span>
 </span></span></code></pre><p>빈 셋은 0개를 반환한다.</p>
-<h2>항목 추가하기: add()</h2>
+<h2 id="항목-추가하기-add">항목 추가하기: add()<a class="anchor" href="#항목-추가하기-add" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>add()를 활용하여 셋에 항목을 추가한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">s</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
 </span></span><span class="line"><span class="cl"><span class="n">s</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">}</span>
-</span></span></code></pre><h2>항목 삭제하기: remove()</h2>
+</span></span></code></pre><h2 id="항목-삭제하기-remove">항목 삭제하기: remove()<a class="anchor" href="#항목-삭제하기-remove" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>remove(값)</code> 함수는 값으로 셋의 항목 삭제한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">s</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
 </span></span><span class="line"><span class="cl"><span class="n">s</span><span class="o">.</span><span class="n">remove</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">}</span>
-</span></span></code></pre><h2>순회하기: for in</h2>
+</span></span></code></pre><h2 id="순회하기-for-in-1">순회하기: for in<a class="anchor" href="#순회하기-for-in-1" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>딕셔너리처럼 셋에 있는 모든 항목을 순회할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">s</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
 </span></span><span class="line"><span class="cl"><span class="k">for</span> <span class="n">a</span> <span class="ow">in</span> <span class="n">s</span><span class="p">:</span>
@@ -487,28 +487,28 @@
 </span></span><span class="line"><span class="cl"><span class="mi">1</span>
 </span></span><span class="line"><span class="cl"><span class="mi">2</span>
 </span></span><span class="line"><span class="cl"><span class="mi">3</span>
-</span></span></code></pre><h2>맴버십 테스트: in</h2>
+</span></span></code></pre><h2 id="맴버십-테스트-in">맴버십 테스트: in<a class="anchor" href="#맴버십-테스트-in" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>x in set</code> 으로 <code>set</code> 셋에 <code>x</code> 요소가 있는지에 대한 결과를 불리언 값으로 반환한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">s</span> <span class="o">=</span> <span class="nb">set</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
 </span></span><span class="line"><span class="cl"><span class="mi">1</span> <span class="ow">in</span> <span class="n">s</span>
 </span></span><span class="line"><span class="cl"><span class="kc">True</span>
-</span></span></code></pre><h2>교집합(intersection)</h2>
+</span></span></code></pre><h2 id="교집합intersection">교집합(intersection)<a class="anchor" href="#교집합intersection" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>&amp; 연산자와 intersection() 메서드를 사용해서 교집합을 구할 수 있다.</p>
-<h2>합집합(union)</h2>
+<h2 id="합집합union">합집합(union)<a class="anchor" href="#합집합union" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>| 연산자와 union() 메서드를 사용해서 합집합을 구할 수 있다.</p>
-<h2>차집합(difference)</h2>
+<h2 id="차집합difference">차집합(difference)<a class="anchor" href="#차집합difference" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>-</code> 연산자와 difference() 메서드를 사용해서 차집합을 구할 수 있다.</p>
-<h2>대칭 차집합(exclusive)</h2>
+<h2 id="대칭-차집합exclusive">대칭 차집합(exclusive)<a class="anchor" href="#대칭-차집합exclusive" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>^</code> 연산자나 symmertric_difference() 메서드를 사용해서 대칭 차집합을 구할 수 있다.</p>
-<h2>부분집합(subset)</h2>
+<h2 id="부분집합subset">부분집합(subset)<a class="anchor" href="#부분집합subset" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>&lt;= 연산자나 Issubset() 메서드를 사용해서 부분집합을 구할 수 있다.</p>
-<h2>상위집합(superset)</h2>
+<h2 id="상위집합superset">상위집합(superset)<a class="anchor" href="#상위집합superset" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>&gt;=</code> 연산자나 issuperset() 메서드를 사용해서 상위집합을 구할 수 있다.</p>
-<h2>진부분집합(proper subset)</h2>
+<h2 id="진부분집합proper-subset">진부분집합(proper subset)<a class="anchor" href="#진부분집합proper-subset" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>&lt;</code> 연산자를 사용해서 진부분집합을 구할 수 있다.</p>
-<h2>진상위집합(proper superset)</h2>
+<h2 id="진상위집합proper-superset">진상위집합(proper superset)<a class="anchor" href="#진상위집합proper-superset" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>&gt;</code> 연산자를 사용해서 진상위집합을 구할 수 있다.</p>
-<h2>셋 컴프리헨션</h2>
+<h2 id="셋-컴프리헨션">셋 컴프리헨션<a class="anchor" href="#셋-컴프리헨션" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>셋 컴프리헨션은 리스트, 딕셔너리 컴프리헨션과 같은 모양이다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="p">{</span><span class="n">표현식</span> <span class="k">for</span> <span class="n">표현식</span> <span class="ow">in</span> <span class="n">이터러블</span><span class="p">}</span>
 </span></span></code></pre><p>또한 셋 컴프리헨션에 for 문과 if 문을 사용할 수 있다.</p>
@@ -516,7 +516,7 @@
 </span></span></code></pre><pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">a_set</span> <span class="o">=</span> <span class="p">{</span><span class="n">number</span> <span class="k">for</span> <span class="n">number</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span> <span class="k">if</span> <span class="n">number</span> <span class="o">&amp;</span> <span class="mi">3</span> <span class="o">==</span> <span class="mi">1</span><span class="p">}</span>
 </span></span><span class="line"><span class="cl"><span class="n">a_set</span>
 </span></span><span class="line"><span class="cl"><span class="p">{</span><span class="mi">1</span><span class="p">,</span> <span class="mi">4</span><span class="p">}</span>
-</span></span></code></pre><h2>불변 셋 생성하기: frozenset()</h2>
+</span></span></code></pre><h2 id="불변-셋-생성하기-frozenset">불변 셋 생성하기: frozenset()<a class="anchor" href="#불변-셋-생성하기-frozenset" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>셋은 가변 객체이다.</p>
 <p>불변 객체인 셋을 생성하려면 frozenset() 함수와 인수로 순회 가능한 객체(이터러블)을 사용한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">frozenset</span><span class="p">([</span><span class="mi">3</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">1</span><span class="p">])</span>
@@ -525,7 +525,7 @@
 </span></span><span class="line"><span class="cl"><span class="n">fs</span> <span class="o">=</span> <span class="nb">frozenset</span><span class="p">((</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">))</span>
 </span></span><span class="line"><span class="cl"><span class="n">fs</span><span class="o">.</span><span class="n">add</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">Traceback</span><span class="o">...</span>
-</span></span></code></pre><h2>지금까지 배운 자료구조</h2>
+</span></span></code></pre><h2 id="지금까지-배운-자료구조">지금까지 배운 자료구조<a class="anchor" href="#지금까지-배운-자료구조" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>지금까지 다음과 같은 자료구조를 배웠다.</p>
 <ul>
 <li>대괄호를 사용한 리스트</li>
@@ -536,7 +536,7 @@
 <p>리스트와 튜플의 경우 대괄호에 들어가는 값이 정수 오프셋이고,
 딕셔너리는 키다.</p>
 <p><strong>셋은 오프셋과 키가 없다.</strong></p>
-<h2>자료구조 결합하기</h2>
+<h2 id="자료구조-결합하기">자료구조 결합하기<a class="anchor" href="#자료구조-결합하기" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>다양한 자료구조를 결합해서 자료구조를 확장할 수 있다.</p>
 <p>자료구조의 제한 사항은 데이터 타입 자체에 있다.</p>
 <p>예를 들어 딕셔너리의 키는 불변흐기 때문에 리스트, 딕셔너리, 셋은 딕셔너리의 키가 될 수 없다.</p>
@@ -576,6 +576,9 @@
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>

@@ -105,13 +105,13 @@
                     <p class="post-category"><a href="/posts/%ec%a0%84%ec%b2%b4">[전체]</a><a href="/posts/introducing-python">[Introducing Python]</a></p>
                 </header>
                 <div class="post-body">
-                    <article class="markdown-body"><h2>문자열</h2>
+                    <article class="markdown-body"><h2 id="문자열">문자열<a class="anchor" href="#문자열" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>문자열은 일련의 문자(character)다.</p>
 <p>파이썬에서는 문자 하나도(<code>&quot;a&quot;</code>) 문자열이다.</p>
 <p>문자열은 불변이다.</p>
 <p>문자열 자체는 변경할 수 없지만, 문자열을 다른 곳으로 복사해서 변경할 수 있다.</p>
 <p>즉, &quot;문자열 객체&quot; 자체는 변경이 불가능하다.</p>
-<h2>문자열 생성</h2>
+<h2 id="문자열-생성">문자열 생성<a class="anchor" href="#문자열-생성" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>작은따옴표(<code>''</code>) 및 큰따옴표(<code>&quot;&quot;</code>)를 사용하여 문자열을 만든다.</p>
 <p>따옴표는 인용 부호라고도 부른다.</p>
 <p>파이썬은 작은따음표와 큰따옴표를 똑같이 처리한다.</p>
@@ -125,19 +125,19 @@
 <li>u로 시작하는 문자열은 일반 문자열과 같은 유니코드 문자열이다.
 특수 유형의 문자열이 명시되지 않은, 따옴표로 시작하는 문자열은 유니코드 문자열로 취급된다.</li>
 </ul>
-<h2>여러 줄의 문자열(multiline string)</h2>
+<h2 id="여러-줄의-문자열multiline-string">여러 줄의 문자열(multiline string)<a class="anchor" href="#여러-줄의-문자열multiline-string" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>세 개의 작은따옴표(<code>'''</code>) 혹은 세 개의 큰따옴표(<code>&quot;&quot;&quot;</code>)로 멀티라인 문자열을 만든다.</p>
 <p>멀티라인 문자열에서는 문자열 끝에 들어 있는 라인 끝 문자(개행 문자)가 보존된다.</p>
 <p>또한 양쪽 끝에 공백이 있는 경우도 보존된다.</p>
 <p>그러나, 이는 두 개의 따옴표로 문자열 만들어도 보존된다.</p>
-<h2>문자열 출력</h2>
+<h2 id="문자열-출력">문자열 출력<a class="anchor" href="#문자열-출력" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>print()</code>로 문자열을 출력하면 사람을 위한 출력 결과로 출력된다.</p>
 <p><code>print()</code>로 출력하면, 문자열에서 따옴표를 제거한 뒤 내용을 출력하거나 이스케이프 문자를 적용한 문자열을 출력한다.</p>
 <p>대화식 인터프리터로 문자열을 출력하면 문자열에서 따옴표는 제거되지 않고 출력되며, 이스케이프 문자도 적용되지 않는다.</p>
-<h2>문자열 타입으로 변환: str()</h2>
+<h2 id="문자열-타입으로-변환-str">문자열 타입으로 변환: str()<a class="anchor" href="#문자열-타입으로-변환-str" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>str()</code> 함수를 사용하여 데이터 타입을 문자열로 변환할 수 있다.</p>
 <p>문자열이 아닌 객체를 <code>print()</code> 로 호출하거나, 문자열 포매팅을 사용할 때 파이썬은 내부적으로 <code>str()</code> 함수를 사용한다.</p>
-<h2>이스케이프 문자 (이스케이프 시퀀스, 확장열)</h2>
+<h2 id="이스케이프-문자-이스케이프-시퀀스-확장열">이스케이프 문자 (이스케이프 시퀀스, 확장열)<a class="anchor" href="#이스케이프-문자-이스케이프-시퀀스-확장열" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬은 문자열 안의 일부 문자의 의미를 다르게 해석하여 특정 효과를 줄 수 있으며, 이는 문자 앞에 백슬래시() 기호를 붙임으로써 특별한 의미를 줄 수 있고, 이를 이스케이프 시퀀스(이스케이프 문자, 확장열)라고 부른다.</p>
 <p><code>\n</code> 이스케이프 시퀀스는 한 줄의 문자열을 여러 줄의 문자열로 만들 수 있다.</p>
 <p><code>\t </code>이스케이프 시퀀스는 텍스트 공백에 사용되며 tab을 적용할 때 사용된다.</p>
@@ -154,7 +154,7 @@
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="nb">print</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="n">a</span>
 </span></span><span class="line"><span class="cl"><span class="n">b</span>
-</span></span></code></pre><h2>문자열 결합</h2>
+</span></span></code></pre><h2 id="문자열-결합">문자열 결합<a class="anchor" href="#문자열-결합" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>+</code> 연산자를 사용하여 리터럴 문자열 또는 문자열 변수를 결합할 수 있다.</p>
 <p>그러나, 리터럴 문자열(문자열 변수가 아니라)은 <code>+</code> 연산자를 쓰지 않고도 <code>&quot;a&quot; &quot;b&quot;</code> 이렇게 한 라인에 있다면 &quot;ab&quot; 처럼 하나로 결합이 가능하다.</p>
 <p>파이썬에서는 문자열을 결합할 때 공백을 자동으로 붙이지 않는다.</p>
@@ -168,11 +168,11 @@
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;aeiou&#39;</span>
 </span></span></code></pre><p>이것이 가능한 이유는, 파이썬에서 괄호(<code>()</code>)를 사용하여 코드를 여러 줄에 걸쳐 작성이 가능하기 때문이다.</p>
 <p>여러 줄에 걸쳐 코드를 작성해도 파이썬은 괄호가 닫힐 때까지 코드를 하나의 단위로 인식한다.</p>
-<h2>문자열 복제</h2>
+<h2 id="문자열-복제">문자열 복제<a class="anchor" href="#문자열-복제" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>*</code> 연산자를 이용하여 문자열을 복제할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="s1">&#39;a&#39;</span> <span class="o">*</span> <span class="mi">3</span> <span class="o">=</span> <span class="s1">&#39;aaa&#39;</span>
 </span></span></code></pre><p><code>'Na' * 3 + &quot;\n&quot;</code> 이렇게 작성하면, * 연산자는 + 연산자보다 우선순위가 높으므로 줄바꿈이 시작되기 전에 문자열이 결합된다.</p>
-<h2>문자 추출</h2>
+<h2 id="문자-추출">문자 추출<a class="anchor" href="#문자-추출" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>문자열에서 하나의 문자를 얻기 위해서는 문자열 리터럴 or 문자열 변수 뒤에 대괄호(<code>[]</code>)와 오프셋(offset, 인덱스)을 지정하여 추출할 수 있다.</p>
 <p>가장 왼쪽의 오프셋이 0이고 1, 2, ... 이렇게 진행된다.
 가장 오른쪽의 오프셋은 -1고 -2, -3, ... 이렇게 진행된다.</p>
@@ -181,7 +181,7 @@
 <p>문자열은 불변하기 때문에, 특정 인덱스에 문자를 삽입하거나 변경할 수 없다.</p>
 <p>만약 변경하려고 하면 예외가 발생한다.</p>
 <p>그러므로, 문자열 함수를 사용한다.</p>
-<h2>슬라이스(slice)로 부분 문자열 추출</h2>
+<h2 id="슬라이스slice로-부분-문자열-추출">슬라이스(slice)로 부분 문자열 추출<a class="anchor" href="#슬라이스slice로-부분-문자열-추출" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <blockquote>
 <p>파이썬 슬라이스 문법은 <code>step &lt; 0</code> 일 때 매우 햇갈린다.
 방법이 없다. 그냥 여기 정리된 대로 외우는게 가장 편하고 빠를 것이다.</p>
@@ -270,7 +270,7 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="n">letters</span><span class="p">[</span><span class="mi">70</span><span class="p">:</span><span class="mi">71</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;&#39;</span>
-</span></span></code></pre><h2>문자열 길이: len()</h2>
+</span></span></code></pre><h2 id="문자열-길이-len">문자열 길이: len()<a class="anchor" href="#문자열-길이-len" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>len() 함수는 문자열의 길이를 센다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">letters</span> <span class="o">=</span> <span class="s1">&#39;abc&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="nb">len</span><span class="p">(</span><span class="n">letters</span><span class="p">)</span>
@@ -280,7 +280,7 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 <p>파이썬에서는 3가지의 시퀀스 타입(자료형)이 있다.</p>
 <p>문자열(문자들의 시퀀스), 리스트, 튜플이 시퀀스 타입이다.</p>
 <p>모든 시퀀스는 순서가 유지되며, 정수 인덱싱을 지원하고, 길이가 존재한다.</p>
-<h2>문자열 나누기: split()</h2>
+<h2 id="문자열-나누기-split">문자열 나누기: split()<a class="anchor" href="#문자열-나누기-split" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>len() 함수와 달리 문자열에 특정한 함수도 있다.</p>
 <p>문자열 함수는 <code>string.function(arguments)</code>의 형태로 사용한다.</p>
 <p>어떤 구분자(separator)를 기준으로 하나의 문자열을 작은 문자열들의 리스트(list)로 나누기 위해서 문자열 내장 함수 split()을 이용한다.</p>
@@ -297,7 +297,7 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">splitme</span> <span class="o">=</span> <span class="s1">&#39;a/b//c/d///e&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">splitme</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s1">&#39;/&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="p">[</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;b&#39;</span><span class="p">,</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="s1">&#39;c&#39;</span><span class="p">,</span> <span class="s1">&#39;d&#39;</span><span class="p">,</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="s1">&#39;e&#39;</span><span class="p">]</span>
-</span></span></code></pre><h2>문자열 결합하기: join()</h2>
+</span></span></code></pre><h2 id="문자열-결합하기-join">문자열 결합하기: join()<a class="anchor" href="#문자열-결합하기-join" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>join() 메서드는 split() 메서드와 반대이다.</p>
 <p>join() 메서드는 문자열들의 리스트를 하나의 문자열로 결합한다.</p>
 <p>string.join(list)의 형태로 사용한다.</p>
@@ -309,7 +309,7 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="s2">&#34;&#34;</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">a</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s2">&#34;abc&#34;</span>
-</span></span></code></pre><h2>문자열 대체하기: replace()</h2>
+</span></span></code></pre><h2 id="문자열-대체하기-replace">문자열 대체하기: replace()<a class="anchor" href="#문자열-대체하기-replace" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>문자열 일부를 대체하기 위해서 replace() 메서드를 사용한다.</p>
 <p>replace(바꿀 문자열, 대체할 새 문자열, 바꿀 문자열에 대한 횟수) 처럼 사용한다.</p>
 <p>만약 바꿀 문자열에 대한 횟수를 생략하면, 모든 인스턴스를 바꾼다.</p>
@@ -320,7 +320,7 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;a marmoset goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">setup</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">,</span> <span class="s1">&#39;A&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;A duck goes into A bar...&#39;</span> <span class="o">=&gt;</span> <span class="n">의도치</span> <span class="n">않게</span><span class="p">,</span> <span class="n">a</span> <span class="n">bar도</span> <span class="n">A</span> <span class="n">bar로</span> <span class="n">변경되고</span> <span class="n">말았다</span><span class="o">.</span>
-</span></span></code></pre><h2>문자열 스트립: strip()</h2>
+</span></span></code></pre><h2 id="문자열-스트립-strip">문자열 스트립: strip()<a class="anchor" href="#문자열-스트립-strip" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>strip()은 양 끝에서 문자열을 제거한다.</p>
 <p>lstrip()은 왼쪽 끝에서 문자열을 제거한다.</p>
 <p>rstrip()은 오른쪽 끝에서 문자열을 제거한다.</p>
@@ -351,22 +351,22 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">prospector</span> <span class="o">=</span> <span class="s1">&#39;what the ....????&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="n">porspector</span><span class="o">.</span><span class="n">strip</span><span class="p">(</span><span class="n">string</span><span class="o">.</span><span class="n">whitespace</span> <span class="o">+</span> <span class="n">string</span><span class="o">.</span><span class="n">punctuation</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;what the&#39;</span>
-</span></span></code></pre><h2>문자열 메서드</h2>
+</span></span></code></pre><h2 id="문자열-메서드">문자열 메서드<a class="anchor" href="#문자열-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬에는 많은 문자열 메서드가 있다.</p>
 <p>일반적으로 사용하는 문자열 메서드를 사용해보자.</p>
-<h2>startswith()</h2>
+<h2 id="startswith">startswith()<a class="anchor" href="#startswith" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>startswith()는 문자열 함수 중 하나로, 현재 문자열이 사용자가 지정하는 특정 문자로 시작하는지 확인하는 함수이다.</p>
 <p>리턴 값은 True 혹은 False 이다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;final exam&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">result</span> <span class="o">=</span> <span class="nb">str</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">&#39;final&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">True</span>
-</span></span></code></pre><h2>endswith()</h2>
+</span></span></code></pre><h2 id="endswith">endswith()<a class="anchor" href="#endswith" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>endswith 는 문자열 함수 중 하나로, 현재 문자열이 사용자가 지정하는 특정 문자로 끝나는지 확인하는 함수이다.</p>
 <p>리턴 값은 True 혹은 False 이다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;final exam&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">result</span> <span class="o">=</span> <span class="nb">str</span><span class="o">.</span><span class="n">endswith</span><span class="p">(</span><span class="s1">&#39;final&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="kc">False</span>
-</span></span></code></pre><h2>startswith(), endswith() 활용</h2>
+</span></span></code></pre><h2 id="startswith-endswith-활용">startswith(), endswith() 활용<a class="anchor" href="#startswith-endswith-활용" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="c1"># 날짜 리스트</span>
 </span></span><span class="line"><span class="cl"><span class="n">dates</span> <span class="o">=</span> <span class="p">[</span>
 </span></span><span class="line"><span class="cl">  <span class="s1">&#39;2020-01&#39;</span><span class="p">,</span>
@@ -383,7 +383,7 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 </span></span><span class="line"><span class="cl">    <span class="nb">print</span><span class="p">(</span><span class="n">date</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">  <span class="k">else</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">    <span class="k">continue</span>
-</span></span></code></pre><h2>find()</h2>
+</span></span></code></pre><h2 id="find">find()<a class="anchor" href="#find" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><code>string.find(찾을 문자, 시작 인덱스, 끝 인덱스)</code>의 형태로 사용한다.</p>
 <p>find 함수 첫번째 인자는 찾을 문자열 혹은 찾을 문자이다.</p>
 <p>find 함수 두번째 인자 (생략가능)는 문자를 찾을때 어디서 부터 찾을지 시작 인덱스이다. 생략시 0이다.</p>
@@ -391,58 +391,58 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 <p>find 함수는 찾는 문자가 존재 한다면, 해당 위치의 인덱스를 반환해준다.</p>
 <p>찾는 문자가 존재 하지 않는다면 <code>-1</code>을 반환한다.</p>
 <p>만약에 찾는 문자나 문자열이 여러개 있다면, 맨 처음 찾은 문자의 인덱스를 반환하게 된다.</p>
-<h2>index()</h2>
+<h2 id="index">index()<a class="anchor" href="#index" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>index() 함수도 find() 함수와 모든 것이 똑같지만,</p>
 <p>문자열을 찾지 못하면 예외가 발생하게 된다.</p>
-<h2>count()</h2>
+<h2 id="count">count()<a class="anchor" href="#count" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>count() 함수는 인자로 받은 문자열이 해당 문자열에 몇 개 존재하는지 알려준다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="nb">str</span> <span class="o">=</span> <span class="s1">&#39;a is a is a&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="nb">str</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="s1">&#39;a&#39;</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="mi">3</span>
-</span></span></code></pre><h2>capitalize()</h2>
+</span></span></code></pre><h2 id="capitalize">capitalize()<a class="anchor" href="#capitalize" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>capitalize() 함수는 첫 번째 문자를 대문자로 만든다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">setup</span> <span class="o">=</span> <span class="s1">&#39;a duck goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">setup</span><span class="o">.</span><span class="n">capitalize</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;A duck goes into a bar...&#39;</span>
-</span></span></code></pre><h2>title()</h2>
+</span></span></code></pre><h2 id="title">title()<a class="anchor" href="#title" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>title() 함수는 모든 단어의 첫 글자를 대문자로 만든다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">setup</span> <span class="o">=</span> <span class="s1">&#39;a duck goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">setup</span><span class="o">.</span><span class="n">title</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;A Duck Goes Into A Bar...&#39;</span>
-</span></span></code></pre><h2>upper()</h2>
+</span></span></code></pre><h2 id="upper">upper()<a class="anchor" href="#upper" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>upper() 함수는 글자를 모두 대문자로 만든다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">setup</span> <span class="o">=</span> <span class="s1">&#39;a duck goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">setup</span><span class="o">.</span><span class="n">upper</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;A DUCK GOES INTO A BAR...&#39;</span>
-</span></span></code></pre><h2>lower()</h2>
+</span></span></code></pre><h2 id="lower">lower()<a class="anchor" href="#lower" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>lower() 함수는 글자를 모두 소문자로 만든다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">setup</span> <span class="o">=</span> <span class="s1">&#39;a duck goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">setup</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;a duck goes into a bar...&#39;</span>
-</span></span></code></pre><h2>swapcase()</h2>
+</span></span></code></pre><h2 id="swapcase">swapcase()<a class="anchor" href="#swapcase" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>swapcase()는 대문자는 소문자로, 소문자는 대문자로 만든다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">setup</span> <span class="o">=</span> <span class="s1">&#39;a duck goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">setup</span><span class="o">.</span><span class="n">swapcase</span><span class="p">()</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;A DUCK GOES INTO A BAR...&#39;</span>
-</span></span></code></pre><h2>문자열 정렬 메서드</h2>
+</span></span></code></pre><h2 id="문자열-정렬-메서드">문자열 정렬 메서드<a class="anchor" href="#문자열-정렬-메서드" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>문자열을 지정한 공간 내부에서 정렬해보자.</strong></p>
 <p>지정한 공간은 인자로 정수 타입으로 전달한다.</p>
-<h2>center()</h2>
+<h2 id="center">center()<a class="anchor" href="#center" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>지정한 공간에서 문자열을 중앙 정렬한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">setup</span> <span class="o">=</span> <span class="s1">&#39;a duck goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">setup</span><span class="o">.</span><span class="n">center</span><span class="p">(</span><span class="mi">30</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;   a duck goes into a bar...   &#39;</span>
-</span></span></code></pre><h2>ljust()</h2>
+</span></span></code></pre><h2 id="ljust">ljust()<a class="anchor" href="#ljust" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>지정한 공간에서 왼쪽 정렬한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">setup</span> <span class="o">=</span> <span class="s1">&#39;a duck goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">setup</span><span class="o">.</span><span class="n">center</span><span class="p">(</span><span class="mi">30</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;a duck goes into a bar...      &#39;</span>
-</span></span></code></pre><h2>rjust()</h2>
+</span></span></code></pre><h2 id="rjust">rjust()<a class="anchor" href="#rjust" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>지정한 공간에서 오른쪽 정렬한다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="n">setup</span> <span class="o">=</span> <span class="s1">&#39;a duck goes into a bar...&#39;</span>
 </span></span><span class="line"><span class="cl"><span class="n">setup</span><span class="o">.</span><span class="n">center</span><span class="p">(</span><span class="mi">30</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl"><span class="s1">&#39;      a duck goes into a bar...&#39;</span>
-</span></span></code></pre><h2>문자열 포매팅</h2>
+</span></span></code></pre><h2 id="문자열-포매팅">문자열 포매팅<a class="anchor" href="#문자열-포매팅" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p><strong>문자열 포매팅이란 데이터 값을 문자열에 보간(interpolation)하는 것을 의미한다.</strong></p>
 <p>보간한다는 것은 데이터 값을 문자열에 끼워넣는다는 의미이다.</p>
 <p>문자열 포매팅 방법은 3가지가 존재한다.</p>
@@ -451,7 +451,7 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 <li>파이썬 2.6 부터 지원: 새 스타일</li>
 <li>파이썬 3.6 부터 지원: f-문자열</li>
 </ul>
-<h2>옛 스타일(<code>%</code>)</h2>
+<h2 id="옛-스타일">옛 스타일(<code>%</code>)<a class="anchor" href="#옛-스타일" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>옛 스타일의 문자열 포매팅은 format_string % data 형식이다.</p>
 <p>포맷할 문자열 안에 끼워 넣을 데이터를 표현하는 형식은 % 뒤에 포맷 코드(변환 타입, 타입 지정자, 형식 지정자)를 붙이면 된다.</p>
 <p>%f에서 f를 포맷 코드라고 부른다.</p>
@@ -521,7 +521,7 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 <li>'.' 문자(옵션): 최소 너비 및 최대 문자를 구분한다. <code>최소 너비.최대 문자</code> 이렇게 사용할 수 있다.</li>
 <li>최대 문자(옵션): 변환 타입이 s인 경우 데이터 값에서 출력할 문자열 수를 나타낸다. 변환 타입이 f인 경우 정밀도(소수점 자릿수)를 지정한다. 변환 타입이 d인 경우 아무 일도 하지 않는다. 지정하지 않으면, 변환 타입이 s인 경우는 원본 데이터와 같고, f인 경우는 <code>%blabla.f</code> 이렇게 되면 0이며 <code>%f</code> 이렇게 되면 소수점 자리 6자리 까지 표시되며, d인 경우는 원본 데이터와 같다.</li>
 </ul>
-<h2>새 스타일(<code>format()</code>)</h2>
+<h2 id="새-스타일format">새 스타일(<code>format()</code>)<a class="anchor" href="#새-스타일format" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬 3을 사용한다면 새 스타일의 포매팅을 추천한다.</p>
 <p>새 스타일 포매팅은 format_string.format(data) 형식이다.</p>
 <p>format 함수 인자에 표현식을 사용할 수 있다.</p>
@@ -569,13 +569,13 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
 <li>최대 문자(옵션)</li>
 <li>변환 타입</li>
 </ul>
-<h2>f-문자열</h2>
+<h2 id="f-문자열">f-문자열<a class="anchor" href="#f-문자열" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬 3.6 이상을 사용한다면 f-문자열을 사용하는 것을 추천한다.</p>
 <p>f-문자열은 첫 인용 부호 앞에 문자 f 또는 F를 입력하여 사용할 수 있다.</p>
 <p><code>{}</code> 안에 변수 이름이나 리터럴 값을 직접 포함하여 데이터를 나타낸다.</p>
 <p><code>{}</code> 안에 표현식을 사용할 수 있다.</p>
 <p>format과 똑같이 중괄호 안에는 다양한 형식 지정자를 사용하여 포맷팅을 더욱 세밀하게 조절할 수 있습니다</p>
-<h2>f-문자열 변수 값 확인</h2>
+<h2 id="f-문자열-변수-값-확인">f-문자열 변수 값 확인<a class="anchor" href="#f-문자열-변수-값-확인" aria-hidden="true"><span class="octicon octicon-link"></span></a></h2>
 <p>파이썬 3.8 부터 지원하는 기능으로, <code>f&quot;{variable =}&quot;</code> 이렇게 작성하면, <code>변수 명 = 변수 값</code> 형식으로 변수 값을 쉽게 확인할 수 있다.</p>
 <p><code>=</code> 다음에 <code>:</code> 및 너비, 정렬과 같은 포매팅 인수를 사용할 수 있다.</p>
 <pre tabindex="0" class="chroma"><code><span class="line"><span class="cl"><span class="o">&gt;&gt;&gt;</span> <span class="sa">f</span><span class="s2">&#34;</span><span class="si">{</span><span class="n">thing</span> <span class="si">=}</span><span class="s2">&#34;</span>
@@ -614,6 +614,9 @@ end를 생략하면 범위가 start ~ end - 1 까지가 된다.
                     </a>
                     <a href="https://link.chebread.org/email">
                         <span>이메일</span>
+                    </a>
+                    <a href="https://link.chebread.org/meet">
+                        <span>미팅</span>
                     </a>
                     <a href="https://link.chebread.org/sponsor">
                         <span>후원</span>
