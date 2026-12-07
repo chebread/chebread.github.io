@@ -5,7 +5,7 @@
   "scripts": {
     "build": "bash ./build.sh",
     "build:prod": "bash ./build.sh production",
-    "serve": "devd -ol public/",
+    "serve": "devd -l public/",
     "watch": "chokidar \"layout/**/*\" \"content/**/*\" -c \"pnpm run build\" --initial --debounce=1000",
     "dev": "concurrently \"pnpm run watch\" \"pnpm run serve\""
   },

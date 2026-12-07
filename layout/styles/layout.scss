@@ -149,11 +149,19 @@ body {
 // }
 
 .medium-zoom-overlay {
-    z-index: 9999;
+    z-index: 1000;
 }
 .medium-zoom-image--opened {
-    z-index: 9999;
+    z-index: 1001;
 }
-.medium-zoom-image--closing {
-    z-index: 9999;
+.post-nav.nav-zoom-hidden,
+.home-nav.nav-zoom-hidden,
+.about-nav.nav-zoom-hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+.post-nav.nav-zoom-reveal,
+.home-nav.nav-zoom-reveal,
+.about-nav.nav-zoom-reveal {
+    transition: background-color 0.3s ease, opacity 0.2s ease;
 }
