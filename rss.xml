@@ -6,7 +6,7 @@
     <description>개발자 차한음 블로그</description>
     <language>ko-KR</language>
     <copyright>Copyright 2026 차한음</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 16:00:51 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:53:50 +0900</lastBuildDate>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <generator>Go Custom SSG</generator>
     <image>
@@ -15,16 +15,6 @@
       <link>https://chebread.org/</link>
     </image>
     <atom:link href="https://chebread.org/rss.xml" rel="self" type="application/rss+xml"></atom:link>
-    <item>
-      <title>대전시립미술관·이응노미술관 관람기</title>
-      <link>https://chebread.org/post/%EB%8C%80%EC%A0%84%EC%8B%9C%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80%EC%9D%B4%EC%9D%91%EB%85%B8%EB%AF%B8%EC%88%A0%EA%B4%80-%EA%B4%80%EB%9E%8C%EA%B8%B0-89d6</link>
-      <description><![CDATA[<p>대전시립미술관 본관 대전시립미술관 경관 하동철, 《반응-72-감마》, 1972. 하동철, 《반응-72-베타》, 1972. 하동철, 《Light 84-P2》, 1985. 이철주, 《...</p>]]></description>
-      <author>che@chebread.org (차한음)</author>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
-      <guid isPermaLink="true">https://chebread.org/post/%EB%8C%80%EC%A0%84%EC%8B%9C%EB%A6%BD%EB%AF%B8%EC%88%A0%EA%B4%80%EC%9D%B4%EC%9D%91%EB%85%B8%EB%AF%B8%EC%88%A0%EA%B4%80-%EA%B4%80%EB%9E%8C%EA%B8%B0-89d6</guid>
-      <category>전체</category>
-      <category>에세이</category>
-    </item>
     <item>
       <title>FOSS for All Conference 2026 회고</title>
       <link>https://chebread.org/post/foss-for-all-conference-2026-%ED%9A%8C%EA%B3%A0-eb6c</link>
