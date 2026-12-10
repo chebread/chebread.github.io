@@ -553,7 +553,7 @@ func main() {
 			return compareCategoryPosts(posts[i], posts[j], category, titleSortedCategoryMap[category])
 		})
 
-		const maxPostsToShow = 3
+		const maxPostsToShow = 2
 		postsToDisplay := posts
 		needsMoreLink := false
 
