@@ -7,15 +7,12 @@
     position: sticky;
     top: 0;
     width: 100%;
-    z-index: 10;
 
     /* Nav 섀도우는 Safari 노치 버그로 인해 about-hero 쪽으로 이동했습니다. */
 
-    transition: background-color 0.3s ease;
+    background-color: transparent;
 
     &.scrolled {
-        background-color: var(--nav-bg-scrolled);
-
         a {
             span {
                 color: var(--nav-fg-scrolled);

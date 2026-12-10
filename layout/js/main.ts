@@ -5,8 +5,13 @@ function initializeStickyNav() {
 
   if (navs.length === 0) return;
 
+  let wasScrolled: boolean | null = null;
+
   const updateScrolled = () => {
     const isScrolled = window.scrollY > 10;
+    if (isScrolled === wasScrolled) return;
+    wasScrolled = isScrolled;
+
     navs.forEach(nav => {
       if (isScrolled) {
         nav.classList.add('scrolled');
@@ -105,38 +110,8 @@ function initializeAnchorScroll(): void {
 }
 
 function initializeMediumZoom(): void {
-  const zoom = mediumZoom('.markdown-body img', {
+  mediumZoom('.markdown-body img', {
     background: 'var(--bg-page)',
-  });
-
-  const navs = document.querySelectorAll<HTMLElement>('.post-nav, .home-nav, .about-nav');
-  let revealTimerId: number | null = null;
-
-  const clearReveal = () => {
-    if (revealTimerId !== null) {
-      window.clearTimeout(revealTimerId);
-      revealTimerId = null;
-    }
-    navs.forEach(nav => nav.classList.remove('nav-zoom-reveal'));
-  };
-
-  zoom.on('open', () => {
-    clearReveal();
-  });
-
-  zoom.on('opened', () => {
-    navs.forEach(nav => nav.classList.add('nav-zoom-hidden'));
-  });
-
-  zoom.on('closed', () => {
-    navs.forEach(nav => {
-      nav.classList.add('nav-zoom-reveal');
-      nav.classList.remove('nav-zoom-hidden');
-    });
-    if (revealTimerId !== null) {
-      window.clearTimeout(revealTimerId);
-    }
-    revealTimerId = window.setTimeout(clearReveal, 250);
   });
 }
 

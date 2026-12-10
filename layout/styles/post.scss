@@ -7,7 +7,6 @@
     position: sticky;
     top: 0;
     width: 100%;
-    z-index: 10;
     background-color: var(--nav-bg-scrolled);
 
     .nav-inner {
@@ -56,7 +55,6 @@
     // hero 오버레이 variant: 기본 상태에서는 투명, 스크롤 시 scrolled
     &-hero {
         background-color: transparent;
-        transition: background-color 0.3s ease;
 
         /* Nav 섀도우는 Safari 노치 버그로 인해 post-hero::after 쪽으로 이동했습니다. */
 
@@ -70,8 +68,6 @@
         }
 
         &.scrolled {
-            background-color: var(--nav-bg-scrolled);
-
             a {
                 span {
                     color: var(--nav-fg-scrolled);

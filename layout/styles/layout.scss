@@ -6,6 +6,11 @@
     --nav-bg-scrolled: #ffffff;
     --nav-fg-scrolled: #000000;
     --hero-fallback-bg: var(--neutral-300);
+    --nav-fade-duration: 0.3s;
+    --nav-fade-easing: cubic-bezier(0.2, 0, 0.2, 1);
+    --z-zoom-overlay: 1000;
+    --z-zoom-image: 1001;
+    --z-nav: 1002;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -16,6 +21,12 @@
         --nav-bg-scrolled: #0a0a0a;
         --nav-fg-scrolled: #ffffff;
         --hero-fallback-bg: var(--neutral-700);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --nav-fade-duration: 0s;
     }
 }
 
@@ -148,20 +159,55 @@ body {
 //     -webkit-text-size-adjust: 100% !important; /* 또는 none !important; */
 // }
 
-.medium-zoom-overlay {
-    z-index: 1000;
+body > .medium-zoom-overlay {
+    z-index: var(--z-zoom-overlay);
+    transition-timing-function: var(--nav-fade-easing);
 }
-.medium-zoom-image--opened {
-    z-index: 1001;
+body > .medium-zoom-image--opened {
+    z-index: var(--z-zoom-image);
 }
-.post-nav.nav-zoom-hidden,
-.home-nav.nav-zoom-hidden,
-.about-nav.nav-zoom-hidden {
-    opacity: 0;
-    pointer-events: none;
+.post-nav,
+.home-nav,
+.about-nav {
+    z-index: var(--z-nav);
+    will-change: opacity;
+    transition: opacity var(--nav-fade-duration) var(--nav-fade-easing);
 }
-.post-nav.nav-zoom-reveal,
-.home-nav.nav-zoom-reveal,
-.about-nav.nav-zoom-reveal {
-    transition: background-color 0.3s ease, opacity 0.2s ease;
+
+.post-nav-hero,
+.home-nav,
+.about-nav {
+    &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background-color: var(--nav-bg-scrolled);
+        opacity: 0;
+        pointer-events: none;
+        will-change: opacity;
+        transition: opacity var(--nav-fade-duration) var(--nav-fade-easing);
+    }
+
+    &.scrolled::before {
+        opacity: 1;
+    }
+
+    a {
+        span {
+            transition: color var(--nav-fade-duration) var(--nav-fade-easing);
+        }
+        &::after {
+            transition: background-color var(--nav-fade-duration) var(--nav-fade-easing);
+        }
+    }
+}
+
+body.medium-zoom--opened {
+    .post-nav,
+    .home-nav,
+    .about-nav {
+        opacity: 0;
+        pointer-events: none;
+    }
 }
