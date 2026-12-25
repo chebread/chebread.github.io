@@ -19,74 +19,7 @@
     <loc>https://chebread.org/posts/%EC%97%90%EC%84%B8%EC%9D%B4</loc>
   </url>
   <url>
-    <loc>https://chebread.org/posts/csapp</loc>
-  </url>
-  <url>
-    <loc>https://chebread.org/posts/introducing-python</loc>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%86%8C%EA%B0%9C-38ea</loc>
-    <lastmod>2026-09-26</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/01-ecf2</loc>
-    <lastmod>2025-05-01</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/02-b8f3</loc>
-    <lastmod>2025-05-03</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/03-bfd4</loc>
-    <lastmod>2025-05-05</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/04-92b3</loc>
-    <lastmod>2025-05-06</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/05-9553</loc>
-    <lastmod>2025-05-06</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/06-a610</loc>
-    <lastmod>2025-05-10</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/07-49f7</loc>
-    <lastmod>2025-05-11</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/08-cee8</loc>
-    <lastmod>2025-05-11</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/09-2ba9</loc>
-    <lastmod>2025-05-30</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/10-d18e</loc>
-    <lastmod>2025-06-03</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/11-2ebc</loc>
-    <lastmod>2025-06-20</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/12-6062</loc>
-    <lastmod>2025-06-20</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/13-81ee</loc>
-    <lastmod>2025-06-20</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/14-fc3f</loc>
-    <lastmod>2025-06-20</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%86%8C%EA%B0%9C-428b</loc>
-    <lastmod>2025-05-05</lastmod>
+    <loc>https://chebread.org/posts/%EC%B2%98%EC%9D%8C-%EC%8B%9C%EC%9E%91%ED%95%98%EB%8A%94-%ED%8C%8C%EC%9D%B4%EC%8D%AC</loc>
   </url>
   <url>
     <loc>https://chebread.org/post/reflections-on-trusting-trust-8d05</loc>
@@ -103,10 +36,6 @@
   <url>
     <loc>https://chebread.org/post/chaos-to-cosmos-2a34</loc>
     <lastmod>2026-05-07</lastmod>
-  </url>
-  <url>
-    <loc>https://chebread.org/post/foss-for-all-conference-2026-%ED%9A%8C%EA%B3%A0-eb6c</loc>
-    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://chebread.org/post/llm%EC%9D%84-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95-32f5</loc>
@@ -167,5 +96,65 @@
   <url>
     <loc>https://chebread.org/post/%ED%9E%99%ED%95%98%EA%B2%8C-%EC%BD%94%EB%94%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95-73b5</loc>
     <lastmod>2022-06-05</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/01-1330</loc>
+    <lastmod>2025-05-01</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/02-bd49</loc>
+    <lastmod>2025-05-03</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/03-dd09</loc>
+    <lastmod>2025-05-05</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/04-a65b</loc>
+    <lastmod>2025-05-06</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/05-67aa</loc>
+    <lastmod>2025-05-06</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/06-a551</loc>
+    <lastmod>2025-05-10</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/07-d8fa</loc>
+    <lastmod>2025-05-11</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/08-06eb</loc>
+    <lastmod>2025-05-11</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/09-245f</loc>
+    <lastmod>2025-05-30</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/10-58a1</loc>
+    <lastmod>2025-06-03</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/11-9fd9</loc>
+    <lastmod>2025-06-20</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/12-3ca0</loc>
+    <lastmod>2025-06-20</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/13-087f</loc>
+    <lastmod>2025-06-20</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/14-4e11</loc>
+    <lastmod>2025-06-20</lastmod>
+  </url>
+  <url>
+    <loc>https://chebread.org/post/%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC-%EC%86%8C%EA%B0%9C-52af</loc>
+    <lastmod>2025-05-05</lastmod>
   </url>
 </urlset>
