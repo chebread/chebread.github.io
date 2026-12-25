@@ -331,7 +331,7 @@ For tutorial or series categories (such as book chapters or lectures), you can c
 Simply add the category name to `content/title_sorted_categories.yml`:
 
 ```yaml
-- Introducing Python
+- 처음 시작하는 파이썬
 - CSAPP
 ```
 
