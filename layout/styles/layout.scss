@@ -6,8 +6,9 @@
     --nav-bg-scrolled: #ffffff;
     --nav-fg-scrolled: #000000;
     --hero-fallback-bg: var(--neutral-300);
-    --nav-fade-duration: 0.3s;
-    --nav-fade-easing: cubic-bezier(0.2, 0, 0.2, 1);
+    --nav-enter-duration: 450ms;
+    --nav-leave-duration: 280ms;
+    --nav-fade-easing: cubic-bezier(0.25, 0.46, 0.45, 0.94);
     --z-zoom-overlay: 1000;
     --z-zoom-image: 1001;
     --z-nav: 1002;
@@ -26,7 +27,8 @@
 
 @media (prefers-reduced-motion: reduce) {
     :root {
-        --nav-fade-duration: 0s;
+        --nav-enter-duration: 0s;
+        --nav-leave-duration: 0s;
     }
 }
 
@@ -169,14 +171,18 @@ body > .medium-zoom-image--opened {
 .post-nav,
 .home-nav,
 .about-nav {
+    --nav-visibility-duration: var(--nav-enter-duration);
+
     z-index: var(--z-nav);
     will-change: opacity;
-    transition: opacity var(--nav-fade-duration) var(--nav-fade-easing);
+    transition: opacity var(--nav-visibility-duration) var(--nav-fade-easing);
 }
 
 .post-nav-hero,
 .home-nav,
 .about-nav {
+    --nav-surface-duration: var(--nav-leave-duration);
+
     &::before {
         content: "";
         position: absolute;
@@ -186,19 +192,23 @@ body > .medium-zoom-image--opened {
         opacity: 0;
         pointer-events: none;
         will-change: opacity;
-        transition: opacity var(--nav-fade-duration) var(--nav-fade-easing);
-    }
-
-    &.scrolled::before {
-        opacity: 1;
+        transition: opacity var(--nav-surface-duration) var(--nav-fade-easing);
     }
 
     a {
         span {
-            transition: color var(--nav-fade-duration) var(--nav-fade-easing);
+            transition: color var(--nav-surface-duration) var(--nav-fade-easing);
         }
         &::after {
-            transition: background-color var(--nav-fade-duration) var(--nav-fade-easing);
+            transition: background-color var(--nav-surface-duration) var(--nav-fade-easing);
+        }
+    }
+
+    &.scrolled {
+        --nav-surface-duration: var(--nav-enter-duration);
+
+        &::before {
+            opacity: 1;
         }
     }
 }
@@ -207,6 +217,8 @@ body.medium-zoom--opened {
     .post-nav,
     .home-nav,
     .about-nav {
+        --nav-visibility-duration: var(--nav-leave-duration);
+
         opacity: 0;
         pointer-events: none;
     }

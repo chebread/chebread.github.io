@@ -8,7 +8,7 @@ function initializeStickyNav() {
   let wasScrolled: boolean | null = null;
 
   const updateScrolled = () => {
-    const isScrolled = window.scrollY > 10;
+    const isScrolled = window.scrollY > 0;
     if (isScrolled === wasScrolled) return;
     wasScrolled = isScrolled;
 
